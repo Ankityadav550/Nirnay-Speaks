@@ -18,8 +18,7 @@ services:
       dockerfile: Dockerfile
     restart: unless-stopped
     env_file:
-      - path: ./backend/.env
-        required: false
+      - ./backend/.env
     environment:
       MONGODB_URI: ${MONGODB_URI:-mongodb://mongo:27017/nidaan_speaks}
       CLIENT_ORIGIN: ${CLIENT_ORIGIN:-http://localhost:5173,http://127.0.0.1:5173}
