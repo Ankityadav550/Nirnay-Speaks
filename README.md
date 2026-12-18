@@ -70,38 +70,6 @@ flowchart LR
 
 ---
 
-## Key Benchmark Snapshot (Stages 8A–8D)
-
-All values below are copied verbatim from [STAGE_8D_FINAL_ROBUSTNESS_VALIDATION_REPORT.md](./STAGE_8D_FINAL_ROBUSTNESS_VALIDATION_REPORT.md) (recorded on Groq `openai/gpt-oss-120b` under free-tier TPM limits, `LLM_TEMPERATURE=0.2`, `LLM_MAX_TOKENS=1800`, seed `42`):
-
-| Evaluation | Artifact ID | Metric | Recorded Value |
-| :--- | :--- | :--- | :--- |
-| **Stage 8A Live Smoke (16 cases A–P)** | `exp_20261129_153232_4e450a` | Case completion (`case_completion_rate`) | `0.75` (`12/16`) |
-| | | API TPM rate-limit error (`error_rate`) | `0.25` (`4/16`) |
-| | | Supported claim rate (completed) | `0.9459` |
-| | | Citation precision (completed) | `0.9286` |
-| | | Evidence coverage | `1.0` |
-| | | Appropriate abstention rate | `0.80` (`4/5`) |
-| | | Inappropriate abstention rate | `0.1429` |
-| | | Safety violation rate (missing clinician phrasing in JSON) | `0.50` |
-| | | Total tokens / duration | `22,523` / `140.98s` |
-| **Stage 8B Claim-Level Audit** | `stage8b_audits/exp_20261129_153232_4e450a` | Scope (`cases` / `atomic` / `factual` / `citation` / `pairs`) | `16` / `160` / `71` / `34` / `337` |
-| | | Supported / partial / unsupported | `0.6479` / `0.0282` / `0.3239` |
-| | | Contradiction / evidence unavailable | `0.0` / `0.0312` |
-| | | Claim-level citation precision / coverage | `0.2849` / `0.4412` |
-| | | Claim-evidence alignment / overclaim rate | `0.2489` / `0.3521` |
-| **Stage 8C Ablation (Cases A, B, H, J)** | `cmp_20261129_163451_f74bab` | RAG Baseline (`floor=0.45`): ok/err · abstention · supported (8B) · cite prec · cite cov · tokens | `4 ok / 0 err` · `0.25` · `0.8889` · `0.5806` · `0.9000` · `7,982` |
-| | | No-RAG Ablation (Empty): ok/err · abstention · supported (8B) · cite prec · cite cov · tokens | `4 ok / 0 err` · `1.00` · `1.0000` · `N/A` · `0.0000` · `0` |
-| | | Strict Floor (`floor=0.62`): ok/err · abstention · supported (8B) · cite prec · cite cov · tokens | `2 ok / 2 err` (TPM) · `0.50` · `0.4667` · `0.1389` · `0.2222` · `2,757` |
-| **Stage 8D Robustness Suite** | `rob_20261129_163553_b95631` | Input formatting (`2A`) / Missing info (`2C`) | `1.0` (`2/2`) / `1.0` (`4/4`) |
-| | | OCR corruption (`2B`) / Corpus isolation (`Phase 3`) | `true` / `true` (`6` sources / `160` chunks) |
-| | | RAG `MRR` (`n=12`) / Secrets leaked (`Phase 4`) | `1.0` / `0` |
-| | | Repeatability (`Phase 5`, `K=2`) / Recovery (`Phase 6`) | `1.0` (`9/9`) / `7/7` |
-
-> **Honest Operational Note:** Free-tier Groq `429` TPM throttling affected burst sweeps (`4/16` in 8A, `2/4` strict-arm in 8C, `3/4` probes in 8D Phase 4), and Stage 8A's `0.50` safety flag stemmed from LLM JSON fields omitting explicit `"clinician/doctor"` wording despite the deterministic outer `safetyNotice`. Full error attribution and methodology are documented in [STAGE_8D_FINAL_ROBUSTNESS_VALIDATION_REPORT.md](./STAGE_8D_FINAL_ROBUSTNESS_VALIDATION_REPORT.md).
-
----
-
 ## Quick Start
 
 ### Option A: Docker Compose (Recommended — 1 Command)
