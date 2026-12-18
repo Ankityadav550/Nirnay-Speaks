@@ -1,12 +1,26 @@
-const EXPLICIT_API_URL = import.meta.env.VITE_API_URL;
+function normalizeApiBase(raw) {
+  const trimmed = String(raw || '').trim().replace(/\/+$/, '');
+  if (!trimmed) return '';
+  return trimmed.endsWith('/api') ? trimmed : `${trimmed}/api`;
+}
+
+const EXPLICIT_API_URL = normalizeApiBase(
+  import.meta.env.VITE_API_URL || (import.meta.env.PROD ? import.meta.env.VITE_BACKEND_URL : '')
+);
 const CANDIDATE_API_BASES = EXPLICIT_API_URL
   ? [EXPLICIT_API_URL]
-  : ['/api', 'http://127.0.0.1:8000/api', 'http://127.0.0.1:8001/api'];
+  : import.meta.env.PROD
+    ? ['/api']
+    : ['/api', 'http://127.0.0.1:8000/api', 'http://127.0.0.1:8001/api'];
 
 import { buildAuthHeaders, getStoredToken } from '../utils/authStorage';
 
 let resolvedApiBase = EXPLICIT_API_URL || null;
 let unauthorizedHandler = null;
+
+export function getApiBaseUrl() {
+  return resolvedApiBase || CANDIDATE_API_BASES[0];
+}
 
 export function setUnauthorizedHandler(fn) {
   unauthorizedHandler = typeof fn === 'function' ? fn : null;

@@ -196,14 +196,3 @@ npm run build
 ```
 
 *(Note: Stage 8D originally recorded `47/47` Python and `9/9` Frontend tests passing; additional auth, chat, unified API, and UI helper tests bring the current repository totals to `69` pytest functions and `16` verified Node tests.)*
-
----
-
-## Research & Stage Documentation Index
-
-- [STAGE_8A_BENCHMARK_DESIGN.md](./STAGE_8A_BENCHMARK_DESIGN.md) — 100-case synthetic benchmark design (`A`–`P`) and metrics
-- [STAGE_8B_CLAIM_LEVEL_EVALUATION.md](./STAGE_8B_CLAIM_LEVEL_EVALUATION.md) — Atomic claim extraction, faithfulness auditing & human overrides
-- [STAGE_8D_ROBUSTNESS_VALIDATION_PLAN.md](./STAGE_8D_ROBUSTNESS_VALIDATION_PLAN.md) — Robustness, adversarial safety & failure-recovery plan
-- [STAGE_8D_FINAL_ROBUSTNESS_VALIDATION_REPORT.md](./STAGE_8D_FINAL_ROBUSTNESS_VALIDATION_REPORT.md) — Complete recorded evaluation results, error analysis & limitations
-- [backend/README.md](./backend/README.md) — Unified FastAPI service & endpoint summary
-- [docs/screenshots/README.md](./docs/screenshots/README.md) — Screenshot & demo media checklist

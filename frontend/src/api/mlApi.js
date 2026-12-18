@@ -1,4 +1,4 @@
-import { requestJson } from './datasetsApi';
+import { getApiBaseUrl, requestJson } from './datasetsApi';
 
 export function fetchMlStatus() {
   return requestJson('/ml/status');
@@ -75,7 +75,7 @@ export function runBenchmarkExperimentApi(payload) {
 }
 
 export function getBenchmarkExperimentExportUrl(experimentId) {
-  return `/api/ml/benchmark/experiments/${encodeURIComponent(experimentId)}/export`;
+  return `${getApiBaseUrl()}/ml/benchmark/experiments/${encodeURIComponent(experimentId)}/export`;
 }
 
 export function fetchStage8bExperiments() {
@@ -142,9 +142,9 @@ export function runStage8dValidationApi(payload = {}) {
 }
 
 export function getStage8dJsonExportUrl(runId) {
-  return `/api/ml/robustness/runs/${encodeURIComponent(runId)}/export.json`;
+  return `${getApiBaseUrl()}/ml/robustness/runs/${encodeURIComponent(runId)}/export.json`;
 }
 
 export function getStage8dCsvExportUrl(runId) {
-  return `/api/ml/robustness/runs/${encodeURIComponent(runId)}/export.csv`;
+  return `${getApiBaseUrl()}/ml/robustness/runs/${encodeURIComponent(runId)}/export.csv`;
 }

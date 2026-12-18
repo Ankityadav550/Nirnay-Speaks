@@ -104,7 +104,7 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
-_allowed_origins = [o.strip() for o in CLIENT_ORIGIN.split(",") if o.strip()]
+_allowed_origins = [o.strip().rstrip("/") for o in CLIENT_ORIGIN.split(",") if o.strip()]
 app.add_middleware(
     CORSMiddleware,
     allow_origins=_allowed_origins or ["http://localhost:5173", "http://127.0.0.1:5173"],

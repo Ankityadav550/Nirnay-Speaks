@@ -21,9 +21,12 @@ UPLOADS_DIR = Path(os.getenv("UPLOADS_DIR", str(ML_SERVICE_DIR / "uploads")))
 KNOWLEDGE_FILES_DIR = Path(os.getenv("KNOWLEDGE_FILES_DIR", str(ML_SERVICE_DIR / "knowledge_files")))
 
 MONGODB_URI = os.getenv("MONGODB_URI", "mongodb://127.0.0.1:27017/nidaan_speaks")
-CLIENT_ORIGIN = os.getenv(
-    "CLIENT_ORIGIN",
-    "http://localhost:5173,http://127.0.0.1:5173,http://127.0.0.1:5174",
+CLIENT_ORIGIN = (
+    os.getenv("CORS_ORIGINS", "").strip()
+    or os.getenv(
+        "CLIENT_ORIGIN",
+        "http://localhost:5173,http://127.0.0.1:5173,http://127.0.0.1:5174",
+    )
 )
 
 # JWT Authentication settings (never hardcode a static secret or log its value)
