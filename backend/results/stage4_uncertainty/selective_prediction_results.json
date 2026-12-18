@@ -1,0 +1,934 @@
+{
+  "primary_reference_model": "random_forest_balanced",
+  "recommended_thresholds": {
+    "min_confidence": 0.7,
+    "max_normalized_entropy": 0.62,
+    "min_margin": 0.45,
+    "max_ood_distance": 1.779,
+    "block_severe_invalid": true,
+    "block_suspicious": false
+  },
+  "primary_model_experiments": [
+    {
+      "policy_id": "A_no_abstention",
+      "policy_label": "A. No Abstention Baseline",
+      "thresholds_used": {
+        "block_severe_invalid": false
+      },
+      "total_samples": 247,
+      "accepted_count": 247,
+      "abstained_count": 0,
+      "coverage": 1.0,
+      "abstention_rate": 0.0,
+      "selective_accuracy": 0.9838,
+      "selective_risk": 0.0162,
+      "selective_macro_f1": 0.9522,
+      "accepted_classes_count": 9,
+      "total_classes_count": 9,
+      "dropped_classes": [],
+      "abstention_reason_counts": {},
+      "per_class_selective": [
+        {
+          "class_label": "Healthy",
+          "total_support": 65,
+          "accepted_count": 65,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 0.9846
+        },
+        {
+          "class_label": "Iron deficiency anemia",
+          "total_support": 37,
+          "accepted_count": 37,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia",
+          "total_support": 9,
+          "accepted_count": 9,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia with thrombocytopenia",
+          "total_support": 2,
+          "accepted_count": 2,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Macrocytic anemia",
+          "total_support": 3,
+          "accepted_count": 3,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 0.6667
+        },
+        {
+          "class_label": "Normocytic hypochromic anemia",
+          "total_support": 54,
+          "accepted_count": 54,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic normochromic anemia",
+          "total_support": 51,
+          "accepted_count": 51,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 0.9804
+        },
+        {
+          "class_label": "Other microcytic anemia",
+          "total_support": 11,
+          "accepted_count": 11,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 0.9091
+        },
+        {
+          "class_label": "Thrombocytopenia",
+          "total_support": 15,
+          "accepted_count": 15,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        }
+      ]
+    },
+    {
+      "policy_id": "B_max_confidence",
+      "policy_label": "B. Max-Probability Threshold",
+      "thresholds_used": {
+        "min_confidence": 0.7,
+        "block_severe_invalid": false
+      },
+      "total_samples": 247,
+      "accepted_count": 195,
+      "abstained_count": 52,
+      "coverage": 0.7895,
+      "abstention_rate": 0.2105,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0,
+      "selective_macro_f1": 1.0,
+      "accepted_classes_count": 9,
+      "total_classes_count": 9,
+      "dropped_classes": [],
+      "abstention_reason_counts": {
+        "ABSTAIN_LOW_CONFIDENCE": 52
+      },
+      "per_class_selective": [
+        {
+          "class_label": "Healthy",
+          "total_support": 65,
+          "accepted_count": 58,
+          "abstained_count": 7,
+          "class_coverage": 0.8923,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Iron deficiency anemia",
+          "total_support": 37,
+          "accepted_count": 30,
+          "abstained_count": 7,
+          "class_coverage": 0.8108,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia",
+          "total_support": 9,
+          "accepted_count": 6,
+          "abstained_count": 3,
+          "class_coverage": 0.6667,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia with thrombocytopenia",
+          "total_support": 2,
+          "accepted_count": 1,
+          "abstained_count": 1,
+          "class_coverage": 0.5,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Macrocytic anemia",
+          "total_support": 3,
+          "accepted_count": 1,
+          "abstained_count": 2,
+          "class_coverage": 0.3333,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic hypochromic anemia",
+          "total_support": 54,
+          "accepted_count": 47,
+          "abstained_count": 7,
+          "class_coverage": 0.8704,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic normochromic anemia",
+          "total_support": 51,
+          "accepted_count": 34,
+          "abstained_count": 17,
+          "class_coverage": 0.6667,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Other microcytic anemia",
+          "total_support": 11,
+          "accepted_count": 5,
+          "abstained_count": 6,
+          "class_coverage": 0.4545,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Thrombocytopenia",
+          "total_support": 15,
+          "accepted_count": 13,
+          "abstained_count": 2,
+          "class_coverage": 0.8667,
+          "selective_recall": 1.0
+        }
+      ]
+    },
+    {
+      "policy_id": "C_entropy_threshold",
+      "policy_label": "C. Entropy Threshold",
+      "thresholds_used": {
+        "max_normalized_entropy": 0.62,
+        "block_severe_invalid": false
+      },
+      "total_samples": 247,
+      "accepted_count": 239,
+      "abstained_count": 8,
+      "coverage": 0.9676,
+      "abstention_rate": 0.0324,
+      "selective_accuracy": 0.9833,
+      "selective_risk": 0.0167,
+      "selective_macro_f1": 0.9508,
+      "accepted_classes_count": 9,
+      "total_classes_count": 9,
+      "dropped_classes": [],
+      "abstention_reason_counts": {
+        "ABSTAIN_HIGH_ENTROPY": 8
+      },
+      "per_class_selective": [
+        {
+          "class_label": "Healthy",
+          "total_support": 65,
+          "accepted_count": 65,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 0.9846
+        },
+        {
+          "class_label": "Iron deficiency anemia",
+          "total_support": 37,
+          "accepted_count": 37,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia",
+          "total_support": 9,
+          "accepted_count": 8,
+          "abstained_count": 1,
+          "class_coverage": 0.8889,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia with thrombocytopenia",
+          "total_support": 2,
+          "accepted_count": 2,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Macrocytic anemia",
+          "total_support": 3,
+          "accepted_count": 3,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 0.6667
+        },
+        {
+          "class_label": "Normocytic hypochromic anemia",
+          "total_support": 54,
+          "accepted_count": 53,
+          "abstained_count": 1,
+          "class_coverage": 0.9815,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic normochromic anemia",
+          "total_support": 51,
+          "accepted_count": 47,
+          "abstained_count": 4,
+          "class_coverage": 0.9216,
+          "selective_recall": 0.9787
+        },
+        {
+          "class_label": "Other microcytic anemia",
+          "total_support": 11,
+          "accepted_count": 9,
+          "abstained_count": 2,
+          "class_coverage": 0.8182,
+          "selective_recall": 0.8889
+        },
+        {
+          "class_label": "Thrombocytopenia",
+          "total_support": 15,
+          "accepted_count": 15,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        }
+      ]
+    },
+    {
+      "policy_id": "D_margin_threshold",
+      "policy_label": "D. Prediction-Margin Threshold",
+      "thresholds_used": {
+        "min_margin": 0.45,
+        "block_severe_invalid": false
+      },
+      "total_samples": 247,
+      "accepted_count": 209,
+      "abstained_count": 38,
+      "coverage": 0.8462,
+      "abstention_rate": 0.1538,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0,
+      "selective_macro_f1": 1.0,
+      "accepted_classes_count": 9,
+      "total_classes_count": 9,
+      "dropped_classes": [],
+      "abstention_reason_counts": {
+        "ABSTAIN_LOW_MARGIN": 38
+      },
+      "per_class_selective": [
+        {
+          "class_label": "Healthy",
+          "total_support": 65,
+          "accepted_count": 62,
+          "abstained_count": 3,
+          "class_coverage": 0.9538,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Iron deficiency anemia",
+          "total_support": 37,
+          "accepted_count": 33,
+          "abstained_count": 4,
+          "class_coverage": 0.8919,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia",
+          "total_support": 9,
+          "accepted_count": 6,
+          "abstained_count": 3,
+          "class_coverage": 0.6667,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia with thrombocytopenia",
+          "total_support": 2,
+          "accepted_count": 1,
+          "abstained_count": 1,
+          "class_coverage": 0.5,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Macrocytic anemia",
+          "total_support": 3,
+          "accepted_count": 1,
+          "abstained_count": 2,
+          "class_coverage": 0.3333,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic hypochromic anemia",
+          "total_support": 54,
+          "accepted_count": 50,
+          "abstained_count": 4,
+          "class_coverage": 0.9259,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic normochromic anemia",
+          "total_support": 51,
+          "accepted_count": 37,
+          "abstained_count": 14,
+          "class_coverage": 0.7255,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Other microcytic anemia",
+          "total_support": 11,
+          "accepted_count": 5,
+          "abstained_count": 6,
+          "class_coverage": 0.4545,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Thrombocytopenia",
+          "total_support": 15,
+          "accepted_count": 14,
+          "abstained_count": 1,
+          "class_coverage": 0.9333,
+          "selective_recall": 1.0
+        }
+      ]
+    },
+    {
+      "policy_id": "E_ood_and_plausibility",
+      "policy_label": "E. OOD + Input Plausibility Rejection",
+      "thresholds_used": {
+        "max_ood_distance": 1.779,
+        "block_severe_invalid": true
+      },
+      "total_samples": 247,
+      "accepted_count": 234,
+      "abstained_count": 13,
+      "coverage": 0.9474,
+      "abstention_rate": 0.0526,
+      "selective_accuracy": 0.9872,
+      "selective_risk": 0.0128,
+      "selective_macro_f1": 0.9528,
+      "accepted_classes_count": 9,
+      "total_classes_count": 9,
+      "dropped_classes": [],
+      "abstention_reason_counts": {
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_INVALID_INPUT": 5
+      },
+      "per_class_selective": [
+        {
+          "class_label": "Healthy",
+          "total_support": 65,
+          "accepted_count": 64,
+          "abstained_count": 1,
+          "class_coverage": 0.9846,
+          "selective_recall": 0.9844
+        },
+        {
+          "class_label": "Iron deficiency anemia",
+          "total_support": 37,
+          "accepted_count": 34,
+          "abstained_count": 3,
+          "class_coverage": 0.9189,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia",
+          "total_support": 9,
+          "accepted_count": 9,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia with thrombocytopenia",
+          "total_support": 2,
+          "accepted_count": 2,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Macrocytic anemia",
+          "total_support": 3,
+          "accepted_count": 3,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 0.6667
+        },
+        {
+          "class_label": "Normocytic hypochromic anemia",
+          "total_support": 54,
+          "accepted_count": 50,
+          "abstained_count": 4,
+          "class_coverage": 0.9259,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic normochromic anemia",
+          "total_support": 51,
+          "accepted_count": 48,
+          "abstained_count": 3,
+          "class_coverage": 0.9412,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Other microcytic anemia",
+          "total_support": 11,
+          "accepted_count": 9,
+          "abstained_count": 2,
+          "class_coverage": 0.8182,
+          "selective_recall": 0.8889
+        },
+        {
+          "class_label": "Thrombocytopenia",
+          "total_support": 15,
+          "accepted_count": 15,
+          "abstained_count": 0,
+          "class_coverage": 1.0,
+          "selective_recall": 1.0
+        }
+      ]
+    },
+    {
+      "policy_id": "F_combined_policy",
+      "policy_label": "F. Combined Uncertainty + Quality Policy",
+      "thresholds_used": {
+        "min_confidence": 0.7,
+        "max_normalized_entropy": 0.62,
+        "min_margin": 0.45,
+        "max_ood_distance": 1.779,
+        "block_severe_invalid": true,
+        "block_suspicious": false
+      },
+      "total_samples": 247,
+      "accepted_count": 190,
+      "abstained_count": 57,
+      "coverage": 0.7692,
+      "abstention_rate": 0.2308,
+      "selective_accuracy": 1.0,
+      "selective_risk": 0.0,
+      "selective_macro_f1": 1.0,
+      "accepted_classes_count": 9,
+      "total_classes_count": 9,
+      "dropped_classes": [],
+      "abstention_reason_counts": {
+        "ABSTAIN_LOW_CONFIDENCE": 52,
+        "ABSTAIN_LOW_MARGIN": 38,
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_HIGH_ENTROPY": 8,
+        "ABSTAIN_INVALID_INPUT": 5
+      },
+      "per_class_selective": [
+        {
+          "class_label": "Healthy",
+          "total_support": 65,
+          "accepted_count": 58,
+          "abstained_count": 7,
+          "class_coverage": 0.8923,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Iron deficiency anemia",
+          "total_support": 37,
+          "accepted_count": 28,
+          "abstained_count": 9,
+          "class_coverage": 0.7568,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia",
+          "total_support": 9,
+          "accepted_count": 6,
+          "abstained_count": 3,
+          "class_coverage": 0.6667,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia with thrombocytopenia",
+          "total_support": 2,
+          "accepted_count": 1,
+          "abstained_count": 1,
+          "class_coverage": 0.5,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Macrocytic anemia",
+          "total_support": 3,
+          "accepted_count": 1,
+          "abstained_count": 2,
+          "class_coverage": 0.3333,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic hypochromic anemia",
+          "total_support": 54,
+          "accepted_count": 45,
+          "abstained_count": 9,
+          "class_coverage": 0.8333,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic normochromic anemia",
+          "total_support": 51,
+          "accepted_count": 33,
+          "abstained_count": 18,
+          "class_coverage": 0.6471,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Other microcytic anemia",
+          "total_support": 11,
+          "accepted_count": 5,
+          "abstained_count": 6,
+          "class_coverage": 0.4545,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Thrombocytopenia",
+          "total_support": 15,
+          "accepted_count": 13,
+          "abstained_count": 2,
+          "class_coverage": 0.8667,
+          "selective_recall": 1.0
+        }
+      ]
+    },
+    {
+      "policy_id": "G1_sigmoid_combined",
+      "policy_label": "G1. Sigmoid-Calibrated + Combined Policy",
+      "thresholds_used": {
+        "min_confidence": 0.7,
+        "max_normalized_entropy": 0.62,
+        "min_margin": 0.45,
+        "max_ood_distance": 1.779,
+        "block_severe_invalid": true,
+        "block_suspicious": false
+      },
+      "total_samples": 247,
+      "accepted_count": 220,
+      "abstained_count": 27,
+      "coverage": 0.8907,
+      "abstention_rate": 0.1093,
+      "selective_accuracy": 0.9909,
+      "selective_risk": 0.0091,
+      "selective_macro_f1": 0.9527,
+      "accepted_classes_count": 9,
+      "total_classes_count": 9,
+      "dropped_classes": [],
+      "abstention_reason_counts": {
+        "ABSTAIN_LOW_CONFIDENCE": 18,
+        "ABSTAIN_LOW_MARGIN": 13,
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_INVALID_INPUT": 5,
+        "ABSTAIN_HIGH_ENTROPY": 1
+      },
+      "per_class_selective": [
+        {
+          "class_label": "Healthy",
+          "total_support": 65,
+          "accepted_count": 63,
+          "abstained_count": 2,
+          "class_coverage": 0.9692,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Iron deficiency anemia",
+          "total_support": 37,
+          "accepted_count": 31,
+          "abstained_count": 6,
+          "class_coverage": 0.8378,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia",
+          "total_support": 9,
+          "accepted_count": 7,
+          "abstained_count": 2,
+          "class_coverage": 0.7778,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia with thrombocytopenia",
+          "total_support": 2,
+          "accepted_count": 1,
+          "abstained_count": 1,
+          "class_coverage": 0.5,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Macrocytic anemia",
+          "total_support": 3,
+          "accepted_count": 2,
+          "abstained_count": 1,
+          "class_coverage": 0.6667,
+          "selective_recall": 0.5
+        },
+        {
+          "class_label": "Normocytic hypochromic anemia",
+          "total_support": 54,
+          "accepted_count": 49,
+          "abstained_count": 5,
+          "class_coverage": 0.9074,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic normochromic anemia",
+          "total_support": 51,
+          "accepted_count": 45,
+          "abstained_count": 6,
+          "class_coverage": 0.8824,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Other microcytic anemia",
+          "total_support": 11,
+          "accepted_count": 8,
+          "abstained_count": 3,
+          "class_coverage": 0.7273,
+          "selective_recall": 0.875
+        },
+        {
+          "class_label": "Thrombocytopenia",
+          "total_support": 15,
+          "accepted_count": 14,
+          "abstained_count": 1,
+          "class_coverage": 0.9333,
+          "selective_recall": 1.0
+        }
+      ]
+    },
+    {
+      "policy_id": "G2_isotonic_combined",
+      "policy_label": "G2. Isotonic-Calibrated + Combined Policy",
+      "thresholds_used": {
+        "min_confidence": 0.7,
+        "max_normalized_entropy": 0.62,
+        "min_margin": 0.45,
+        "max_ood_distance": 1.779,
+        "block_severe_invalid": true,
+        "block_suspicious": false
+      },
+      "total_samples": 247,
+      "accepted_count": 223,
+      "abstained_count": 24,
+      "coverage": 0.9028,
+      "abstention_rate": 0.0972,
+      "selective_accuracy": 0.9865,
+      "selective_risk": 0.0135,
+      "selective_macro_f1": 0.9341,
+      "accepted_classes_count": 9,
+      "total_classes_count": 9,
+      "dropped_classes": [],
+      "abstention_reason_counts": {
+        "ABSTAIN_LOW_CONFIDENCE": 12,
+        "ABSTAIN_LOW_MARGIN": 12,
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_INVALID_INPUT": 5,
+        "ABSTAIN_HIGH_ENTROPY": 1
+      },
+      "per_class_selective": [
+        {
+          "class_label": "Healthy",
+          "total_support": 65,
+          "accepted_count": 64,
+          "abstained_count": 1,
+          "class_coverage": 0.9846,
+          "selective_recall": 0.9844
+        },
+        {
+          "class_label": "Iron deficiency anemia",
+          "total_support": 37,
+          "accepted_count": 31,
+          "abstained_count": 6,
+          "class_coverage": 0.8378,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia",
+          "total_support": 9,
+          "accepted_count": 8,
+          "abstained_count": 1,
+          "class_coverage": 0.8889,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Leukemia with thrombocytopenia",
+          "total_support": 2,
+          "accepted_count": 1,
+          "abstained_count": 1,
+          "class_coverage": 0.5,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Macrocytic anemia",
+          "total_support": 3,
+          "accepted_count": 2,
+          "abstained_count": 1,
+          "class_coverage": 0.6667,
+          "selective_recall": 0.5
+        },
+        {
+          "class_label": "Normocytic hypochromic anemia",
+          "total_support": 54,
+          "accepted_count": 49,
+          "abstained_count": 5,
+          "class_coverage": 0.9074,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Normocytic normochromic anemia",
+          "total_support": 51,
+          "accepted_count": 45,
+          "abstained_count": 6,
+          "class_coverage": 0.8824,
+          "selective_recall": 1.0
+        },
+        {
+          "class_label": "Other microcytic anemia",
+          "total_support": 11,
+          "accepted_count": 9,
+          "abstained_count": 2,
+          "class_coverage": 0.8182,
+          "selective_recall": 0.8889
+        },
+        {
+          "class_label": "Thrombocytopenia",
+          "total_support": 15,
+          "accepted_count": 14,
+          "abstained_count": 1,
+          "class_coverage": 0.9333,
+          "selective_recall": 1.0
+        }
+      ]
+    }
+  ],
+  "all_models_combined_comparison": [
+    {
+      "model_key": "logistic_regression",
+      "display_name": "Logistic Regression",
+      "baseline_accuracy": 0.753,
+      "baseline_risk": 0.247,
+      "combined_coverage": 0.3563,
+      "combined_accepted": 88,
+      "combined_abstained": 159,
+      "combined_selective_accuracy": 0.9773,
+      "combined_selective_risk": 0.0227,
+      "combined_selective_macro_f1": 0.8654,
+      "abstention_reason_counts": {
+        "ABSTAIN_LOW_CONFIDENCE": 150,
+        "ABSTAIN_HIGH_ENTROPY": 46,
+        "ABSTAIN_LOW_MARGIN": 135,
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_INVALID_INPUT": 5
+      }
+    },
+    {
+      "model_key": "logistic_regression_balanced",
+      "display_name": "Logistic Regression (Balanced)",
+      "baseline_accuracy": 0.668,
+      "baseline_risk": 0.332,
+      "combined_coverage": 0.3401,
+      "combined_accepted": 84,
+      "combined_abstained": 163,
+      "combined_selective_accuracy": 0.8214,
+      "combined_selective_risk": 0.1786,
+      "combined_selective_macro_f1": 0.6619,
+      "abstention_reason_counts": {
+        "ABSTAIN_LOW_CONFIDENCE": 150,
+        "ABSTAIN_HIGH_ENTROPY": 90,
+        "ABSTAIN_LOW_MARGIN": 132,
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_INVALID_INPUT": 5
+      }
+    },
+    {
+      "model_key": "decision_tree",
+      "display_name": "Decision Tree Classifier",
+      "baseline_accuracy": 1.0,
+      "baseline_risk": 0.0,
+      "combined_coverage": 0.9474,
+      "combined_accepted": 234,
+      "combined_abstained": 13,
+      "combined_selective_accuracy": 1.0,
+      "combined_selective_risk": 0.0,
+      "combined_selective_macro_f1": 1.0,
+      "abstention_reason_counts": {
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_INVALID_INPUT": 5
+      }
+    },
+    {
+      "model_key": "random_forest",
+      "display_name": "Random Forest Classifier",
+      "baseline_accuracy": 0.9798,
+      "baseline_risk": 0.0202,
+      "combined_coverage": 0.7976,
+      "combined_accepted": 197,
+      "combined_abstained": 50,
+      "combined_selective_accuracy": 1.0,
+      "combined_selective_risk": 0.0,
+      "combined_selective_macro_f1": 1.0,
+      "abstention_reason_counts": {
+        "ABSTAIN_LOW_CONFIDENCE": 44,
+        "ABSTAIN_LOW_MARGIN": 36,
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_HIGH_ENTROPY": 8,
+        "ABSTAIN_INVALID_INPUT": 5
+      }
+    },
+    {
+      "model_key": "random_forest_balanced",
+      "display_name": "Random Forest (Balanced)",
+      "baseline_accuracy": 0.9838,
+      "baseline_risk": 0.0162,
+      "combined_coverage": 0.7692,
+      "combined_accepted": 190,
+      "combined_abstained": 57,
+      "combined_selective_accuracy": 1.0,
+      "combined_selective_risk": 0.0,
+      "combined_selective_macro_f1": 1.0,
+      "abstention_reason_counts": {
+        "ABSTAIN_LOW_CONFIDENCE": 52,
+        "ABSTAIN_LOW_MARGIN": 38,
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_HIGH_ENTROPY": 8,
+        "ABSTAIN_INVALID_INPUT": 5
+      }
+    },
+    {
+      "model_key": "extra_trees",
+      "display_name": "Extra Trees Classifier",
+      "baseline_accuracy": 0.8947,
+      "baseline_risk": 0.1053,
+      "combined_coverage": 0.5506,
+      "combined_accepted": 136,
+      "combined_abstained": 111,
+      "combined_selective_accuracy": 0.9853,
+      "combined_selective_risk": 0.0147,
+      "combined_selective_macro_f1": 0.8386,
+      "abstention_reason_counts": {
+        "ABSTAIN_LOW_CONFIDENCE": 108,
+        "ABSTAIN_HIGH_ENTROPY": 37,
+        "ABSTAIN_LOW_MARGIN": 87,
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_INVALID_INPUT": 5
+      }
+    },
+    {
+      "model_key": "hist_gradient_boosting",
+      "display_name": "HistGradientBoosting Classifier",
+      "baseline_accuracy": 0.9757,
+      "baseline_risk": 0.0243,
+      "combined_coverage": 0.9433,
+      "combined_accepted": 233,
+      "combined_abstained": 14,
+      "combined_selective_accuracy": 0.9785,
+      "combined_selective_risk": 0.0215,
+      "combined_selective_macro_f1": 0.8939,
+      "abstention_reason_counts": {
+        "ABSTAIN_OUT_OF_DISTRIBUTION": 13,
+        "ABSTAIN_INVALID_INPUT": 5,
+        "ABSTAIN_LOW_CONFIDENCE": 2,
+        "ABSTAIN_LOW_MARGIN": 2
+      }
+    }
+  ]
+}

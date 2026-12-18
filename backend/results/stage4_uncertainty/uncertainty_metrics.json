@@ -1,0 +1,1558 @@
+{
+  "summary": {
+    "stage": "Stage 4: Uncertainty-Aware ML, Calibration & Selective Prediction",
+    "generated_at": "2026-11-29T12:04:53.218384+00:00",
+    "dataset_name": "diagnosed_cbc_data_v4.csv",
+    "random_seed": 42,
+    "original_rows": 1281,
+    "deduplicated_rows": 1232,
+    "train_rows": 985,
+    "test_rows": 247,
+    "canonical_classes": [
+      "Healthy",
+      "Iron deficiency anemia",
+      "Leukemia",
+      "Leukemia with thrombocytopenia",
+      "Macrocytic anemia",
+      "Normocytic hypochromic anemia",
+      "Normocytic normochromic anemia",
+      "Other microcytic anemia",
+      "Thrombocytopenia"
+    ],
+    "feature_columns": [
+      "WBC",
+      "LYMp",
+      "NEUTp",
+      "LYMn",
+      "NEUTn",
+      "RBC",
+      "HGB",
+      "HCT",
+      "MCV",
+      "MCH",
+      "MCHC",
+      "PLT",
+      "PDW",
+      "PCT"
+    ],
+    "evaluated_models": [
+      "logistic_regression",
+      "logistic_regression_balanced",
+      "decision_tree",
+      "random_forest",
+      "random_forest_balanced",
+      "extra_trees",
+      "hist_gradient_boosting"
+    ],
+    "primary_reference_model": "random_forest_balanced",
+    "recommended_thresholds": {
+      "min_confidence": 0.7,
+      "max_normalized_entropy": 0.62,
+      "min_margin": 0.45,
+      "max_ood_distance": 1.779,
+      "block_severe_invalid": true,
+      "block_suspicious": false
+    },
+    "safety_notice": "Experimental research prototype only. Model probabilities and thresholds are NOT clinically validated and must not be used to diagnose patients or guide medical care."
+  },
+  "models": {
+    "logistic_regression": {
+      "model_key": "logistic_regression",
+      "display_name": "Logistic Regression",
+      "limitation_note": "Linear decision boundaries struggle on non-linear multi-threshold CBC classes.",
+      "test_samples": 247,
+      "accuracy": 0.753,
+      "mean_confidence": 0.6487,
+      "median_confidence": 0.6304,
+      "mean_entropy": 0.9342,
+      "mean_normalized_entropy": 0.4252,
+      "mean_margin": 0.4504,
+      "median_margin": 0.383,
+      "ensemble_vote_stability": null,
+      "correct_samples": {
+        "count": 186,
+        "mean_confidence": 0.6865,
+        "mean_normalized_entropy": 0.3903,
+        "mean_margin": 0.4994
+      },
+      "incorrect_samples": {
+        "count": 61,
+        "mean_confidence": 0.5335,
+        "mean_normalized_entropy": 0.5315,
+        "mean_margin": 0.3011
+      },
+      "distributions": {
+        "confidence": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 0
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 0
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 4
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 25
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 41
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 45
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 35
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 27
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 22
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 48
+          }
+        ],
+        "normalized_entropy": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 32
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 19
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 19
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 25
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 47
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 51
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 27
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 24
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 3
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 0
+          }
+        ],
+        "margin": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 39
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 27
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 33
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 29
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 21
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 21
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 8
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 17
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 18
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 34
+          }
+        ]
+      }
+    },
+    "logistic_regression_balanced": {
+      "model_key": "logistic_regression_balanced",
+      "display_name": "Logistic Regression (Balanced)",
+      "limitation_note": "Class weighting raises minority recall at the expense of lower calibration sharpness.",
+      "test_samples": 247,
+      "accuracy": 0.668,
+      "mean_confidence": 0.6122,
+      "median_confidence": 0.5962,
+      "mean_entropy": 1.0632,
+      "mean_normalized_entropy": 0.4839,
+      "mean_margin": 0.4232,
+      "median_margin": 0.411,
+      "ensemble_vote_stability": null,
+      "correct_samples": {
+        "count": 165,
+        "mean_confidence": 0.6433,
+        "mean_normalized_entropy": 0.4582,
+        "mean_margin": 0.4656
+      },
+      "incorrect_samples": {
+        "count": 82,
+        "mean_confidence": 0.5496,
+        "mean_normalized_entropy": 0.5357,
+        "mean_margin": 0.3378
+      },
+      "distributions": {
+        "confidence": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 0
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 0
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 15
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 36
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 47
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 28
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 24
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 33
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 35
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 29
+          }
+        ],
+        "normalized_entropy": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 18
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 11
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 25
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 32
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 28
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 36
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 48
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 38
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 11
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 0
+          }
+        ],
+        "margin": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 53
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 33
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 24
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 11
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 23
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 25
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 18
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 18
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 22
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 20
+          }
+        ]
+      }
+    },
+    "decision_tree": {
+      "model_key": "decision_tree",
+      "display_name": "Decision Tree Classifier",
+      "limitation_note": "Pure single-tree leaves emit degenerate 0/1 probabilities (severe overconfidence risk).",
+      "test_samples": 247,
+      "accuracy": 1.0,
+      "mean_confidence": 1.0,
+      "median_confidence": 1.0,
+      "mean_entropy": 0.0,
+      "mean_normalized_entropy": 0.0,
+      "mean_margin": 1.0,
+      "median_margin": 1.0,
+      "ensemble_vote_stability": null,
+      "correct_samples": {
+        "count": 247,
+        "mean_confidence": 1.0,
+        "mean_normalized_entropy": 0.0,
+        "mean_margin": 1.0
+      },
+      "incorrect_samples": {
+        "count": 0,
+        "mean_confidence": null,
+        "mean_normalized_entropy": null,
+        "mean_margin": null
+      },
+      "distributions": {
+        "confidence": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 0
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 0
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 0
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 0
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 0
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 0
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 0
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 0
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 0
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 247
+          }
+        ],
+        "normalized_entropy": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 247
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 0
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 0
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 0
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 0
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 0
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 0
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 0
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 0
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 0
+          }
+        ],
+        "margin": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 0
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 0
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 0
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 0
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 0
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 0
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 0
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 0
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 0
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 247
+          }
+        ]
+      }
+    },
+    "random_forest": {
+      "model_key": "random_forest",
+      "display_name": "Random Forest Classifier",
+      "limitation_note": "Tree-averaged vote proportions can be under-confident on multiclass problems without calibration.",
+      "test_samples": 247,
+      "accuracy": 0.9798,
+      "mean_confidence": 0.8674,
+      "median_confidence": 0.935,
+      "mean_entropy": 0.4227,
+      "mean_normalized_entropy": 0.1924,
+      "mean_margin": 0.7881,
+      "median_margin": 0.9,
+      "ensemble_vote_stability": 0.8674,
+      "correct_samples": {
+        "count": 242,
+        "mean_confidence": 0.8738,
+        "mean_normalized_entropy": 0.1861,
+        "mean_margin": 0.7991
+      },
+      "incorrect_samples": {
+        "count": 5,
+        "mean_confidence": 0.56,
+        "mean_normalized_entropy": 0.4956,
+        "mean_margin": 0.258
+      },
+      "distributions": {
+        "confidence": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 0
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 0
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 0
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 2
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 7
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 18
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 19
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 19
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 31
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 151
+          }
+        ],
+        "normalized_entropy": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 107
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 44
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 29
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 20
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 24
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 15
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 6
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 1
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 1
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 0
+          }
+        ],
+        "margin": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 1
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 9
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 10
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 11
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 12
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 17
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 5
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 18
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 39
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 125
+          }
+        ]
+      }
+    },
+    "random_forest_balanced": {
+      "model_key": "random_forest_balanced",
+      "display_name": "Random Forest (Balanced)",
+      "limitation_note": "Balanced bootstrap weights improve minority F1; probabilities reflect weighted votes.",
+      "test_samples": 247,
+      "accuracy": 0.9838,
+      "mean_confidence": 0.8407,
+      "median_confidence": 0.89,
+      "mean_entropy": 0.5046,
+      "mean_normalized_entropy": 0.2297,
+      "mean_margin": 0.7486,
+      "median_margin": 0.825,
+      "ensemble_vote_stability": 0.8407,
+      "correct_samples": {
+        "count": 243,
+        "mean_confidence": 0.8469,
+        "mean_normalized_entropy": 0.2245,
+        "mean_margin": 0.7591
+      },
+      "incorrect_samples": {
+        "count": 4,
+        "mean_confidence": 0.4688,
+        "mean_normalized_entropy": 0.5407,
+        "mean_margin": 0.115
+      },
+      "distributions": {
+        "confidence": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 0
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 0
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 0
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 1
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 12
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 21
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 18
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 20
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 57
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 118
+          }
+        ],
+        "normalized_entropy": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 83
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 39
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 40
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 31
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 22
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 21
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 7
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 4
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 0
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 0
+          }
+        ],
+        "margin": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 8
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 8
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 11
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 7
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 9
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 18
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 15
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 33
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 39
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 99
+          }
+        ]
+      }
+    },
+    "extra_trees": {
+      "model_key": "extra_trees",
+      "display_name": "Extra Trees Classifier",
+      "limitation_note": "Randomized split thresholds smooth probabilities but reduce sharpness on minority classes.",
+      "test_samples": 247,
+      "accuracy": 0.8947,
+      "mean_confidence": 0.7457,
+      "median_confidence": 0.765,
+      "mean_entropy": 0.7179,
+      "mean_normalized_entropy": 0.3267,
+      "mean_margin": 0.6097,
+      "median_margin": 0.65,
+      "ensemble_vote_stability": 0.7457,
+      "correct_samples": {
+        "count": 221,
+        "mean_confidence": 0.7752,
+        "mean_normalized_entropy": 0.295,
+        "mean_margin": 0.6521
+      },
+      "incorrect_samples": {
+        "count": 26,
+        "mean_confidence": 0.4948,
+        "mean_normalized_entropy": 0.5966,
+        "mean_margin": 0.2498
+      },
+      "distributions": {
+        "confidence": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 0
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 0
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 3
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 15
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 29
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 21
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 40
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 21
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 31
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 87
+          }
+        ],
+        "normalized_entropy": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 75
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 15
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 17
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 31
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 36
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 30
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 26
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 15
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 2
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 0
+          }
+        ],
+        "margin": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 16
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 21
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 23
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 14
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 32
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 11
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 20
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 17
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 18
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 75
+          }
+        ]
+      }
+    },
+    "hist_gradient_boosting": {
+      "model_key": "hist_gradient_boosting",
+      "display_name": "HistGradientBoosting Classifier",
+      "limitation_note": "Boosted log-odds can produce sharp confidence on rare or near-boundary samples.",
+      "test_samples": 247,
+      "accuracy": 0.9757,
+      "mean_confidence": 0.9946,
+      "median_confidence": 1.0,
+      "mean_entropy": 0.0148,
+      "mean_normalized_entropy": 0.0067,
+      "mean_margin": 0.9894,
+      "median_margin": 1.0,
+      "ensemble_vote_stability": null,
+      "correct_samples": {
+        "count": 241,
+        "mean_confidence": 0.9964,
+        "mean_normalized_entropy": 0.0044,
+        "mean_margin": 0.9929
+      },
+      "incorrect_samples": {
+        "count": 6,
+        "mean_confidence": 0.9228,
+        "mean_normalized_entropy": 0.1002,
+        "mean_margin": 0.8496
+      },
+      "distributions": {
+        "confidence": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 0
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 0
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 0
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 0
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 0
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 1
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 1
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 0
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 0
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 245
+          }
+        ],
+        "normalized_entropy": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 240
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 5
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 0
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 2
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 0
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 0
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 0
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 0
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 0
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 0
+          }
+        ],
+        "margin": [
+          {
+            "range_label": "0.00\u20130.10",
+            "bin_start": 0.0,
+            "bin_end": 0.1,
+            "count": 1
+          },
+          {
+            "range_label": "0.10\u20130.20",
+            "bin_start": 0.1,
+            "bin_end": 0.2,
+            "count": 0
+          },
+          {
+            "range_label": "0.20\u20130.30",
+            "bin_start": 0.2,
+            "bin_end": 0.3,
+            "count": 0
+          },
+          {
+            "range_label": "0.30\u20130.40",
+            "bin_start": 0.3,
+            "bin_end": 0.4,
+            "count": 1
+          },
+          {
+            "range_label": "0.40\u20130.50",
+            "bin_start": 0.4,
+            "bin_end": 0.5,
+            "count": 0
+          },
+          {
+            "range_label": "0.50\u20130.60",
+            "bin_start": 0.5,
+            "bin_end": 0.6,
+            "count": 0
+          },
+          {
+            "range_label": "0.60\u20130.70",
+            "bin_start": 0.6,
+            "bin_end": 0.7,
+            "count": 0
+          },
+          {
+            "range_label": "0.70\u20130.80",
+            "bin_start": 0.7,
+            "bin_end": 0.8,
+            "count": 0
+          },
+          {
+            "range_label": "0.80\u20130.90",
+            "bin_start": 0.8,
+            "bin_end": 0.9,
+            "count": 5
+          },
+          {
+            "range_label": "0.90\u20131.00",
+            "bin_start": 0.9,
+            "bin_end": 1.0,
+            "count": 240
+          }
+        ]
+      }
+    }
+  }
+}

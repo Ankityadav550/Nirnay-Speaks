@@ -1,0 +1,3897 @@
+{
+  "methodology": "5-fold Stratified CV Sigmoid (Platt) & Isotonic calibration fitted strictly on X_train (n=985). Never fitted on X_test.",
+  "models": {
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "notes": {
+        "sigmoid": "5-fold CV Platt/sigmoid calibration on X_train.",
+        "isotonic": "5-fold CV isotonic calibration on X_train; rare classes (n=9 train) may overfit."
+      },
+      "uncalibrated": {
+        "multiclass_brier_score": 0.4025,
+        "log_loss": 1.1511,
+        "ece": 0.1537,
+        "accuracy": 0.753,
+        "mean_confidence": 0.6487,
+        "correct_mean_confidence": 0.6865,
+        "incorrect_mean_confidence": 0.5335,
+        "confidence_separation_gap": 0.153,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 4,
+            "mean_confidence": 0.2765,
+            "empirical_accuracy": 0.25,
+            "calibration_gap": 0.0265
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 25,
+            "mean_confidence": 0.3555,
+            "empirical_accuracy": 0.44,
+            "calibration_gap": 0.0845
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 41,
+            "mean_confidence": 0.4501,
+            "empirical_accuracy": 0.6098,
+            "calibration_gap": 0.1596
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 45,
+            "mean_confidence": 0.5447,
+            "empirical_accuracy": 0.6667,
+            "calibration_gap": 0.122
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 35,
+            "mean_confidence": 0.6458,
+            "empirical_accuracy": 0.8857,
+            "calibration_gap": 0.2399
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 27,
+            "mean_confidence": 0.7378,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.2622
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 22,
+            "mean_confidence": 0.8525,
+            "empirical_accuracy": 0.9545,
+            "calibration_gap": 0.102
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 48,
+            "mean_confidence": 0.9582,
+            "empirical_accuracy": 0.8333,
+            "calibration_gap": 0.1249
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0678,
+            "ovr_ece_5bin": 0.0466,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.038,
+            "ovr_ece_5bin": 0.0306,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0364,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0057,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0107,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1023,
+            "ovr_ece_5bin": 0.0594,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0805,
+            "ovr_ece_5bin": 0.0731,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0341,
+            "ovr_ece_5bin": 0.0186,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0269,
+            "ovr_ece_5bin": 0.0303,
+            "note": null
+          }
+        ]
+      },
+      "sigmoid": {
+        "multiclass_brier_score": 0.6434,
+        "log_loss": 1.3386,
+        "ece": 0.2664,
+        "accuracy": 0.5992,
+        "mean_confidence": 0.3328,
+        "correct_mean_confidence": 0.3575,
+        "incorrect_mean_confidence": 0.296,
+        "confidence_separation_gap": 0.0615,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 104,
+            "mean_confidence": 0.2759,
+            "empirical_accuracy": 0.4519,
+            "calibration_gap": 0.176
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 101,
+            "mean_confidence": 0.3458,
+            "empirical_accuracy": 0.5842,
+            "calibration_gap": 0.2384
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 35,
+            "mean_confidence": 0.4272,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.5728
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 7,
+            "mean_confidence": 0.5206,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.4794
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1459,
+            "ovr_ece_5bin": 0.1157,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0693,
+            "ovr_ece_5bin": 0.1014,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0318,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0073,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0112,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1565,
+            "ovr_ece_5bin": 0.0706,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1371,
+            "ovr_ece_5bin": 0.0912,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0384,
+            "ovr_ece_5bin": 0.01,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0459,
+            "ovr_ece_5bin": 0.0065,
+            "note": null
+          }
+        ]
+      },
+      "isotonic": {
+        "multiclass_brier_score": 0.442,
+        "log_loss": 0.9703,
+        "ece": 0.1756,
+        "accuracy": 0.7247,
+        "mean_confidence": 0.5618,
+        "correct_mean_confidence": 0.5964,
+        "incorrect_mean_confidence": 0.4709,
+        "confidence_separation_gap": 0.1255,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 4,
+            "mean_confidence": 0.2693,
+            "empirical_accuracy": 0.25,
+            "calibration_gap": 0.0193
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 24,
+            "mean_confidence": 0.3542,
+            "empirical_accuracy": 0.2917,
+            "calibration_gap": 0.0625
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 51,
+            "mean_confidence": 0.4521,
+            "empirical_accuracy": 0.5294,
+            "calibration_gap": 0.0773
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 73,
+            "mean_confidence": 0.5553,
+            "empirical_accuracy": 0.7945,
+            "calibration_gap": 0.2392
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 68,
+            "mean_confidence": 0.6558,
+            "empirical_accuracy": 0.8971,
+            "calibration_gap": 0.2413
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 19,
+            "mean_confidence": 0.7466,
+            "empirical_accuracy": 0.9474,
+            "calibration_gap": 0.2008
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 7,
+            "mean_confidence": 0.8413,
+            "empirical_accuracy": 0.8571,
+            "calibration_gap": 0.0158
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 1,
+            "mean_confidence": 0.9333,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0667
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.08,
+            "ovr_ece_5bin": 0.1079,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0564,
+            "ovr_ece_5bin": 0.0563,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0274,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0066,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0103,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1023,
+            "ovr_ece_5bin": 0.0473,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0963,
+            "ovr_ece_5bin": 0.093,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0319,
+            "ovr_ece_5bin": 0.0333,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0309,
+            "ovr_ece_5bin": 0.0223,
+            "note": null
+          }
+        ]
+      }
+    },
+    "logistic_regression_balanced": {
+      "display_name": "Logistic Regression (Balanced)",
+      "notes": {
+        "sigmoid": "5-fold CV Platt/sigmoid calibration on X_train.",
+        "isotonic": "5-fold CV isotonic calibration on X_train; rare classes (n=9 train) may overfit."
+      },
+      "uncalibrated": {
+        "multiclass_brier_score": 0.526,
+        "log_loss": 1.4784,
+        "ece": 0.1424,
+        "accuracy": 0.668,
+        "mean_confidence": 0.6122,
+        "correct_mean_confidence": 0.6433,
+        "incorrect_mean_confidence": 0.5496,
+        "confidence_separation_gap": 0.0937,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 15,
+            "mean_confidence": 0.2632,
+            "empirical_accuracy": 0.4667,
+            "calibration_gap": 0.2035
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 36,
+            "mean_confidence": 0.3567,
+            "empirical_accuracy": 0.4444,
+            "calibration_gap": 0.0878
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 47,
+            "mean_confidence": 0.4439,
+            "empirical_accuracy": 0.6596,
+            "calibration_gap": 0.2157
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 28,
+            "mean_confidence": 0.5519,
+            "empirical_accuracy": 0.6786,
+            "calibration_gap": 0.1267
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 24,
+            "mean_confidence": 0.6544,
+            "empirical_accuracy": 0.8333,
+            "calibration_gap": 0.1789
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 33,
+            "mean_confidence": 0.7469,
+            "empirical_accuracy": 0.6667,
+            "calibration_gap": 0.0802
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 35,
+            "mean_confidence": 0.8491,
+            "empirical_accuracy": 0.8571,
+            "calibration_gap": 0.008
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 29,
+            "mean_confidence": 0.9671,
+            "empirical_accuracy": 0.6897,
+            "calibration_gap": 0.2775
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.085,
+            "ovr_ece_5bin": 0.0832,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.048,
+            "ovr_ece_5bin": 0.0254,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0435,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0069,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0217,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1312,
+            "ovr_ece_5bin": 0.0904,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1029,
+            "ovr_ece_5bin": 0.0572,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0422,
+            "ovr_ece_5bin": 0.0614,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0445,
+            "ovr_ece_5bin": 0.0512,
+            "note": null
+          }
+        ]
+      },
+      "sigmoid": {
+        "multiclass_brier_score": 0.658,
+        "log_loss": 1.3749,
+        "ece": 0.2331,
+        "accuracy": 0.5587,
+        "mean_confidence": 0.3256,
+        "correct_mean_confidence": 0.3524,
+        "incorrect_mean_confidence": 0.2917,
+        "confidence_separation_gap": 0.0608,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 112,
+            "mean_confidence": 0.2705,
+            "empirical_accuracy": 0.4107,
+            "calibration_gap": 0.1402
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 97,
+            "mean_confidence": 0.3453,
+            "empirical_accuracy": 0.5567,
+            "calibration_gap": 0.2114
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 33,
+            "mean_confidence": 0.4253,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.5747
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 5,
+            "mean_confidence": 0.5194,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.4806
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1473,
+            "ovr_ece_5bin": 0.1094,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0729,
+            "ovr_ece_5bin": 0.0989,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0325,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0075,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0109,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1585,
+            "ovr_ece_5bin": 0.0534,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1433,
+            "ovr_ece_5bin": 0.0948,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0387,
+            "ovr_ece_5bin": 0.0025,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0465,
+            "ovr_ece_5bin": 0.007,
+            "note": null
+          }
+        ]
+      },
+      "isotonic": {
+        "multiclass_brier_score": 0.462,
+        "log_loss": 0.8962,
+        "ece": 0.1922,
+        "accuracy": 0.7126,
+        "mean_confidence": 0.535,
+        "correct_mean_confidence": 0.5675,
+        "incorrect_mean_confidence": 0.4545,
+        "confidence_separation_gap": 0.113,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 4,
+            "mean_confidence": 0.2731,
+            "empirical_accuracy": 0.0,
+            "calibration_gap": 0.2731
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 37,
+            "mean_confidence": 0.3524,
+            "empirical_accuracy": 0.4595,
+            "calibration_gap": 0.107
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 56,
+            "mean_confidence": 0.4589,
+            "empirical_accuracy": 0.5357,
+            "calibration_gap": 0.0768
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 74,
+            "mean_confidence": 0.5493,
+            "empirical_accuracy": 0.7838,
+            "calibration_gap": 0.2345
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 60,
+            "mean_confidence": 0.6438,
+            "empirical_accuracy": 0.95,
+            "calibration_gap": 0.3062
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 7,
+            "mean_confidence": 0.7506,
+            "empirical_accuracy": 0.8571,
+            "calibration_gap": 0.1065
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 6,
+            "mean_confidence": 0.8459,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.1541
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 3,
+            "mean_confidence": 0.9068,
+            "empirical_accuracy": 0.6667,
+            "calibration_gap": 0.2401
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0878,
+            "ovr_ece_5bin": 0.1374,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0583,
+            "ovr_ece_5bin": 0.0623,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0285,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.007,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0102,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.106,
+            "ovr_ece_5bin": 0.0486,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.1029,
+            "ovr_ece_5bin": 0.0853,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0318,
+            "ovr_ece_5bin": 0.034,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0295,
+            "ovr_ece_5bin": 0.0302,
+            "note": null
+          }
+        ]
+      }
+    },
+    "decision_tree": {
+      "display_name": "Decision Tree Classifier",
+      "notes": {
+        "sigmoid": "5-fold CV Platt/sigmoid calibration on X_train.",
+        "isotonic": "5-fold CV isotonic calibration on X_train; rare classes (n=9 train) may overfit."
+      },
+      "uncalibrated": {
+        "multiclass_brier_score": 0.0,
+        "log_loss": 0.0,
+        "ece": 0.0,
+        "accuracy": 1.0,
+        "mean_confidence": 1.0,
+        "correct_mean_confidence": 1.0,
+        "incorrect_mean_confidence": null,
+        "confidence_separation_gap": null,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 247,
+            "mean_confidence": 1.0,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0,
+            "ovr_ece_5bin": 0.0,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0,
+            "ovr_ece_5bin": 0.0,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0,
+            "ovr_ece_5bin": 0.0,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0,
+            "ovr_ece_5bin": 0.0,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0,
+            "ovr_ece_5bin": 0.0,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0,
+            "ovr_ece_5bin": 0.0,
+            "note": null
+          }
+        ]
+      },
+      "sigmoid": {
+        "multiclass_brier_score": 0.0053,
+        "log_loss": 0.0629,
+        "ece": 0.0606,
+        "accuracy": 1.0,
+        "mean_confidence": 0.9394,
+        "correct_mean_confidence": 0.9394,
+        "incorrect_mean_confidence": null,
+        "confidence_separation_gap": null,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 4,
+            "mean_confidence": 0.752,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.248
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 243,
+            "mean_confidence": 0.9425,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0575
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.001,
+            "ovr_ece_5bin": 0.0215,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0007,
+            "ovr_ece_5bin": 0.0154,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0004,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0001,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0004,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0009,
+            "ovr_ece_5bin": 0.0198,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0007,
+            "ovr_ece_5bin": 0.0177,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0007,
+            "ovr_ece_5bin": 0.0136,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0004,
+            "ovr_ece_5bin": 0.0095,
+            "note": null
+          }
+        ]
+      },
+      "isotonic": {
+        "multiclass_brier_score": 0.0016,
+        "log_loss": 0.0178,
+        "ece": 0.0173,
+        "accuracy": 1.0,
+        "mean_confidence": 0.9827,
+        "correct_mean_confidence": 0.9827,
+        "incorrect_mean_confidence": null,
+        "confidence_separation_gap": null,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 4,
+            "mean_confidence": 0.7922,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.2078
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 243,
+            "mean_confidence": 0.9859,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0141
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0002,
+            "ovr_ece_5bin": 0.0056,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0002,
+            "ovr_ece_5bin": 0.004,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0002,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0002,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0002,
+            "ovr_ece_5bin": 0.0057,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0,
+            "ovr_ece_5bin": 0.004,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0004,
+            "ovr_ece_5bin": 0.0071,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0002,
+            "ovr_ece_5bin": 0.0018,
+            "note": null
+          }
+        ]
+      }
+    },
+    "random_forest": {
+      "display_name": "Random Forest Classifier",
+      "notes": {
+        "sigmoid": "5-fold CV Platt/sigmoid calibration on X_train.",
+        "isotonic": "5-fold CV isotonic calibration on X_train; rare classes (n=9 train) may overfit."
+      },
+      "uncalibrated": {
+        "multiclass_brier_score": 0.073,
+        "log_loss": 0.1757,
+        "ece": 0.1123,
+        "accuracy": 0.9798,
+        "mean_confidence": 0.8674,
+        "correct_mean_confidence": 0.8738,
+        "incorrect_mean_confidence": 0.56,
+        "confidence_separation_gap": 0.3138,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 3,
+            "mean_confidence": 0.3883,
+            "empirical_accuracy": 0.6667,
+            "calibration_gap": 0.2783
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 7,
+            "mean_confidence": 0.4693,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.5307
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 17,
+            "mean_confidence": 0.5715,
+            "empirical_accuracy": 0.8235,
+            "calibration_gap": 0.2521
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 19,
+            "mean_confidence": 0.6529,
+            "empirical_accuracy": 0.9474,
+            "calibration_gap": 0.2945
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 20,
+            "mean_confidence": 0.7508,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.2492
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 33,
+            "mean_confidence": 0.8614,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.1386
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 148,
+            "mean_confidence": 0.9746,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0254
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0109,
+            "ovr_ece_5bin": 0.0385,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0061,
+            "ovr_ece_5bin": 0.022,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0098,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0022,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0064,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0112,
+            "ovr_ece_5bin": 0.0451,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0115,
+            "ovr_ece_5bin": 0.0421,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0086,
+            "ovr_ece_5bin": 0.024,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0063,
+            "ovr_ece_5bin": 0.0293,
+            "note": null
+          }
+        ]
+      },
+      "sigmoid": {
+        "multiclass_brier_score": 0.0477,
+        "log_loss": 0.1334,
+        "ece": 0.0658,
+        "accuracy": 0.9757,
+        "mean_confidence": 0.9099,
+        "correct_mean_confidence": 0.9146,
+        "incorrect_mean_confidence": 0.7234,
+        "confidence_separation_gap": 0.1912,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 1,
+            "mean_confidence": 0.4889,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.5111
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 3,
+            "mean_confidence": 0.5436,
+            "empirical_accuracy": 0.6667,
+            "calibration_gap": 0.1231
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 11,
+            "mean_confidence": 0.6708,
+            "empirical_accuracy": 0.9091,
+            "calibration_gap": 0.2383
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 9,
+            "mean_confidence": 0.7544,
+            "empirical_accuracy": 0.7778,
+            "calibration_gap": 0.0234
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 32,
+            "mean_confidence": 0.8651,
+            "empirical_accuracy": 0.9375,
+            "calibration_gap": 0.0724
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 191,
+            "mean_confidence": 0.9465,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0535
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0077,
+            "ovr_ece_5bin": 0.0249,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0053,
+            "ovr_ece_5bin": 0.0187,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0083,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0009,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.007,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0081,
+            "ovr_ece_5bin": 0.027,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0035,
+            "ovr_ece_5bin": 0.0278,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0055,
+            "ovr_ece_5bin": 0.0154,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0014,
+            "ovr_ece_5bin": 0.0152,
+            "note": null
+          }
+        ]
+      },
+      "isotonic": {
+        "multiclass_brier_score": 0.0362,
+        "log_loss": 0.0625,
+        "ece": 0.0182,
+        "accuracy": 0.9798,
+        "mean_confidence": 0.9696,
+        "correct_mean_confidence": 0.9742,
+        "incorrect_mean_confidence": 0.7436,
+        "confidence_separation_gap": 0.2306,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 2,
+            "mean_confidence": 0.4886,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.5114
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 4,
+            "mean_confidence": 0.5355,
+            "empirical_accuracy": 0.75,
+            "calibration_gap": 0.2145
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 3,
+            "mean_confidence": 0.6613,
+            "empirical_accuracy": 0.3333,
+            "calibration_gap": 0.328
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 3,
+            "mean_confidence": 0.7743,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.2257
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 8,
+            "mean_confidence": 0.8577,
+            "empirical_accuracy": 0.875,
+            "calibration_gap": 0.0173
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 227,
+            "mean_confidence": 0.9921,
+            "empirical_accuracy": 0.9956,
+            "calibration_gap": 0.0035
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0056,
+            "ovr_ece_5bin": 0.0073,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0032,
+            "ovr_ece_5bin": 0.0053,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0058,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0003,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0079,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0069,
+            "ovr_ece_5bin": 0.0105,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0038,
+            "ovr_ece_5bin": 0.012,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0024,
+            "ovr_ece_5bin": 0.008,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0003,
+            "ovr_ece_5bin": 0.0022,
+            "note": null
+          }
+        ]
+      }
+    },
+    "random_forest_balanced": {
+      "display_name": "Random Forest (Balanced)",
+      "notes": {
+        "sigmoid": "5-fold CV Platt/sigmoid calibration on X_train.",
+        "isotonic": "5-fold CV isotonic calibration on X_train; rare classes (n=9 train) may overfit."
+      },
+      "uncalibrated": {
+        "multiclass_brier_score": 0.081,
+        "log_loss": 0.2032,
+        "ece": 0.1431,
+        "accuracy": 0.9838,
+        "mean_confidence": 0.8407,
+        "correct_mean_confidence": 0.8469,
+        "incorrect_mean_confidence": 0.4688,
+        "confidence_separation_gap": 0.3781,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 4,
+            "mean_confidence": 0.3962,
+            "empirical_accuracy": 0.75,
+            "calibration_gap": 0.3538
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 9,
+            "mean_confidence": 0.455,
+            "empirical_accuracy": 0.7778,
+            "calibration_gap": 0.3228
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 21,
+            "mean_confidence": 0.5517,
+            "empirical_accuracy": 0.9524,
+            "calibration_gap": 0.4007
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 18,
+            "mean_confidence": 0.6606,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.3394
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 21,
+            "mean_confidence": 0.7581,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.2419
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 57,
+            "mean_confidence": 0.8525,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.1475
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 117,
+            "mean_confidence": 0.9743,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0257
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0093,
+            "ovr_ece_5bin": 0.0374,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0096,
+            "ovr_ece_5bin": 0.0341,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0049,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0013,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0045,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0168,
+            "ovr_ece_5bin": 0.0619,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0192,
+            "ovr_ece_5bin": 0.052,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0102,
+            "ovr_ece_5bin": 0.029,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0052,
+            "ovr_ece_5bin": 0.0252,
+            "note": null
+          }
+        ]
+      },
+      "sigmoid": {
+        "multiclass_brier_score": 0.0453,
+        "log_loss": 0.1329,
+        "ece": 0.0841,
+        "accuracy": 0.9798,
+        "mean_confidence": 0.8995,
+        "correct_mean_confidence": 0.9051,
+        "incorrect_mean_confidence": 0.6326,
+        "confidence_separation_gap": 0.2725,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 1,
+            "mean_confidence": 0.3787,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.6213
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 1,
+            "mean_confidence": 0.4755,
+            "empirical_accuracy": 0.0,
+            "calibration_gap": 0.4755
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 7,
+            "mean_confidence": 0.541,
+            "empirical_accuracy": 0.7143,
+            "calibration_gap": 0.1733
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 9,
+            "mean_confidence": 0.6495,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.3505
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 14,
+            "mean_confidence": 0.7601,
+            "empirical_accuracy": 0.8571,
+            "calibration_gap": 0.097
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 17,
+            "mean_confidence": 0.8583,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.1417
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 198,
+            "mean_confidence": 0.9418,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0582
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0039,
+            "ovr_ece_5bin": 0.0254,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0061,
+            "ovr_ece_5bin": 0.0203,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0029,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0009,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0064,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0105,
+            "ovr_ece_5bin": 0.0337,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0077,
+            "ovr_ece_5bin": 0.0342,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0058,
+            "ovr_ece_5bin": 0.0185,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.001,
+            "ovr_ece_5bin": 0.0131,
+            "note": null
+          }
+        ]
+      },
+      "isotonic": {
+        "multiclass_brier_score": 0.0366,
+        "log_loss": 0.0654,
+        "ece": 0.0233,
+        "accuracy": 0.9798,
+        "mean_confidence": 0.9588,
+        "correct_mean_confidence": 0.9648,
+        "incorrect_mean_confidence": 0.6693,
+        "confidence_separation_gap": 0.2955,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 2,
+            "mean_confidence": 0.4749,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.5251
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 6,
+            "mean_confidence": 0.5472,
+            "empirical_accuracy": 0.6667,
+            "calibration_gap": 0.1195
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 4,
+            "mean_confidence": 0.6563,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.3437
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 11,
+            "mean_confidence": 0.7537,
+            "empirical_accuracy": 0.7273,
+            "calibration_gap": 0.0264
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 8,
+            "mean_confidence": 0.8813,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.1187
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 216,
+            "mean_confidence": 0.9936,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0064
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0025,
+            "ovr_ece_5bin": 0.0054,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0052,
+            "ovr_ece_5bin": 0.0061,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.002,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0008,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0072,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.008,
+            "ovr_ece_5bin": 0.0157,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.005,
+            "ovr_ece_5bin": 0.0184,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0055,
+            "ovr_ece_5bin": 0.009,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0004,
+            "ovr_ece_5bin": 0.0022,
+            "note": null
+          }
+        ]
+      }
+    },
+    "extra_trees": {
+      "display_name": "Extra Trees Classifier",
+      "notes": {
+        "sigmoid": "5-fold CV Platt/sigmoid calibration on X_train.",
+        "isotonic": "5-fold CV isotonic calibration on X_train; rare classes (n=9 train) may overfit."
+      },
+      "uncalibrated": {
+        "multiclass_brier_score": 0.2118,
+        "log_loss": 0.4361,
+        "ece": 0.1491,
+        "accuracy": 0.8947,
+        "mean_confidence": 0.7457,
+        "correct_mean_confidence": 0.7752,
+        "incorrect_mean_confidence": 0.4948,
+        "confidence_separation_gap": 0.2804,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 3,
+            "mean_confidence": 0.2667,
+            "empirical_accuracy": 0.6667,
+            "calibration_gap": 0.4
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 16,
+            "mean_confidence": 0.3669,
+            "empirical_accuracy": 0.6875,
+            "calibration_gap": 0.3206
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 28,
+            "mean_confidence": 0.453,
+            "empirical_accuracy": 0.6429,
+            "calibration_gap": 0.1898
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 21,
+            "mean_confidence": 0.5486,
+            "empirical_accuracy": 0.8095,
+            "calibration_gap": 0.261
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 40,
+            "mean_confidence": 0.6484,
+            "empirical_accuracy": 0.9,
+            "calibration_gap": 0.2516
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 23,
+            "mean_confidence": 0.7507,
+            "empirical_accuracy": 0.9565,
+            "calibration_gap": 0.2059
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 30,
+            "mean_confidence": 0.846,
+            "empirical_accuracy": 0.9667,
+            "calibration_gap": 0.1207
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 86,
+            "mean_confidence": 0.9852,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0148
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.03,
+            "ovr_ece_5bin": 0.0553,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0238,
+            "ovr_ece_5bin": 0.0588,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0197,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.003,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0083,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0506,
+            "ovr_ece_5bin": 0.0625,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0449,
+            "ovr_ece_5bin": 0.0425,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0144,
+            "ovr_ece_5bin": 0.0202,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0171,
+            "ovr_ece_5bin": 0.0324,
+            "note": null
+          }
+        ]
+      },
+      "sigmoid": {
+        "multiclass_brier_score": 0.1753,
+        "log_loss": 0.3911,
+        "ece": 0.078,
+        "accuracy": 0.8907,
+        "mean_confidence": 0.8176,
+        "correct_mean_confidence": 0.8404,
+        "incorrect_mean_confidence": 0.6323,
+        "confidence_separation_gap": 0.2081,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 1,
+            "mean_confidence": 0.2899,
+            "empirical_accuracy": 0.0,
+            "calibration_gap": 0.2899
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 1,
+            "mean_confidence": 0.3202,
+            "empirical_accuracy": 0.0,
+            "calibration_gap": 0.3202
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 9,
+            "mean_confidence": 0.4544,
+            "empirical_accuracy": 0.6667,
+            "calibration_gap": 0.2123
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 22,
+            "mean_confidence": 0.5621,
+            "empirical_accuracy": 0.6364,
+            "calibration_gap": 0.0743
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 16,
+            "mean_confidence": 0.6541,
+            "empirical_accuracy": 0.75,
+            "calibration_gap": 0.0959
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 28,
+            "mean_confidence": 0.7477,
+            "empirical_accuracy": 0.8214,
+            "calibration_gap": 0.0737
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 56,
+            "mean_confidence": 0.8515,
+            "empirical_accuracy": 0.9107,
+            "calibration_gap": 0.0592
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 114,
+            "mean_confidence": 0.9281,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0719
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0215,
+            "ovr_ece_5bin": 0.0395,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.015,
+            "ovr_ece_5bin": 0.0328,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.017,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0019,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0132,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0416,
+            "ovr_ece_5bin": 0.035,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0412,
+            "ovr_ece_5bin": 0.0254,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0122,
+            "ovr_ece_5bin": 0.0226,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0118,
+            "ovr_ece_5bin": 0.0227,
+            "note": null
+          }
+        ]
+      },
+      "isotonic": {
+        "multiclass_brier_score": 0.172,
+        "log_loss": 0.711,
+        "ece": 0.0364,
+        "accuracy": 0.8866,
+        "mean_confidence": 0.8772,
+        "correct_mean_confidence": 0.9044,
+        "incorrect_mean_confidence": 0.6649,
+        "confidence_separation_gap": 0.2395,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 1,
+            "mean_confidence": 0.3601,
+            "empirical_accuracy": 0.0,
+            "calibration_gap": 0.3601
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 6,
+            "mean_confidence": 0.4503,
+            "empirical_accuracy": 0.3333,
+            "calibration_gap": 0.117
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 17,
+            "mean_confidence": 0.5614,
+            "empirical_accuracy": 0.7059,
+            "calibration_gap": 0.1445
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 20,
+            "mean_confidence": 0.6504,
+            "empirical_accuracy": 0.6,
+            "calibration_gap": 0.0504
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 19,
+            "mean_confidence": 0.7632,
+            "empirical_accuracy": 0.8421,
+            "calibration_gap": 0.0789
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 26,
+            "mean_confidence": 0.8563,
+            "empirical_accuracy": 0.8077,
+            "calibration_gap": 0.0486
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 158,
+            "mean_confidence": 0.9766,
+            "empirical_accuracy": 0.9873,
+            "calibration_gap": 0.0107
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.019,
+            "ovr_ece_5bin": 0.0049,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.013,
+            "ovr_ece_5bin": 0.0184,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0169,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0013,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0155,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0412,
+            "ovr_ece_5bin": 0.0157,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.042,
+            "ovr_ece_5bin": 0.0328,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0118,
+            "ovr_ece_5bin": 0.0141,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0112,
+            "ovr_ece_5bin": 0.0103,
+            "note": null
+          }
+        ]
+      }
+    },
+    "hist_gradient_boosting": {
+      "display_name": "HistGradientBoosting Classifier",
+      "notes": {
+        "sigmoid": "5-fold CV Platt/sigmoid calibration on X_train.",
+        "isotonic": "5-fold CV isotonic calibration on X_train; rare classes (n=9 train) may overfit."
+      },
+      "uncalibrated": {
+        "multiclass_brier_score": 0.0442,
+        "log_loss": 0.1105,
+        "ece": 0.0227,
+        "accuracy": 0.9757,
+        "mean_confidence": 0.9946,
+        "correct_mean_confidence": 0.9964,
+        "incorrect_mean_confidence": 0.9228,
+        "confidence_separation_gap": 0.0736,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 1,
+            "mean_confidence": 0.5274,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.4726
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 1,
+            "mean_confidence": 0.68,
+            "empirical_accuracy": 0.0,
+            "calibration_gap": 0.68
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 245,
+            "mean_confidence": 0.9978,
+            "empirical_accuracy": 0.9796,
+            "calibration_gap": 0.0182
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0,
+            "ovr_ece_5bin": 0.0004,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0099,
+            "ovr_ece_5bin": 0.0108,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0049,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.004,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0072,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0151,
+            "ovr_ece_5bin": 0.0154,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0,
+            "ovr_ece_5bin": 0.0005,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0028,
+            "ovr_ece_5bin": 0.0051,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0001,
+            "ovr_ece_5bin": 0.0007,
+            "note": null
+          }
+        ]
+      },
+      "sigmoid": {
+        "multiclass_brier_score": 0.049,
+        "log_loss": 0.137,
+        "ece": 0.0719,
+        "accuracy": 0.9636,
+        "mean_confidence": 0.903,
+        "correct_mean_confidence": 0.9145,
+        "incorrect_mean_confidence": 0.5992,
+        "confidence_separation_gap": 0.3153,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 3,
+            "mean_confidence": 0.4672,
+            "empirical_accuracy": 0.0,
+            "calibration_gap": 0.4672
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 7,
+            "mean_confidence": 0.5483,
+            "empirical_accuracy": 0.5714,
+            "calibration_gap": 0.0231
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 4,
+            "mean_confidence": 0.656,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.344
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 9,
+            "mean_confidence": 0.749,
+            "empirical_accuracy": 0.7778,
+            "calibration_gap": 0.0288
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 37,
+            "mean_confidence": 0.8635,
+            "empirical_accuracy": 0.973,
+            "calibration_gap": 0.1094
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 187,
+            "mean_confidence": 0.9438,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.0562
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0025,
+            "ovr_ece_5bin": 0.0266,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0061,
+            "ovr_ece_5bin": 0.0226,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0048,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0039,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0099,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0114,
+            "ovr_ece_5bin": 0.0251,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0022,
+            "ovr_ece_5bin": 0.025,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0055,
+            "ovr_ece_5bin": 0.0206,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0028,
+            "ovr_ece_5bin": 0.014,
+            "note": null
+          }
+        ]
+      },
+      "isotonic": {
+        "multiclass_brier_score": 0.0492,
+        "log_loss": 0.225,
+        "ece": 0.0187,
+        "accuracy": 0.9676,
+        "mean_confidence": 0.9575,
+        "correct_mean_confidence": 0.9661,
+        "incorrect_mean_confidence": 0.7,
+        "confidence_separation_gap": 0.2662,
+        "reliability_bins": [
+          {
+            "bin_label": "0.0\u20130.1",
+            "bin_lower": 0.0,
+            "bin_upper": 0.1,
+            "midpoint": 0.05,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.1\u20130.2",
+            "bin_lower": 0.1,
+            "bin_upper": 0.2,
+            "midpoint": 0.15,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.2\u20130.3",
+            "bin_lower": 0.2,
+            "bin_upper": 0.3,
+            "midpoint": 0.25,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.3\u20130.4",
+            "bin_lower": 0.3,
+            "bin_upper": 0.4,
+            "midpoint": 0.35,
+            "count": 0,
+            "mean_confidence": null,
+            "empirical_accuracy": null,
+            "calibration_gap": null
+          },
+          {
+            "bin_label": "0.4\u20130.5",
+            "bin_lower": 0.4,
+            "bin_upper": 0.5,
+            "midpoint": 0.45,
+            "count": 1,
+            "mean_confidence": 0.4844,
+            "empirical_accuracy": 0.0,
+            "calibration_gap": 0.4844
+          },
+          {
+            "bin_label": "0.5\u20130.6",
+            "bin_lower": 0.5,
+            "bin_upper": 0.6,
+            "midpoint": 0.55,
+            "count": 7,
+            "mean_confidence": 0.5579,
+            "empirical_accuracy": 0.7143,
+            "calibration_gap": 0.1564
+          },
+          {
+            "bin_label": "0.6\u20130.7",
+            "bin_lower": 0.6,
+            "bin_upper": 0.7,
+            "midpoint": 0.65,
+            "count": 4,
+            "mean_confidence": 0.6448,
+            "empirical_accuracy": 0.5,
+            "calibration_gap": 0.1448
+          },
+          {
+            "bin_label": "0.7\u20130.8",
+            "bin_lower": 0.7,
+            "bin_upper": 0.8,
+            "midpoint": 0.75,
+            "count": 6,
+            "mean_confidence": 0.7394,
+            "empirical_accuracy": 0.8333,
+            "calibration_gap": 0.0939
+          },
+          {
+            "bin_label": "0.8\u20130.9",
+            "bin_lower": 0.8,
+            "bin_upper": 0.9,
+            "midpoint": 0.85,
+            "count": 13,
+            "mean_confidence": 0.8569,
+            "empirical_accuracy": 1.0,
+            "calibration_gap": 0.1431
+          },
+          {
+            "bin_label": "0.9\u20131.0",
+            "bin_lower": 0.9,
+            "bin_upper": 1.0,
+            "midpoint": 0.95,
+            "count": 216,
+            "mean_confidence": 0.9906,
+            "empirical_accuracy": 0.9907,
+            "calibration_gap": 0.0002
+          }
+        ],
+        "per_class_calibration": [
+          {
+            "class_label": "Healthy",
+            "support": 65,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0019,
+            "ovr_ece_5bin": 0.009,
+            "note": null
+          },
+          {
+            "class_label": "Iron deficiency anemia",
+            "support": 37,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0047,
+            "ovr_ece_5bin": 0.011,
+            "note": null
+          },
+          {
+            "class_label": "Leukemia",
+            "support": 9,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0055,
+            "note": "Only 9 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Leukemia with thrombocytopenia",
+            "support": 2,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0036,
+            "note": "Only 2 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Macrocytic anemia",
+            "support": 3,
+            "sufficient_for_bin_ece": false,
+            "ovr_brier_score": 0.0118,
+            "note": "Only 3 test samples; insufficient for reliable per-class calibration curve."
+          },
+          {
+            "class_label": "Normocytic hypochromic anemia",
+            "support": 54,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0123,
+            "ovr_ece_5bin": 0.0134,
+            "note": null
+          },
+          {
+            "class_label": "Normocytic normochromic anemia",
+            "support": 51,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.001,
+            "ovr_ece_5bin": 0.0071,
+            "note": null
+          },
+          {
+            "class_label": "Other microcytic anemia",
+            "support": 11,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0054,
+            "ovr_ece_5bin": 0.0148,
+            "note": null
+          },
+          {
+            "class_label": "Thrombocytopenia",
+            "support": 15,
+            "sufficient_for_bin_ece": true,
+            "ovr_brier_score": 0.0029,
+            "ovr_ece_5bin": 0.0057,
+            "note": null
+          }
+        ]
+      }
+    }
+  }
+}

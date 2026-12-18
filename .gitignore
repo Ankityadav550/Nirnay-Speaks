@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.env
+backend/.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/knowledge_files/*
+!backend/knowledge_files/.gitkeep
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+backend/artifacts/stage4/*.joblib
+

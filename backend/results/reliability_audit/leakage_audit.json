@@ -1,0 +1,481 @@
+{
+  "dataset_name": "diagnosed_cbc_data_v4.csv",
+  "provenance": {
+    "local_documentation_found": false,
+    "source_citation": "Unknown locally (bundled CSV without upstream metadata/paper in repository).",
+    "synthetic_status": "Unverified provenance; cannot claim synthetic origin without external documentation, though numerical anomalies (negative HGB/MCV, extreme >100% HCT/NEUTp, and low-cardinality high-precision decimals in PCT/PDW/LYMn) indicate prior imputation, scaling, or synthetic/noisy curation."
+  },
+  "pipeline_leakage_checks": {
+    "target_column_in_features": false,
+    "identifier_columns_present": false,
+    "preprocessing_before_split": false,
+    "train_test_isolated_via_pipeline": true,
+    "deterministic_single_feature_1to1_mappings": []
+  },
+  "single_feature_summary": {
+    "max_single_feature_cv_macro_f1": 0.4816,
+    "top_single_feature": "MCV",
+    "single_feature_can_solve_task_alone": false,
+    "interpretation": "No individual feature alone predicts the 9 Diagnosis classes (highest single-feature 5-fold CV Macro F1 is MCV at 0.4816). Instead, high tree accuracy emerges from multi-feature axis-aligned thresholds combining MCV, HGB, MCHC, PLT, and WBC."
+  },
+  "feature_predictability": [
+    {
+      "feature": "HGB",
+      "mutual_information": 0.803,
+      "anova_f_stat": 38.57,
+      "anova_p_value": 0.0,
+      "rf_importance": 0.1852,
+      "dt_importance": 0.2339,
+      "single_feature_cv_macro_f1": 0.3083,
+      "single_feature_cv_macro_f1_std": 0.0255,
+      "single_feature_cv_accuracy": 0.6051
+    },
+    {
+      "feature": "MCV",
+      "mutual_information": 0.8851,
+      "anova_f_stat": 9.37,
+      "anova_p_value": 0.0,
+      "rf_importance": 0.1533,
+      "dt_importance": 0.3306,
+      "single_feature_cv_macro_f1": 0.4816,
+      "single_feature_cv_macro_f1_std": 0.0133,
+      "single_feature_cv_accuracy": 0.6467
+    },
+    {
+      "feature": "MCHC",
+      "mutual_information": 0.5873,
+      "anova_f_stat": 24.4,
+      "anova_p_value": 0.0,
+      "rf_importance": 0.1462,
+      "dt_importance": 0.1992,
+      "single_feature_cv_macro_f1": 0.2423,
+      "single_feature_cv_macro_f1_std": 0.0144,
+      "single_feature_cv_accuracy": 0.4629
+    },
+    {
+      "feature": "MCH",
+      "mutual_information": 0.8183,
+      "anova_f_stat": 0.71,
+      "anova_p_value": 0.687361,
+      "rf_importance": 0.1379,
+      "dt_importance": 0.0214,
+      "single_feature_cv_macro_f1": 0.3952,
+      "single_feature_cv_macro_f1_std": 0.0247,
+      "single_feature_cv_accuracy": 0.6193
+    },
+    {
+      "feature": "PLT",
+      "mutual_information": 0.6022,
+      "anova_f_stat": 51.55,
+      "anova_p_value": 0.0,
+      "rf_importance": 0.1036,
+      "dt_importance": 0.1033,
+      "single_feature_cv_macro_f1": 0.3152,
+      "single_feature_cv_macro_f1_std": 0.0125,
+      "single_feature_cv_accuracy": 0.4985
+    },
+    {
+      "feature": "RBC",
+      "mutual_information": 0.6063,
+      "anova_f_stat": 2.57,
+      "anova_p_value": 0.008914,
+      "rf_importance": 0.0817,
+      "dt_importance": 0.0013,
+      "single_feature_cv_macro_f1": 0.358,
+      "single_feature_cv_macro_f1_std": 0.011,
+      "single_feature_cv_accuracy": 0.5259
+    },
+    {
+      "feature": "WBC",
+      "mutual_information": 0.436,
+      "anova_f_stat": 27.09,
+      "anova_p_value": 0.0,
+      "rf_importance": 0.0611,
+      "dt_importance": 0.099,
+      "single_feature_cv_macro_f1": 0.3101,
+      "single_feature_cv_macro_f1_std": 0.0278,
+      "single_feature_cv_accuracy": 0.4619
+    },
+    {
+      "feature": "HCT",
+      "mutual_information": 0.4079,
+      "anova_f_stat": 1.18,
+      "anova_p_value": 0.309242,
+      "rf_importance": 0.0398,
+      "dt_importance": 0.0114,
+      "single_feature_cv_macro_f1": 0.2187,
+      "single_feature_cv_macro_f1_std": 0.0125,
+      "single_feature_cv_accuracy": 0.4091
+    },
+    {
+      "feature": "PCT",
+      "mutual_information": 0.2448,
+      "anova_f_stat": 1.51,
+      "anova_p_value": 0.150518,
+      "rf_importance": 0.029,
+      "dt_importance": 0.0,
+      "single_feature_cv_macro_f1": 0.1702,
+      "single_feature_cv_macro_f1_std": 0.0357,
+      "single_feature_cv_accuracy": 0.3503
+    },
+    {
+      "feature": "NEUTn",
+      "mutual_information": 0.2748,
+      "anova_f_stat": 19.12,
+      "anova_p_value": 0.0,
+      "rf_importance": 0.0177,
+      "dt_importance": 0.0,
+      "single_feature_cv_macro_f1": 0.177,
+      "single_feature_cv_macro_f1_std": 0.0379,
+      "single_feature_cv_accuracy": 0.3624
+    },
+    {
+      "feature": "NEUTp",
+      "mutual_information": 0.2219,
+      "anova_f_stat": 0.35,
+      "anova_p_value": 0.944959,
+      "rf_importance": 0.0169,
+      "dt_importance": 0.0,
+      "single_feature_cv_macro_f1": 0.1517,
+      "single_feature_cv_macro_f1_std": 0.0068,
+      "single_feature_cv_accuracy": 0.3431
+    },
+    {
+      "feature": "LYMn",
+      "mutual_information": 0.2118,
+      "anova_f_stat": 2.37,
+      "anova_p_value": 0.015556,
+      "rf_importance": 0.0106,
+      "dt_importance": 0.0,
+      "single_feature_cv_macro_f1": 0.136,
+      "single_feature_cv_macro_f1_std": 0.0125,
+      "single_feature_cv_accuracy": 0.3523
+    },
+    {
+      "feature": "LYMp",
+      "mutual_information": 0.2386,
+      "anova_f_stat": 5.19,
+      "anova_p_value": 2e-06,
+      "rf_importance": 0.009,
+      "dt_importance": 0.0,
+      "single_feature_cv_macro_f1": 0.1745,
+      "single_feature_cv_macro_f1_std": 0.0121,
+      "single_feature_cv_accuracy": 0.3503
+    },
+    {
+      "feature": "PDW",
+      "mutual_information": 0.0726,
+      "anova_f_stat": 3.38,
+      "anova_p_value": 0.00078,
+      "rf_importance": 0.0079,
+      "dt_importance": 0.0,
+      "single_feature_cv_macro_f1": 0.1078,
+      "single_feature_cv_macro_f1_std": 0.014,
+      "single_feature_cv_accuracy": 0.2396
+    }
+  ],
+  "feature_diagnostics": [
+    {
+      "feature": "WBC",
+      "min": 0.8,
+      "max": 45.7,
+      "unique_count": 278,
+      "max_decimal_places": 2,
+      "mean_decimal_places": 1.14,
+      "plausibility_bounds": [
+        0.1,
+        200.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 0
+    },
+    {
+      "feature": "LYMp",
+      "min": 6.2,
+      "max": 91.4,
+      "unique_count": 263,
+      "max_decimal_places": 3,
+      "mean_decimal_places": 2.21,
+      "plausibility_bounds": [
+        0.0,
+        100.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 0
+    },
+    {
+      "feature": "NEUTp",
+      "min": 0.7,
+      "max": 5317.0,
+      "unique_count": 267,
+      "max_decimal_places": 3,
+      "mean_decimal_places": 2.21,
+      "plausibility_bounds": [
+        0.0,
+        100.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 2
+    },
+    {
+      "feature": "LYMn",
+      "min": 0.2,
+      "max": 41.8,
+      "unique_count": 51,
+      "max_decimal_places": 5,
+      "mean_decimal_places": 3.43,
+      "plausibility_bounds": [
+        0.0,
+        100.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 0
+    },
+    {
+      "feature": "NEUTn",
+      "min": 0.5,
+      "max": 79.0,
+      "unique_count": 103,
+      "max_decimal_places": 5,
+      "mean_decimal_places": 3.43,
+      "plausibility_bounds": [
+        0.0,
+        100.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 0
+    },
+    {
+      "feature": "RBC",
+      "min": 1.36,
+      "max": 90.8,
+      "unique_count": 272,
+      "max_decimal_places": 2,
+      "mean_decimal_places": 1.6,
+      "plausibility_bounds": [
+        0.5,
+        12.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 4
+    },
+    {
+      "feature": "HGB",
+      "min": -10.0,
+      "max": 87.1,
+      "unique_count": 116,
+      "max_decimal_places": 2,
+      "mean_decimal_places": 1.0,
+      "plausibility_bounds": [
+        1.0,
+        25.0
+      ],
+      "below_bound_count": 2,
+      "above_bound_count": 4
+    },
+    {
+      "feature": "HCT",
+      "min": 2.0,
+      "max": 3715.0,
+      "unique_count": 206,
+      "max_decimal_places": 4,
+      "mean_decimal_places": 2.82,
+      "plausibility_bounds": [
+        5.0,
+        75.0
+      ],
+      "below_bound_count": 1,
+      "above_bound_count": 4
+    },
+    {
+      "feature": "MCV",
+      "min": -79.3,
+      "max": 990.0,
+      "unique_count": 317,
+      "max_decimal_places": 2,
+      "mean_decimal_places": 1.0,
+      "plausibility_bounds": [
+        30.0,
+        160.0
+      ],
+      "below_bound_count": 2,
+      "above_bound_count": 1
+    },
+    {
+      "feature": "MCH",
+      "min": 10.9,
+      "max": 3117.0,
+      "unique_count": 191,
+      "max_decimal_places": 2,
+      "mean_decimal_places": 1.0,
+      "plausibility_bounds": [
+        5.0,
+        60.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 7
+    },
+    {
+      "feature": "MCHC",
+      "min": 11.5,
+      "max": 92.8,
+      "unique_count": 126,
+      "max_decimal_places": 2,
+      "mean_decimal_places": 1.0,
+      "plausibility_bounds": [
+        15.0,
+        45.0
+      ],
+      "below_bound_count": 2,
+      "above_bound_count": 5
+    },
+    {
+      "feature": "PLT",
+      "min": 10.0,
+      "max": 660.0,
+      "unique_count": 291,
+      "max_decimal_places": 1,
+      "mean_decimal_places": 1.0,
+      "plausibility_bounds": [
+        1.0,
+        2000.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 0
+    },
+    {
+      "feature": "PDW",
+      "min": 8.4,
+      "max": 97.0,
+      "unique_count": 104,
+      "max_decimal_places": 8,
+      "mean_decimal_places": 3.23,
+      "plausibility_bounds": [
+        1.0,
+        40.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 1
+    },
+    {
+      "feature": "PCT",
+      "min": 0.01,
+      "max": 13.6,
+      "unique_count": 40,
+      "max_decimal_places": 5,
+      "mean_decimal_places": 3.79,
+      "plausibility_bounds": [
+        0.0,
+        5.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 4
+    }
+  ],
+  "anomalous_clinical_values": [
+    {
+      "feature": "NEUTp",
+      "min": 0.7,
+      "max": 5317.0,
+      "expected_bounds": [
+        0.0,
+        100.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 2
+    },
+    {
+      "feature": "RBC",
+      "min": 1.36,
+      "max": 90.8,
+      "expected_bounds": [
+        0.5,
+        12.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 4
+    },
+    {
+      "feature": "HGB",
+      "min": -10.0,
+      "max": 87.1,
+      "expected_bounds": [
+        1.0,
+        25.0
+      ],
+      "below_bound_count": 2,
+      "above_bound_count": 4
+    },
+    {
+      "feature": "HCT",
+      "min": 2.0,
+      "max": 3715.0,
+      "expected_bounds": [
+        5.0,
+        75.0
+      ],
+      "below_bound_count": 1,
+      "above_bound_count": 4
+    },
+    {
+      "feature": "MCV",
+      "min": -79.3,
+      "max": 990.0,
+      "expected_bounds": [
+        30.0,
+        160.0
+      ],
+      "below_bound_count": 2,
+      "above_bound_count": 1
+    },
+    {
+      "feature": "MCH",
+      "min": 10.9,
+      "max": 3117.0,
+      "expected_bounds": [
+        5.0,
+        60.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 7
+    },
+    {
+      "feature": "MCHC",
+      "min": 11.5,
+      "max": 92.8,
+      "expected_bounds": [
+        15.0,
+        45.0
+      ],
+      "below_bound_count": 2,
+      "above_bound_count": 5
+    },
+    {
+      "feature": "PDW",
+      "min": 8.4,
+      "max": 97.0,
+      "expected_bounds": [
+        1.0,
+        40.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 1
+    },
+    {
+      "feature": "PCT",
+      "min": 0.01,
+      "max": 13.6,
+      "expected_bounds": [
+        0.0,
+        5.0
+      ],
+      "below_bound_count": 0,
+      "above_bound_count": 4
+    }
+  ],
+  "scientific_verdict": {
+    "confirmed_code_or_split_leakage": false,
+    "possible_label_construction_leakage": true,
+    "verdict_summary": "No pipeline/split/target-column leakage was found in Stage 3 code. However, label separability is unusually clean for a small 14-feature medical dataset: a depth-5 tree nearly/completely partitions the classes via MCV, HGB, MCHC, PLT, and WBC thresholds, consistent with hematological rule-based diagnosis labeling or curated/post-processed dataset construction, alongside out-of-range physiological anomalies."
+  }
+}

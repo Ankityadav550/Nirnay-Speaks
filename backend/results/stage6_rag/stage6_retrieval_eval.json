@@ -1,0 +1,2581 @@
+{
+  "generatedAt": "2026-11-29T13:14:42.802104+00:00",
+  "embeddingModel": "BAAI/bge-small-en-v1.5",
+  "chunkConfig": {
+    "chunkSize": 550,
+    "chunkOverlap": 90
+  },
+  "corpusStats": {
+    "totalSources": 6,
+    "totalChunks": 160,
+    "numEvalQueries": 12
+  },
+  "metricDefinitions": {
+    "relevanceCriterion": "Chunk belongs to expected authoritative MedlinePlus document AND matches focused passage terms.",
+    "precisionAtK": "Fraction of top-K retrieved chunks that are relevant.",
+    "recallAtK": "Fraction of all relevant corpus chunks recovered in top-K.",
+    "hitRateAtK": "Fraction of queries with at least one relevant chunk in top-K.",
+    "mrr": "Mean reciprocal rank of the first relevant chunk (rank 1..10).",
+    "ndcgAtK": "Normalized discounted cumulative gain at cutoff K using binary relevance."
+  },
+  "comparison": {
+    "keyword": {
+      "numQueries": 12,
+      "mrr": 0.8472,
+      "precision@1": 0.75,
+      "recall@1": 0.0444,
+      "hitRate@1": 0.75,
+      "ndcg@1": 0.75,
+      "precision@3": 0.5278,
+      "recall@3": 0.0936,
+      "hitRate@3": 0.9167,
+      "ndcg@3": 0.5885,
+      "precision@5": 0.4667,
+      "recall@5": 0.1384,
+      "hitRate@5": 0.9167,
+      "ndcg@5": 0.5299
+    },
+    "vector": {
+      "numQueries": 12,
+      "mrr": 1.0,
+      "precision@1": 1.0,
+      "recall@1": 0.0607,
+      "hitRate@1": 1.0,
+      "ndcg@1": 1.0,
+      "precision@3": 0.7222,
+      "recall@3": 0.1236,
+      "hitRate@3": 1.0,
+      "ndcg@3": 0.784,
+      "precision@5": 0.5833,
+      "recall@5": 0.1722,
+      "hitRate@5": 1.0,
+      "ndcg@5": 0.6712
+    },
+    "hybrid": {
+      "numQueries": 12,
+      "mrr": 0.9167,
+      "precision@1": 0.8333,
+      "recall@1": 0.0478,
+      "hitRate@1": 0.8333,
+      "ndcg@1": 0.8333,
+      "precision@3": 0.6667,
+      "recall@3": 0.1238,
+      "hitRate@3": 1.0,
+      "ndcg@3": 0.7109,
+      "precision@5": 0.6167,
+      "recall@5": 0.1809,
+      "hitRate@5": 1.0,
+      "ndcg@5": 0.6633
+    }
+  },
+  "perQueryResults": [
+    {
+      "queryId": "q01_cbc_overview",
+      "query": "What blood cell types are measured in a complete blood count panel?",
+      "category": "panel_overview",
+      "expectedSourceIds": [
+        "medlineplus_cbc"
+      ],
+      "totalRelevantChunksInCorpus": 18,
+      "methods": {
+        "keyword": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0556,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.3333,
+              "recall": 0.0556,
+              "hitRate": 1.0,
+              "ndcg": 0.4693
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.1667,
+              "hitRate": 1.0,
+              "ndcg": 0.6164
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_cbc__c0017",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "References",
+              "relevanceScore": 0.2136,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_hemoglobin__c0003",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.2003,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0004",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.1889,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_cbc__c0016",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "References",
+              "relevanceScore": 0.1843,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_cbc__c0015",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "References",
+              "relevanceScore": 0.18,
+              "relevant": true
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0556,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.1111,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.1667,
+              "hitRate": 1.0,
+              "ndcg": 0.6992
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_cbc__c0002",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.7963,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.7854,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0004",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.778,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_cbc__c0005",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.7752,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_wbc__c0005",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is a white blood count (WBC)?",
+              "relevanceScore": 0.7524,
+              "relevant": false
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 0.5,
+          "firstRelevantRank": 2,
+          "metricsByK": {
+            "@1": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "hitRate": 0.0,
+              "ndcg": 0.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.1111,
+              "hitRate": 1.0,
+              "ndcg": 0.5307
+            },
+            "@5": {
+              "precision": 0.8,
+              "recall": 0.2222,
+              "hitRate": 1.0,
+              "ndcg": 0.6608
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_rbc__c0004",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.0395,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.0385,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_cbc__c0005",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.0383,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_cbc__c0002",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.0379,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_cbc__c0017",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "References",
+              "relevanceScore": 0.0378,
+              "relevant": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q02_hgb_oxygen_protein",
+      "query": "iron-rich protein inside erythrocytes carrying oxygen from lungs to body tissues",
+      "category": "semantic_synonym",
+      "expectedSourceIds": [
+        "medlineplus_hemoglobin"
+      ],
+      "totalRelevantChunksInCorpus": 19,
+      "methods": {
+        "keyword": {
+          "mrr": 0.5,
+          "firstRelevantRank": 2,
+          "metricsByK": {
+            "@1": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "hitRate": 0.0,
+              "ndcg": 0.0
+            },
+            "@3": {
+              "precision": 0.3333,
+              "recall": 0.0526,
+              "hitRate": 1.0,
+              "ndcg": 0.2961
+            },
+            "@5": {
+              "precision": 0.2,
+              "recall": 0.0526,
+              "hitRate": 1.0,
+              "ndcg": 0.214
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_rbc__c0002",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What is a red blood cell (RBC) count?",
+              "relevanceScore": 0.3397,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_hemoglobin__c0002",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What is a Hemoglobin Test?",
+              "relevanceScore": 0.2527,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.2278,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_cbc__c0003",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.2224,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_mcv__c0002",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What is an MCV blood test?",
+              "relevanceScore": 0.1015,
+              "relevant": false
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0526,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.3333,
+              "recall": 0.0526,
+              "hitRate": 1.0,
+              "ndcg": 0.4693
+            },
+            "@5": {
+              "precision": 0.2,
+              "recall": 0.0526,
+              "hitRate": 1.0,
+              "ndcg": 0.3392
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_hemoglobin__c0002",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What is a Hemoglobin Test?",
+              "relevanceScore": 0.7494,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_rbc__c0002",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What is a red blood cell (RBC) count?",
+              "relevanceScore": 0.739,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_mcv__c0009",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.6575,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_rbc__c0011",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.653,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.6477,
+              "relevant": false
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0526,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.3333,
+              "recall": 0.0526,
+              "hitRate": 1.0,
+              "ndcg": 0.4693
+            },
+            "@5": {
+              "precision": 0.2,
+              "recall": 0.0526,
+              "hitRate": 1.0,
+              "ndcg": 0.3392
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_hemoglobin__c0002",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What is a Hemoglobin Test?",
+              "relevanceScore": 0.04,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_rbc__c0002",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What is a red blood cell (RBC) count?",
+              "relevanceScore": 0.0399,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.0377,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_mcv__c0009",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0372,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_rbc__c0014",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Is there anything else I need to know about an RBC count?",
+              "relevanceScore": 0.0362,
+              "relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q03_hgb_high_causes",
+      "query": "Why would hemoglobin levels be abnormally elevated at high altitude or with dehydration?",
+      "category": "abnormal_high_context",
+      "expectedSourceIds": [
+        "medlineplus_hemoglobin"
+      ],
+      "totalRelevantChunksInCorpus": 7,
+      "methods": {
+        "keyword": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.1429,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.2857,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.4286,
+              "hitRate": 1.0,
+              "ndcg": 0.6992
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_hemoglobin__c0002",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What is a Hemoglobin Test?",
+              "relevanceScore": 0.2504,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_hemoglobin__c0009",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.1883,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0011",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.1576,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_hemoglobin__c0010",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.1516,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_cbc__c0011",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.1391,
+              "relevant": false
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.1429,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.2857,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.4286,
+              "hitRate": 1.0,
+              "ndcg": 0.6992
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_hemoglobin__c0010",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.8809,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_hemoglobin__c0009",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7665,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0011",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7347,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_hemoglobin__c0002",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What is a Hemoglobin Test?",
+              "relevanceScore": 0.7285,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_hemoglobin__c0008",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7146,
+              "relevant": false
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.1429,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 1.0,
+              "recall": 0.4286,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.4286,
+              "hitRate": 1.0,
+              "ndcg": 0.7227
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_hemoglobin__c0010",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0408,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_hemoglobin__c0009",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0399,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_hemoglobin__c0002",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What is a Hemoglobin Test?",
+              "relevanceScore": 0.0393,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_rbc__c0011",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0391,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_hemoglobin__c0008",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0375,
+              "relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q04_hgb_low_anemia",
+      "query": "What conditions cause low hemoglobin results such as anemia or blood loss?",
+      "category": "abnormal_low_context",
+      "expectedSourceIds": [
+        "medlineplus_hemoglobin"
+      ],
+      "totalRelevantChunksInCorpus": 10,
+      "methods": {
+        "keyword": {
+          "mrr": 0.1667,
+          "firstRelevantRank": 6,
+          "metricsByK": {
+            "@1": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "hitRate": 0.0,
+              "ndcg": 0.0
+            },
+            "@3": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "hitRate": 0.0,
+              "ndcg": 0.0
+            },
+            "@5": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "hitRate": 0.0,
+              "ndcg": 0.0
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.2233,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_hemoglobin__c0011",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.1827,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_wbc__c0015",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.1797,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_hemoglobin__c0010",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.1668,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_wbc__c0016",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.161,
+              "relevant": false
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.1,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.3333,
+              "recall": 0.1,
+              "hitRate": 1.0,
+              "ndcg": 0.4693
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.2,
+              "hitRate": 1.0,
+              "ndcg": 0.4704
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_hemoglobin__c0009",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.811,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_mcv__c0009",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.807,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7939,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_wbc__c0016",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7848,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_hemoglobin__c0004",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "Why do I need a hemoglobin test?",
+              "relevanceScore": 0.7829,
+              "relevant": true
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 0.5,
+          "firstRelevantRank": 2,
+          "metricsByK": {
+            "@1": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "hitRate": 0.0,
+              "ndcg": 0.0
+            },
+            "@3": {
+              "precision": 0.3333,
+              "recall": 0.1,
+              "hitRate": 1.0,
+              "ndcg": 0.2961
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.2,
+              "hitRate": 1.0,
+              "ndcg": 0.3452
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0402,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_hemoglobin__c0009",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0394,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_wbc__c0016",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0389,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_hemoglobin__c0010",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0385,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_hemoglobin__c0004",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "Why do I need a hemoglobin test?",
+              "relevanceScore": 0.0384,
+              "relevant": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q05_wbc_infection_response",
+      "query": "immune system leukocytes elevated during bacterial infection or inflammation",
+      "category": "semantic_synonym",
+      "expectedSourceIds": [
+        "medlineplus_wbc"
+      ],
+      "totalRelevantChunksInCorpus": 27,
+      "methods": {
+        "keyword": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.037,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.0741,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.1111,
+              "hitRate": 1.0,
+              "ndcg": 0.6844
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_wbc__c0009",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "Why do I need a white blood count?",
+              "relevanceScore": 0.2909,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_wbc__c0002",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is a white blood count (WBC)?",
+              "relevanceScore": 0.1215,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_platelets__c0017",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.1003,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_platelets__c0018",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0927,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_wbc__c0007",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.0838,
+              "relevant": true
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.037,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 1.0,
+              "recall": 0.1111,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@5": {
+              "precision": 1.0,
+              "recall": 0.1852,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_wbc__c0019",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "Is there anything else I need to know about a white blood count?",
+              "relevanceScore": 0.7387,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_wbc__c0015",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7277,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_wbc__c0002",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is a white blood count (WBC)?",
+              "relevanceScore": 0.7218,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_wbc__c0018",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "Is there anything else I need to know about a white blood count?",
+              "relevanceScore": 0.7022,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_wbc__c0007",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.7007,
+              "relevant": true
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.037,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 1.0,
+              "recall": 0.1111,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@5": {
+              "precision": 1.0,
+              "recall": 0.1852,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_wbc__c0002",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is a white blood count (WBC)?",
+              "relevanceScore": 0.0392,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_wbc__c0009",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "Why do I need a white blood count?",
+              "relevanceScore": 0.0382,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_wbc__c0019",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "Is there anything else I need to know about a white blood count?",
+              "relevanceScore": 0.0379,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_wbc__c0007",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.0378,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_wbc__c0018",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "Is there anything else I need to know about a white blood count?",
+              "relevanceScore": 0.0371,
+              "relevant": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q06_wbc_low_leukopenia",
+      "query": "Causes of low white blood cell count like viral infections or bone marrow conditions",
+      "category": "abnormal_low_context",
+      "expectedSourceIds": [
+        "medlineplus_wbc"
+      ],
+      "totalRelevantChunksInCorpus": 15,
+      "methods": {
+        "keyword": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0667,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 1.0,
+              "recall": 0.2,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@5": {
+              "precision": 0.8,
+              "recall": 0.2667,
+              "hitRate": 1.0,
+              "ndcg": 0.8688
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_wbc__c0006",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.3461,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_wbc__c0025",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "References",
+              "relevanceScore": 0.2969,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_wbc__c0007",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.2886,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_wbc__c0016",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.2539,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_wbc__c0005",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is a white blood count (WBC)?",
+              "relevanceScore": 0.2387,
+              "relevant": false
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0667,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 1.0,
+              "recall": 0.2,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@5": {
+              "precision": 0.8,
+              "recall": 0.2667,
+              "hitRate": 1.0,
+              "ndcg": 0.8539
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_wbc__c0016",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.8759,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_wbc__c0007",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.8275,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_wbc__c0015",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.827,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.8142,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_wbc__c0003",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is a white blood count (WBC)?",
+              "relevanceScore": 0.8102,
+              "relevant": true
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0667,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.1333,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.8,
+              "recall": 0.2667,
+              "hitRate": 1.0,
+              "ndcg": 0.8304
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_wbc__c0016",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0408,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_wbc__c0007",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is it used for?",
+              "relevanceScore": 0.0403,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0387,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_wbc__c0015",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0386,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_wbc__c0003",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "What is a white blood count (WBC)?",
+              "relevanceScore": 0.0376,
+              "relevant": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q07_platelets_clotting_fragments",
+      "query": "tiny blood cell fragments that stick together and form clots to stop bleeding",
+      "category": "semantic_synonym",
+      "expectedSourceIds": [
+        "medlineplus_platelets"
+      ],
+      "totalRelevantChunksInCorpus": 32,
+      "methods": {
+        "keyword": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0312,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.0625,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.0625,
+              "hitRate": 1.0,
+              "ndcg": 0.5531
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_platelets__c0004",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What are platelet tests?",
+              "relevanceScore": 0.2658,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_platelets__c0002",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What are platelet tests?",
+              "relevanceScore": 0.1623,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.1143,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_mcv__c0013",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "Is there anything else I need to know about an MCV blood test?",
+              "relevanceScore": 0.0979,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_wbc__c0014",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "Are there any risks to the test?",
+              "relevanceScore": 0.0901,
+              "relevant": false
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0312,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 1.0,
+              "recall": 0.0938,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@5": {
+              "precision": 0.8,
+              "recall": 0.125,
+              "hitRate": 1.0,
+              "ndcg": 0.8688
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_platelets__c0002",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What are platelet tests?",
+              "relevanceScore": 0.7816,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_platelets__c0005",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What are platelet tests?",
+              "relevanceScore": 0.7146,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_platelets__c0021",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.697,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_platelets__c0004",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What are platelet tests?",
+              "relevanceScore": 0.6737,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.6709,
+              "relevant": false
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0312,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.0625,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.0938,
+              "hitRate": 1.0,
+              "ndcg": 0.6992
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_platelets__c0002",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What are platelet tests?",
+              "relevanceScore": 0.0403,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_platelets__c0004",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What are platelet tests?",
+              "relevanceScore": 0.0388,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.038,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_platelets__c0005",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What are platelet tests?",
+              "relevanceScore": 0.0378,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_cbc__c0003",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.0353,
+              "relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q08_platelets_low_thrombocytopenia",
+      "query": "symptoms and causes of thrombocytopenia excessive bruising nosebleeds bleeding gums",
+      "category": "abnormal_low_context",
+      "expectedSourceIds": [
+        "medlineplus_platelets"
+      ],
+      "totalRelevantChunksInCorpus": 23,
+      "methods": {
+        "keyword": {
+          "mrr": 0.5,
+          "firstRelevantRank": 2,
+          "metricsByK": {
+            "@1": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "hitRate": 0.0,
+              "ndcg": 0.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.087,
+              "hitRate": 1.0,
+              "ndcg": 0.5307
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.087,
+              "hitRate": 1.0,
+              "ndcg": 0.3836
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_wbc__c0027",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "References",
+              "relevanceScore": 0.151,
+              "relevant": false
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_platelets__c0009",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "Why do I need a platelet test?",
+              "relevanceScore": 0.1216,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_platelets__c0010",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "Why do I need a platelet test?",
+              "relevanceScore": 0.1194,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_wbc__c0026",
+              "sourceId": "medlineplus_wbc",
+              "sectionTitle": "References",
+              "relevanceScore": 0.1031,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_hemoglobin__c0007",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "Are there any risks to the test?",
+              "relevanceScore": 0.097,
+              "relevant": false
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0435,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 1.0,
+              "recall": 0.1304,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.1304,
+              "hitRate": 1.0,
+              "ndcg": 0.7227
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_platelets__c0009",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "Why do I need a platelet test?",
+              "relevanceScore": 0.7743,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_platelets__c0010",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "Why do I need a platelet test?",
+              "relevanceScore": 0.7529,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_platelets__c0015",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7456,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_platelets__c0018",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.741,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_platelets__c0017",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7328,
+              "relevant": false
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0435,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 1.0,
+              "recall": 0.1304,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@5": {
+              "precision": 1.0,
+              "recall": 0.2174,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_platelets__c0009",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "Why do I need a platelet test?",
+              "relevanceScore": 0.0403,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_platelets__c0010",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "Why do I need a platelet test?",
+              "relevanceScore": 0.0395,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_platelets__c0015",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0378,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_platelets__c0003",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "What are platelet tests?",
+              "relevanceScore": 0.0353,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_platelets__c0030",
+              "sourceId": "medlineplus_platelets",
+              "sectionTitle": "References",
+              "relevanceScore": 0.0343,
+              "relevant": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q09_rbc_high_dehydration",
+      "query": "increased erythrocyte concentration from dehydration kidney disease or polycythemia",
+      "category": "semantic_synonym",
+      "expectedSourceIds": [
+        "medlineplus_rbc"
+      ],
+      "totalRelevantChunksInCorpus": 23,
+      "methods": {
+        "keyword": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0435,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.087,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.8,
+              "recall": 0.1739,
+              "hitRate": 1.0,
+              "ndcg": 0.8304
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.1517,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_rbc__c0005",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Why do I need a red blood cell count?",
+              "relevanceScore": 0.1261,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_hemoglobin__c0009",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.1183,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_rbc__c0003",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What is a red blood cell (RBC) count?",
+              "relevanceScore": 0.0822,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_rbc__c0006",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Why do I need a red blood cell count?",
+              "relevanceScore": 0.0759,
+              "relevant": true
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0435,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.087,
+              "hitRate": 1.0,
+              "ndcg": 0.7039
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.087,
+              "hitRate": 1.0,
+              "ndcg": 0.5087
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_rbc__c0011",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7304,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_cbc__c0011",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7279,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7231,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_mcv__c0010",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7207,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_mcv__c0011",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.719,
+              "relevant": false
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0435,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.3333,
+              "recall": 0.0435,
+              "hitRate": 1.0,
+              "ndcg": 0.4693
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.087,
+              "hitRate": 1.0,
+              "ndcg": 0.4704
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0395,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_cbc__c0011",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0379,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_mcv__c0011",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0377,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_mcv__c0010",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0375,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_rbc__c0011",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0374,
+              "relevant": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q10_rbc_fatigue_anemia",
+      "query": "symptoms of reduced red blood cells including fatigue weakness shortness of breath",
+      "category": "abnormal_low_context",
+      "expectedSourceIds": [
+        "medlineplus_rbc"
+      ],
+      "totalRelevantChunksInCorpus": 23,
+      "methods": {
+        "keyword": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0435,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.3333,
+              "recall": 0.0435,
+              "hitRate": 1.0,
+              "ndcg": 0.4693
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.087,
+              "hitRate": 1.0,
+              "ndcg": 0.4704
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_rbc__c0006",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Why do I need a red blood cell count?",
+              "relevanceScore": 0.2814,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_mcv__c0004",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "Why do I need an MCV blood test?",
+              "relevanceScore": 0.2665,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_cbc__c0003",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.1917,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.1883,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_rbc__c0014",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Is there anything else I need to know about an RBC count?",
+              "relevanceScore": 0.1567,
+              "relevant": true
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0435,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.087,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.087,
+              "hitRate": 1.0,
+              "ndcg": 0.5531
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_rbc__c0006",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Why do I need a red blood cell count?",
+              "relevanceScore": 0.844,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7744,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_cbc__c0011",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7709,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_mcv__c0008",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7593,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_hemoglobin__c0009",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7582,
+              "relevant": false
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0435,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.087,
+              "hitRate": 1.0,
+              "ndcg": 0.7039
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.1304,
+              "hitRate": 1.0,
+              "ndcg": 0.6399
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_rbc__c0006",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Why do I need a red blood cell count?",
+              "relevanceScore": 0.0412,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_mcv__c0008",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0362,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0013",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Is there anything else I need to know about an RBC count?",
+              "relevanceScore": 0.0359,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_mcv__c0004",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "Why do I need an MCV blood test?",
+              "relevanceScore": 0.0349,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_rbc__c0011",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0346,
+              "relevant": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q11_mcv_microcytic",
+      "query": "average size of red blood cells smaller than normal microcytic iron deficiency thalassemia",
+      "category": "differential_context",
+      "expectedSourceIds": [
+        "medlineplus_mcv"
+      ],
+      "totalRelevantChunksInCorpus": 20,
+      "methods": {
+        "keyword": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.05,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.3333,
+              "recall": 0.05,
+              "hitRate": 1.0,
+              "ndcg": 0.4693
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.1,
+              "hitRate": 1.0,
+              "ndcg": 0.4852
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_mcv__c0008",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.2981,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.2824,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_cbc__c0003",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.282,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_mcv__c0002",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What is an MCV blood test?",
+              "relevanceScore": 0.2247,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_rbc__c0014",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Is there anything else I need to know about an RBC count?",
+              "relevanceScore": 0.1726,
+              "relevant": false
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.05,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.1,
+              "hitRate": 1.0,
+              "ndcg": 0.7039
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.15,
+              "hitRate": 1.0,
+              "ndcg": 0.6399
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_mcv__c0008",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7576,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_rbc__c0015",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "References",
+              "relevanceScore": 0.7202,
+              "relevant": false
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_mcv__c0010",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7183,
+              "relevant": true
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_rbc__c0002",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What is a red blood cell (RBC) count?",
+              "relevanceScore": 0.7121,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_mcv__c0011",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7114,
+              "relevant": true
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.05,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.1,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.1,
+              "hitRate": 1.0,
+              "ndcg": 0.5531
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_mcv__c0008",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0404,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_mcv__c0002",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What is an MCV blood test?",
+              "relevanceScore": 0.0373,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0002",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What is a red blood cell (RBC) count?",
+              "relevanceScore": 0.0372,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_rbc__c0014",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Is there anything else I need to know about an RBC count?",
+              "relevanceScore": 0.0368,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_rbc__c0013",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Is there anything else I need to know about an RBC count?",
+              "relevanceScore": 0.0367,
+              "relevant": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "queryId": "q12_mcv_macrocytic",
+      "query": "enlarged red blood cells macrocytic deficiency of vitamin B12 or folate liver disease",
+      "category": "differential_context",
+      "expectedSourceIds": [
+        "medlineplus_mcv"
+      ],
+      "totalRelevantChunksInCorpus": 16,
+      "methods": {
+        "keyword": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0625,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.125,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.4,
+              "recall": 0.125,
+              "hitRate": 1.0,
+              "ndcg": 0.5531
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_mcv__c0010",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.3981,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_mcv__c0011",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.3266,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_hemoglobin__c0009",
+              "sourceId": "medlineplus_hemoglobin",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.2228,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_cbc__c0003",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.2061,
+              "relevant": false
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_cbc__c0004",
+              "sourceId": "medlineplus_cbc",
+              "sectionTitle": "What is a Complete Blood Count?",
+              "relevanceScore": 0.2024,
+              "relevant": false
+            }
+          ]
+        },
+        "vector": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0625,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.125,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.1875,
+              "hitRate": 1.0,
+              "ndcg": 0.6992
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_mcv__c0011",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7772,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_mcv__c0010",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7758,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7263,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_mcv__c0008",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.7208,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_rbc__c0014",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Is there anything else I need to know about an RBC count?",
+              "relevanceScore": 0.7115,
+              "relevant": false
+            }
+          ]
+        },
+        "hybrid": {
+          "mrr": 1.0,
+          "firstRelevantRank": 1,
+          "metricsByK": {
+            "@1": {
+              "precision": 1.0,
+              "recall": 0.0625,
+              "hitRate": 1.0,
+              "ndcg": 1.0
+            },
+            "@3": {
+              "precision": 0.6667,
+              "recall": 0.125,
+              "hitRate": 1.0,
+              "ndcg": 0.7654
+            },
+            "@5": {
+              "precision": 0.6,
+              "recall": 0.1875,
+              "hitRate": 1.0,
+              "ndcg": 0.6992
+            }
+          },
+          "retrievedChunkSummary": [
+            {
+              "rank": 1,
+              "chunkId": "medlineplus_mcv__c0011",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0403,
+              "relevant": true
+            },
+            {
+              "rank": 2,
+              "chunkId": "medlineplus_mcv__c0010",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0403,
+              "relevant": true
+            },
+            {
+              "rank": 3,
+              "chunkId": "medlineplus_rbc__c0014",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "Is there anything else I need to know about an RBC count?",
+              "relevanceScore": 0.0377,
+              "relevant": false
+            },
+            {
+              "rank": 4,
+              "chunkId": "medlineplus_mcv__c0008",
+              "sourceId": "medlineplus_mcv",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0355,
+              "relevant": true
+            },
+            {
+              "rank": 5,
+              "chunkId": "medlineplus_rbc__c0010",
+              "sourceId": "medlineplus_rbc",
+              "sectionTitle": "What do the results mean?",
+              "relevanceScore": 0.0345,
+              "relevant": false
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "logistic_regression": {
+    "display_name": "Logistic Regression",
+    "comparison": [
+      {
+        "method": "uncalibrated",
+        "brier_score": 0.4025,
+        "log_loss": 1.1511,
+        "ece": 0.1537,
+        "accuracy": 0.753
+      },
+      {
+        "method": "sigmoid",
+        "brier_score": 0.6434,
+        "log_loss": 1.3386,
+        "ece": 0.2664,
+        "accuracy": 0.5992
+      },
+      {
+        "method": "isotonic",
+        "brier_score": 0.442,
+        "log_loss": 0.9703,
+        "ece": 0.1756,
+        "accuracy": 0.7247
+      }
+    ]
+  },
+  "logistic_regression_balanced": {
+    "display_name": "Logistic Regression (Balanced)",
+    "comparison": [
+      {
+        "method": "uncalibrated",
+        "brier_score": 0.526,
+        "log_loss": 1.4784,
+        "ece": 0.1424,
+        "accuracy": 0.668
+      },
+      {
+        "method": "sigmoid",
+        "brier_score": 0.658,
+        "log_loss": 1.3749,
+        "ece": 0.2331,
+        "accuracy": 0.5587
+      },
+      {
+        "method": "isotonic",
+        "brier_score": 0.462,
+        "log_loss": 0.8962,
+        "ece": 0.1922,
+        "accuracy": 0.7126
+      }
+    ]
+  },
+  "decision_tree": {
+    "display_name": "Decision Tree Classifier",
+    "comparison": [
+      {
+        "method": "uncalibrated",
+        "brier_score": 0.0,
+        "log_loss": 0.0,
+        "ece": 0.0,
+        "accuracy": 1.0
+      },
+      {
+        "method": "sigmoid",
+        "brier_score": 0.0053,
+        "log_loss": 0.0629,
+        "ece": 0.0606,
+        "accuracy": 1.0
+      },
+      {
+        "method": "isotonic",
+        "brier_score": 0.0016,
+        "log_loss": 0.0178,
+        "ece": 0.0173,
+        "accuracy": 1.0
+      }
+    ]
+  },
+  "random_forest": {
+    "display_name": "Random Forest Classifier",
+    "comparison": [
+      {
+        "method": "uncalibrated",
+        "brier_score": 0.073,
+        "log_loss": 0.1757,
+        "ece": 0.1123,
+        "accuracy": 0.9798
+      },
+      {
+        "method": "sigmoid",
+        "brier_score": 0.0477,
+        "log_loss": 0.1334,
+        "ece": 0.0658,
+        "accuracy": 0.9757
+      },
+      {
+        "method": "isotonic",
+        "brier_score": 0.0362,
+        "log_loss": 0.0625,
+        "ece": 0.0182,
+        "accuracy": 0.9798
+      }
+    ]
+  },
+  "random_forest_balanced": {
+    "display_name": "Random Forest (Balanced)",
+    "comparison": [
+      {
+        "method": "uncalibrated",
+        "brier_score": 0.081,
+        "log_loss": 0.2032,
+        "ece": 0.1431,
+        "accuracy": 0.9838
+      },
+      {
+        "method": "sigmoid",
+        "brier_score": 0.0453,
+        "log_loss": 0.1329,
+        "ece": 0.0841,
+        "accuracy": 0.9798
+      },
+      {
+        "method": "isotonic",
+        "brier_score": 0.0366,
+        "log_loss": 0.0654,
+        "ece": 0.0233,
+        "accuracy": 0.9798
+      }
+    ]
+  },
+  "extra_trees": {
+    "display_name": "Extra Trees Classifier",
+    "comparison": [
+      {
+        "method": "uncalibrated",
+        "brier_score": 0.2118,
+        "log_loss": 0.4361,
+        "ece": 0.1491,
+        "accuracy": 0.8947
+      },
+      {
+        "method": "sigmoid",
+        "brier_score": 0.1753,
+        "log_loss": 0.3911,
+        "ece": 0.078,
+        "accuracy": 0.8907
+      },
+      {
+        "method": "isotonic",
+        "brier_score": 0.172,
+        "log_loss": 0.711,
+        "ece": 0.0364,
+        "accuracy": 0.8866
+      }
+    ]
+  },
+  "hist_gradient_boosting": {
+    "display_name": "HistGradientBoosting Classifier",
+    "comparison": [
+      {
+        "method": "uncalibrated",
+        "brier_score": 0.0442,
+        "log_loss": 0.1105,
+        "ece": 0.0227,
+        "accuracy": 0.9757
+      },
+      {
+        "method": "sigmoid",
+        "brier_score": 0.049,
+        "log_loss": 0.137,
+        "ece": 0.0719,
+        "accuracy": 0.9636
+      },
+      {
+        "method": "isotonic",
+        "brier_score": 0.0492,
+        "log_loss": 0.225,
+        "ece": 0.0187,
+        "accuracy": 0.9676
+      }
+    ]
+  }
+}

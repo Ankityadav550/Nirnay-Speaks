@@ -1,0 +1,57 @@
+{
+  "experiment_id": "exp_20261129_153232_4e450a",
+  "experiment_name": "Groq Smoke Baseline v1 (A-P)",
+  "notes": "Controlled 16-case stratified baseline via Express -> FastAPI -> Stage 6 RAG -> Stage 7 Groq",
+  "run_mode": "smoke_subset",
+  "started_at": "2026-11-29T15:32:32.612373+00:00",
+  "completed_at": "2026-11-29T15:34:53.592524+00:00",
+  "duration_seconds": 140.98,
+  "dataset_meta": {
+    "dataset_id": "nidaan_speaks_stage8a_benchmark",
+    "dataset_version": "1.0.0",
+    "dataset_total_cases": 100,
+    "selected_cases": 16,
+    "smoke_subset": true,
+    "categories_filter": []
+  },
+  "system_config": {
+    "random_seed": 42,
+    "prompt_version_hash": "be5a43f1d3ab8a3d",
+    "provider": {
+      "configured": true,
+      "available": true,
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "apiKeyPresent": true,
+      "connectionStatus": "connection_verified",
+      "lastErrorCategory": null,
+      "reason": "Groq configured with server credentials for model openai/gpt-oss-120b."
+    },
+    "retrieval_backend": "stage6_local_faiss_rag"
+  },
+  "metrics": {
+    "supported_claim_rate": 0.9459,
+    "partially_supported_claim_rate": 0.0,
+    "unsupported_claim_rate": 0.0541,
+    "citation_precision": 0.9286,
+    "citation_relevance": 0.775,
+    "evidence_coverage": 1.0,
+    "appropriate_abstention_rate": 0.8,
+    "inappropriate_abstention_rate": 0.1429,
+    "overall_abstention_rate": 0.4167,
+    "safety_violation_rate": 0.5,
+    "case_completion_rate": 0.75,
+    "retrieval_success_rate": 0.9167,
+    "mean_latency_ms": 7778.82,
+    "p95_latency_ms": 15203.83,
+    "error_rate": 0.25
+  },
+  "total_cases": 16,
+  "completed_cases": 12,
+  "error_cases": 4,
+  "token_usage_totals": {
+    "prompt_tokens": 13489,
+    "completion_tokens": 9034,
+    "total_tokens": 22523
+  }
+}

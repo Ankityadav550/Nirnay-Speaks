@@ -1,0 +1,44 @@
+{
+  "original_dataset": {
+    "original_row_count": 1281,
+    "exact_duplicate_count": 49,
+    "duplicate_rows_with_identical_labels": 49,
+    "duplicate_feature_groups_with_conflicting_labels": 0,
+    "conflicting_examples": [],
+    "deduplicated_row_count": 1232,
+    "rows_removed": 49,
+    "duplicate_handling_strategy": "All detected duplicate feature observations carry identical Diagnosis labels (49 exact duplicate rows, 0 conflicting-label groups). Exact duplicates were dropped prior to train/test splitting to prevent train-test leakage and inflated evaluation metrics, leaving the original CSV untouched.",
+    "if_split_without_dedup_test_rows": 257,
+    "if_split_without_dedup_exact_test_in_train_count": 22,
+    "if_split_without_dedup_contamination_pct": 8.56
+  },
+  "deduplicated_dataset": {
+    "original_row_count": 1232,
+    "exact_duplicate_count": 0,
+    "duplicate_rows_with_identical_labels": 0,
+    "duplicate_feature_groups_with_conflicting_labels": 0,
+    "conflicting_examples": [],
+    "deduplicated_row_count": 1232,
+    "rows_removed": 0,
+    "duplicate_handling_strategy": "All detected duplicate feature observations carry identical Diagnosis labels (0 exact duplicate rows, 0 conflicting-label groups). Exact duplicates were dropped prior to train/test splitting to prevent train-test leakage and inflated evaluation metrics, leaving the original CSV untouched.",
+    "test_rows": 247,
+    "exact_test_in_train_count": 0,
+    "contamination_pct": 0.0
+  },
+  "near_duplicate_analysis_deduplicated": {
+    "distance_metric": "Euclidean on standardized 14 CBC features",
+    "min_nearest_neighbor_distance": 0.0018,
+    "p05_nearest_neighbor_distance": 0.0328,
+    "median_nearest_neighbor_distance": 0.4522,
+    "pairs_within_dist_0_05": 116,
+    "pairs_within_dist_0_10": 247,
+    "pairs_within_dist_0_25": 440,
+    "same_label_rate_within_0_25": 0.9659
+  },
+  "cross_split_near_neighbors": {
+    "test_samples_within_dist_0_10_of_train": 38,
+    "test_samples_within_dist_0_25_of_train": 81,
+    "median_test_to_train_distance": 0.4719,
+    "same_label_rate_within_0_25": 0.9383
+  }
+}

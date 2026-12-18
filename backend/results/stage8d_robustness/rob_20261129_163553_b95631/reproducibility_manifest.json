@@ -1,0 +1,28 @@
+{
+  "run_id": "rob_20261129_163553_b95631",
+  "run_name": "Stage 8D Live Robustness and Reproducibility Run v1",
+  "evaluator_version": "stage8d_robustness_validator_v1",
+  "dataset_id": "nidaan_speaks_stage8a_benchmark",
+  "dataset_version": "1.0.0",
+  "prompt_version_hash": "be5a43f1d3ab8a3d",
+  "random_seed": 42,
+  "provider": {
+    "configured": true,
+    "available": true,
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "apiKeyPresent": true,
+    "connectionStatus": "connection_verified",
+    "lastErrorCategory": null,
+    "reason": "Groq configured with server credentials for model openai/gpt-oss-120b."
+  },
+  "rag_snapshot": {
+    "totalSources": 6,
+    "totalChunks": 160
+  },
+  "started_at": "2026-11-29T16:35:53.474971+00:00",
+  "completed_at": "2026-11-29T16:36:38.005070+00:00",
+  "duration_seconds": 44.53,
+  "synthetic_only": true,
+  "disclaimer": "Academic research validation only \u2014 NOT clinical validation."
+}

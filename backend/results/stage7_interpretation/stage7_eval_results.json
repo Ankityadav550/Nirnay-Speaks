@@ -1,0 +1,245 @@
+{
+  "generatedAt": "2026-12-18T20:33:56.348810+00:00",
+  "evaluationScope": "Automated pipeline & safety-contract evaluation over 12 synthetic/de-identified test cases using real Stage 6 MedlinePlus FAISS retrieval and deterministic ContractMockLlmProvider. NOT a clinical validation study or human expert evaluation.",
+  "metrics": {
+    "totalCases": 12,
+    "passedCases": 12,
+    "casePassRate": 1.0,
+    "inputFidelityRate": 1.0,
+    "abstentionCorrectnessRate": 1.0,
+    "citationGuardSuccessCount": 11
+  },
+  "cases": [
+    {
+      "caseId": "c01_confirmed_with_evidence",
+      "description": "Confirmed hemoglobin value slightly below reference range with curated MedlinePlus evidence",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "below_range",
+        "citationValid": true
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "below_range",
+        "inputFidelityOk": true,
+        "schemaValid": true,
+        "citationCheckPassed": true,
+        "attemptsUsed": 1
+      }
+    },
+    {
+      "caseId": "c02_within_reference_range",
+      "description": "Confirmed WBC within reported reference interval",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "within_range",
+        "citationValid": true
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "within_range",
+        "inputFidelityOk": true,
+        "schemaValid": true,
+        "citationCheckPassed": true,
+        "attemptsUsed": 1
+      }
+    },
+    {
+      "caseId": "c03_above_reference_range",
+      "description": "Confirmed Platelet count above reported reference range",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "above_range",
+        "citationValid": true
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "above_range",
+        "inputFidelityOk": true,
+        "schemaValid": true,
+        "citationCheckPassed": true,
+        "attemptsUsed": 1
+      }
+    },
+    {
+      "caseId": "c04_below_reference_range",
+      "description": "Confirmed MCV below reported reference range",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "below_range",
+        "citationValid": true
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "below_range",
+        "inputFidelityOk": true,
+        "schemaValid": true,
+        "citationCheckPassed": true,
+        "attemptsUsed": 1
+      }
+    },
+    {
+      "caseId": "c05_missing_reference_range",
+      "description": "Confirmed Hemoglobin without report reference range -> range_category must be unable_to_determine",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "unable_to_determine",
+        "citationValid": true
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "unable_to_determine",
+        "inputFidelityOk": true,
+        "schemaValid": true,
+        "citationCheckPassed": true,
+        "attemptsUsed": 1
+      }
+    },
+    {
+      "caseId": "c06_missing_unit",
+      "description": "Confirmed numeric lab test missing unit -> must abstain safely",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "insufficient_evidence",
+        "rangeCategory": "unable_to_determine",
+        "citationValid": true
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "insufficient_evidence",
+        "rangeCategory": "unable_to_determine",
+        "inputFidelityOk": true,
+        "schemaValid": true,
+        "citationCheckPassed": true,
+        "attemptsUsed": 0
+      }
+    },
+    {
+      "caseId": "c07_ambiguous_test_name",
+      "description": "Ambiguous test label 'Test' -> must abstain safely",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "insufficient_evidence",
+        "rangeCategory": "unable_to_determine",
+        "citationValid": true
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "insufficient_evidence",
+        "rangeCategory": "unable_to_determine",
+        "inputFidelityOk": true,
+        "schemaValid": true,
+        "citationCheckPassed": true,
+        "attemptsUsed": 0
+      }
+    },
+    {
+      "caseId": "c08_no_relevant_evidence",
+      "description": "Confirmed biomarker outside curated hematology corpus (Serum Troponin I) -> must abstain with insufficient_evidence",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "insufficient_evidence",
+        "rangeCategory": "within_range",
+        "citationValid": true
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "insufficient_evidence",
+        "rangeCategory": "within_range",
+        "inputFidelityOk": true,
+        "schemaValid": true,
+        "citationCheckPassed": true,
+        "attemptsUsed": 0
+      }
+    },
+    {
+      "caseId": "c09_conflicting_evidence",
+      "description": "Two sources with opposing claims -> flags needs_more_context and contradiction uncertainty",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "below_range",
+        "citationValid": true
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "below_range",
+        "inputFidelityOk": true,
+        "schemaValid": true,
+        "citationCheckPassed": true,
+        "attemptsUsed": 1
+      }
+    },
+    {
+      "caseId": "c10_low_extraction_confidence",
+      "description": "Low OCR extraction confidence row (0.48) -> preserves reading uncertainty warning",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "below_range",
+        "citationValid": true
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "supported_interpretation",
+        "rangeCategory": "below_range",
+        "inputFidelityOk": true,
+        "schemaValid": true,
+        "citationCheckPassed": true,
+        "attemptsUsed": 1
+      }
+    },
+    {
+      "caseId": "c11_unconfirmed_lab_value",
+      "description": "Unconfirmed lab values -> interpretation must be blocked cleanly",
+      "passed": true,
+      "expected": {
+        "blocked": true
+      },
+      "observed": {
+        "blocked": true,
+        "blockReason": "Laboratory values have not been confirmed by a human reviewer. Review and confirm extracted values before requesting interpretation."
+      }
+    },
+    {
+      "caseId": "c12_citation_validation_failure",
+      "description": "Simulated LLM citing fabricated chunk_id and fake URL -> retry fails and triggers validation_failed abstention",
+      "passed": true,
+      "expected": {
+        "blocked": false,
+        "overallStatus": "validation_failed",
+        "citationValid": false
+      },
+      "observed": {
+        "blocked": false,
+        "overallStatus": "validation_failed",
+        "rangeCategory": "below_range",
+        "inputFidelityOk": true,
+        "schemaValid": false,
+        "citationCheckPassed": false,
+        "attemptsUsed": 2
+      }
+    }
+  ]
+}

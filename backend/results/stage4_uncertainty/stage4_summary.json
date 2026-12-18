@@ -1,0 +1,56 @@
+{
+  "stage": "Stage 4: Uncertainty-Aware ML, Calibration & Selective Prediction",
+  "generated_at": "2026-11-29T12:04:53.218384+00:00",
+  "dataset_name": "diagnosed_cbc_data_v4.csv",
+  "random_seed": 42,
+  "original_rows": 1281,
+  "deduplicated_rows": 1232,
+  "train_rows": 985,
+  "test_rows": 247,
+  "canonical_classes": [
+    "Healthy",
+    "Iron deficiency anemia",
+    "Leukemia",
+    "Leukemia with thrombocytopenia",
+    "Macrocytic anemia",
+    "Normocytic hypochromic anemia",
+    "Normocytic normochromic anemia",
+    "Other microcytic anemia",
+    "Thrombocytopenia"
+  ],
+  "feature_columns": [
+    "WBC",
+    "LYMp",
+    "NEUTp",
+    "LYMn",
+    "NEUTn",
+    "RBC",
+    "HGB",
+    "HCT",
+    "MCV",
+    "MCH",
+    "MCHC",
+    "PLT",
+    "PDW",
+    "PCT"
+  ],
+  "evaluated_models": [
+    "logistic_regression",
+    "logistic_regression_balanced",
+    "decision_tree",
+    "random_forest",
+    "random_forest_balanced",
+    "extra_trees",
+    "hist_gradient_boosting"
+  ],
+  "primary_reference_model": "random_forest_balanced",
+  "recommended_thresholds": {
+    "min_confidence": 0.7,
+    "max_normalized_entropy": 0.62,
+    "min_margin": 0.45,
+    "max_ood_distance": 1.779,
+    "block_severe_invalid": true,
+    "block_suspicious": false
+  },
+  "safety_notice": "Experimental research prototype only. Model probabilities and thresholds are NOT clinically validated and must not be used to diagnose patients or guide medical care."
+}

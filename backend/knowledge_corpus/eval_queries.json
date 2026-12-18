@@ -1,0 +1,86 @@
+[
+  {
+    "queryId": "q01_cbc_overview",
+    "query": "What blood cell types are measured in a complete blood count panel?",
+    "category": "panel_overview",
+    "expectedSourceIds": ["medlineplus_cbc"],
+    "relevanceTerms": ["complete blood count", "red blood cells", "white blood cells", "platelets"]
+  },
+  {
+    "queryId": "q02_hgb_oxygen_protein",
+    "query": "iron-rich protein inside erythrocytes carrying oxygen from lungs to body tissues",
+    "category": "semantic_synonym",
+    "expectedSourceIds": ["medlineplus_hemoglobin"],
+    "relevanceTerms": ["hemoglobin", "protein", "oxygen", "lungs"]
+  },
+  {
+    "queryId": "q03_hgb_high_causes",
+    "query": "Why would hemoglobin levels be abnormally elevated at high altitude or with dehydration?",
+    "category": "abnormal_high_context",
+    "expectedSourceIds": ["medlineplus_hemoglobin"],
+    "relevanceTerms": ["high hemoglobin", "altitude", "dehydration", "smoking", "lung"]
+  },
+  {
+    "queryId": "q04_hgb_low_anemia",
+    "query": "What conditions cause low hemoglobin results such as anemia or blood loss?",
+    "category": "abnormal_low_context",
+    "expectedSourceIds": ["medlineplus_hemoglobin"],
+    "relevanceTerms": ["low hemoglobin", "anemia", "iron", "bleeding", "blood loss"]
+  },
+  {
+    "queryId": "q05_wbc_infection_response",
+    "query": "immune system leukocytes elevated during bacterial infection or inflammation",
+    "category": "semantic_synonym",
+    "expectedSourceIds": ["medlineplus_wbc"],
+    "relevanceTerms": ["white blood", "infection", "immune", "high white"]
+  },
+  {
+    "queryId": "q06_wbc_low_leukopenia",
+    "query": "Causes of low white blood cell count like viral infections or bone marrow conditions",
+    "category": "abnormal_low_context",
+    "expectedSourceIds": ["medlineplus_wbc"],
+    "relevanceTerms": ["low white blood", "bone marrow", "cancer", "immune", "autoimmune"]
+  },
+  {
+    "queryId": "q07_platelets_clotting_fragments",
+    "query": "tiny blood cell fragments that stick together and form clots to stop bleeding",
+    "category": "semantic_synonym",
+    "expectedSourceIds": ["medlineplus_platelets"],
+    "relevanceTerms": ["platelet", "clot", "bleeding", "cell fragments", "blood vessels"]
+  },
+  {
+    "queryId": "q08_platelets_low_thrombocytopenia",
+    "query": "symptoms and causes of thrombocytopenia excessive bruising nosebleeds bleeding gums",
+    "category": "abnormal_low_context",
+    "expectedSourceIds": ["medlineplus_platelets"],
+    "relevanceTerms": ["low platelet", "bruising", "bleeding", "nosebleeds", "thrombocytopenia"]
+  },
+  {
+    "queryId": "q09_rbc_high_dehydration",
+    "query": "increased erythrocyte concentration from dehydration kidney disease or polycythemia",
+    "category": "semantic_synonym",
+    "expectedSourceIds": ["medlineplus_rbc"],
+    "relevanceTerms": ["red blood cell", "dehydration", "kidney", "heart", "smoking"]
+  },
+  {
+    "queryId": "q10_rbc_fatigue_anemia",
+    "query": "symptoms of reduced red blood cells including fatigue weakness shortness of breath",
+    "category": "abnormal_low_context",
+    "expectedSourceIds": ["medlineplus_rbc"],
+    "relevanceTerms": ["fatigue", "weakness", "anemia", "red blood cell"]
+  },
+  {
+    "queryId": "q11_mcv_microcytic",
+    "query": "average size of red blood cells smaller than normal microcytic iron deficiency thalassemia",
+    "category": "differential_context",
+    "expectedSourceIds": ["medlineplus_mcv"],
+    "relevanceTerms": ["mcv", "mean corpuscular volume", "smaller", "iron", "thalassemia", "size"]
+  },
+  {
+    "queryId": "q12_mcv_macrocytic",
+    "query": "enlarged red blood cells macrocytic deficiency of vitamin B12 or folate liver disease",
+    "category": "differential_context",
+    "expectedSourceIds": ["medlineplus_mcv"],
+    "relevanceTerms": ["b12", "folate", "folic acid", "larger", "liver", "mcv"]
+  }
+]

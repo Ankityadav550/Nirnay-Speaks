@@ -1,0 +1,92 @@
+{
+  "logistic_regression": {
+    "model_key": "logistic_regression",
+    "display_name": "Logistic Regression",
+    "cv_method": "StratifiedKFold",
+    "requested_folds": 5,
+    "n_folds": 5,
+    "min_train_class_count": 9,
+    "fold_macro_f1": [
+      0.6448,
+      0.6195,
+      0.561,
+      0.5598,
+      0.6644
+    ],
+    "mean_macro_f1": 0.6099,
+    "std_macro_f1": 0.0429,
+    "note": "Executed 5-fold StratifiedKFold on training split only (smallest training class has 9 samples)."
+  },
+  "decision_tree": {
+    "model_key": "decision_tree",
+    "display_name": "Decision Tree Classifier",
+    "cv_method": "StratifiedKFold",
+    "requested_folds": 5,
+    "n_folds": 5,
+    "min_train_class_count": 9,
+    "fold_macro_f1": [
+      0.989,
+      0.9868,
+      0.9271,
+      0.9528,
+      0.9802
+    ],
+    "mean_macro_f1": 0.9672,
+    "std_macro_f1": 0.0238,
+    "note": "Executed 5-fold StratifiedKFold on training split only (smallest training class has 9 samples)."
+  },
+  "random_forest": {
+    "model_key": "random_forest",
+    "display_name": "Random Forest Classifier",
+    "cv_method": "StratifiedKFold",
+    "requested_folds": 5,
+    "n_folds": 5,
+    "min_train_class_count": 9,
+    "fold_macro_f1": [
+      0.9452,
+      0.9478,
+      0.9127,
+      0.9177,
+      0.9089
+    ],
+    "mean_macro_f1": 0.9265,
+    "std_macro_f1": 0.0166,
+    "note": "Executed 5-fold StratifiedKFold on training split only (smallest training class has 9 samples)."
+  },
+  "extra_trees": {
+    "model_key": "extra_trees",
+    "display_name": "Extra Trees Classifier",
+    "cv_method": "StratifiedKFold",
+    "requested_folds": 5,
+    "n_folds": 5,
+    "min_train_class_count": 9,
+    "fold_macro_f1": [
+      0.8578,
+      0.8552,
+      0.7655,
+      0.827,
+      0.706
+    ],
+    "mean_macro_f1": 0.8023,
+    "std_macro_f1": 0.0585,
+    "note": "Executed 5-fold StratifiedKFold on training split only (smallest training class has 9 samples)."
+  },
+  "hist_gradient_boosting": {
+    "model_key": "hist_gradient_boosting",
+    "display_name": "HistGradientBoosting Classifier",
+    "cv_method": "StratifiedKFold",
+    "requested_folds": 5,
+    "n_folds": 5,
+    "min_train_class_count": 9,
+    "fold_macro_f1": [
+      0.9474,
+      0.8981,
+      0.9116,
+      0.9418,
+      0.9156
+    ],
+    "mean_macro_f1": 0.9229,
+    "std_macro_f1": 0.0187,
+    "note": "Executed 5-fold StratifiedKFold on training split only (smallest training class has 9 samples)."
+  }
+}

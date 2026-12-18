@@ -1,0 +1,2165 @@
+{
+  "logistic_regression": {
+    "display_name": "Logistic Regression",
+    "uncalibrated": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 4,
+        "mean_confidence": 0.2765,
+        "empirical_accuracy": 0.25,
+        "calibration_gap": 0.0265
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 25,
+        "mean_confidence": 0.3555,
+        "empirical_accuracy": 0.44,
+        "calibration_gap": 0.0845
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 41,
+        "mean_confidence": 0.4501,
+        "empirical_accuracy": 0.6098,
+        "calibration_gap": 0.1596
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 45,
+        "mean_confidence": 0.5447,
+        "empirical_accuracy": 0.6667,
+        "calibration_gap": 0.122
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 35,
+        "mean_confidence": 0.6458,
+        "empirical_accuracy": 0.8857,
+        "calibration_gap": 0.2399
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 27,
+        "mean_confidence": 0.7378,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.2622
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 22,
+        "mean_confidence": 0.8525,
+        "empirical_accuracy": 0.9545,
+        "calibration_gap": 0.102
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 48,
+        "mean_confidence": 0.9582,
+        "empirical_accuracy": 0.8333,
+        "calibration_gap": 0.1249
+      }
+    ],
+    "sigmoid": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 104,
+        "mean_confidence": 0.2759,
+        "empirical_accuracy": 0.4519,
+        "calibration_gap": 0.176
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 101,
+        "mean_confidence": 0.3458,
+        "empirical_accuracy": 0.5842,
+        "calibration_gap": 0.2384
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 35,
+        "mean_confidence": 0.4272,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.5728
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 7,
+        "mean_confidence": 0.5206,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.4794
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      }
+    ],
+    "isotonic": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 4,
+        "mean_confidence": 0.2693,
+        "empirical_accuracy": 0.25,
+        "calibration_gap": 0.0193
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 24,
+        "mean_confidence": 0.3542,
+        "empirical_accuracy": 0.2917,
+        "calibration_gap": 0.0625
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 51,
+        "mean_confidence": 0.4521,
+        "empirical_accuracy": 0.5294,
+        "calibration_gap": 0.0773
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 73,
+        "mean_confidence": 0.5553,
+        "empirical_accuracy": 0.7945,
+        "calibration_gap": 0.2392
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 68,
+        "mean_confidence": 0.6558,
+        "empirical_accuracy": 0.8971,
+        "calibration_gap": 0.2413
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 19,
+        "mean_confidence": 0.7466,
+        "empirical_accuracy": 0.9474,
+        "calibration_gap": 0.2008
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 7,
+        "mean_confidence": 0.8413,
+        "empirical_accuracy": 0.8571,
+        "calibration_gap": 0.0158
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 1,
+        "mean_confidence": 0.9333,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0667
+      }
+    ]
+  },
+  "logistic_regression_balanced": {
+    "display_name": "Logistic Regression (Balanced)",
+    "uncalibrated": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 15,
+        "mean_confidence": 0.2632,
+        "empirical_accuracy": 0.4667,
+        "calibration_gap": 0.2035
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 36,
+        "mean_confidence": 0.3567,
+        "empirical_accuracy": 0.4444,
+        "calibration_gap": 0.0878
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 47,
+        "mean_confidence": 0.4439,
+        "empirical_accuracy": 0.6596,
+        "calibration_gap": 0.2157
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 28,
+        "mean_confidence": 0.5519,
+        "empirical_accuracy": 0.6786,
+        "calibration_gap": 0.1267
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 24,
+        "mean_confidence": 0.6544,
+        "empirical_accuracy": 0.8333,
+        "calibration_gap": 0.1789
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 33,
+        "mean_confidence": 0.7469,
+        "empirical_accuracy": 0.6667,
+        "calibration_gap": 0.0802
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 35,
+        "mean_confidence": 0.8491,
+        "empirical_accuracy": 0.8571,
+        "calibration_gap": 0.008
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 29,
+        "mean_confidence": 0.9671,
+        "empirical_accuracy": 0.6897,
+        "calibration_gap": 0.2775
+      }
+    ],
+    "sigmoid": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 112,
+        "mean_confidence": 0.2705,
+        "empirical_accuracy": 0.4107,
+        "calibration_gap": 0.1402
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 97,
+        "mean_confidence": 0.3453,
+        "empirical_accuracy": 0.5567,
+        "calibration_gap": 0.2114
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 33,
+        "mean_confidence": 0.4253,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.5747
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 5,
+        "mean_confidence": 0.5194,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.4806
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      }
+    ],
+    "isotonic": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 4,
+        "mean_confidence": 0.2731,
+        "empirical_accuracy": 0.0,
+        "calibration_gap": 0.2731
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 37,
+        "mean_confidence": 0.3524,
+        "empirical_accuracy": 0.4595,
+        "calibration_gap": 0.107
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 56,
+        "mean_confidence": 0.4589,
+        "empirical_accuracy": 0.5357,
+        "calibration_gap": 0.0768
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 74,
+        "mean_confidence": 0.5493,
+        "empirical_accuracy": 0.7838,
+        "calibration_gap": 0.2345
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 60,
+        "mean_confidence": 0.6438,
+        "empirical_accuracy": 0.95,
+        "calibration_gap": 0.3062
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 7,
+        "mean_confidence": 0.7506,
+        "empirical_accuracy": 0.8571,
+        "calibration_gap": 0.1065
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 6,
+        "mean_confidence": 0.8459,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.1541
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 3,
+        "mean_confidence": 0.9068,
+        "empirical_accuracy": 0.6667,
+        "calibration_gap": 0.2401
+      }
+    ]
+  },
+  "decision_tree": {
+    "display_name": "Decision Tree Classifier",
+    "uncalibrated": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 247,
+        "mean_confidence": 1.0,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0
+      }
+    ],
+    "sigmoid": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 4,
+        "mean_confidence": 0.752,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.248
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 243,
+        "mean_confidence": 0.9425,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0575
+      }
+    ],
+    "isotonic": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 4,
+        "mean_confidence": 0.7922,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.2078
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 243,
+        "mean_confidence": 0.9859,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0141
+      }
+    ]
+  },
+  "random_forest": {
+    "display_name": "Random Forest Classifier",
+    "uncalibrated": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 3,
+        "mean_confidence": 0.3883,
+        "empirical_accuracy": 0.6667,
+        "calibration_gap": 0.2783
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 7,
+        "mean_confidence": 0.4693,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.5307
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 17,
+        "mean_confidence": 0.5715,
+        "empirical_accuracy": 0.8235,
+        "calibration_gap": 0.2521
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 19,
+        "mean_confidence": 0.6529,
+        "empirical_accuracy": 0.9474,
+        "calibration_gap": 0.2945
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 20,
+        "mean_confidence": 0.7508,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.2492
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 33,
+        "mean_confidence": 0.8614,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.1386
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 148,
+        "mean_confidence": 0.9746,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0254
+      }
+    ],
+    "sigmoid": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 1,
+        "mean_confidence": 0.4889,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.5111
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 3,
+        "mean_confidence": 0.5436,
+        "empirical_accuracy": 0.6667,
+        "calibration_gap": 0.1231
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 11,
+        "mean_confidence": 0.6708,
+        "empirical_accuracy": 0.9091,
+        "calibration_gap": 0.2383
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 9,
+        "mean_confidence": 0.7544,
+        "empirical_accuracy": 0.7778,
+        "calibration_gap": 0.0234
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 32,
+        "mean_confidence": 0.8651,
+        "empirical_accuracy": 0.9375,
+        "calibration_gap": 0.0724
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 191,
+        "mean_confidence": 0.9465,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0535
+      }
+    ],
+    "isotonic": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 2,
+        "mean_confidence": 0.4886,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.5114
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 4,
+        "mean_confidence": 0.5355,
+        "empirical_accuracy": 0.75,
+        "calibration_gap": 0.2145
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 3,
+        "mean_confidence": 0.6613,
+        "empirical_accuracy": 0.3333,
+        "calibration_gap": 0.328
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 3,
+        "mean_confidence": 0.7743,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.2257
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 8,
+        "mean_confidence": 0.8577,
+        "empirical_accuracy": 0.875,
+        "calibration_gap": 0.0173
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 227,
+        "mean_confidence": 0.9921,
+        "empirical_accuracy": 0.9956,
+        "calibration_gap": 0.0035
+      }
+    ]
+  },
+  "random_forest_balanced": {
+    "display_name": "Random Forest (Balanced)",
+    "uncalibrated": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 4,
+        "mean_confidence": 0.3962,
+        "empirical_accuracy": 0.75,
+        "calibration_gap": 0.3538
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 9,
+        "mean_confidence": 0.455,
+        "empirical_accuracy": 0.7778,
+        "calibration_gap": 0.3228
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 21,
+        "mean_confidence": 0.5517,
+        "empirical_accuracy": 0.9524,
+        "calibration_gap": 0.4007
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 18,
+        "mean_confidence": 0.6606,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.3394
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 21,
+        "mean_confidence": 0.7581,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.2419
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 57,
+        "mean_confidence": 0.8525,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.1475
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 117,
+        "mean_confidence": 0.9743,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0257
+      }
+    ],
+    "sigmoid": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 1,
+        "mean_confidence": 0.3787,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.6213
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 1,
+        "mean_confidence": 0.4755,
+        "empirical_accuracy": 0.0,
+        "calibration_gap": 0.4755
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 7,
+        "mean_confidence": 0.541,
+        "empirical_accuracy": 0.7143,
+        "calibration_gap": 0.1733
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 9,
+        "mean_confidence": 0.6495,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.3505
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 14,
+        "mean_confidence": 0.7601,
+        "empirical_accuracy": 0.8571,
+        "calibration_gap": 0.097
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 17,
+        "mean_confidence": 0.8583,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.1417
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 198,
+        "mean_confidence": 0.9418,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0582
+      }
+    ],
+    "isotonic": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 2,
+        "mean_confidence": 0.4749,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.5251
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 6,
+        "mean_confidence": 0.5472,
+        "empirical_accuracy": 0.6667,
+        "calibration_gap": 0.1195
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 4,
+        "mean_confidence": 0.6563,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.3437
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 11,
+        "mean_confidence": 0.7537,
+        "empirical_accuracy": 0.7273,
+        "calibration_gap": 0.0264
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 8,
+        "mean_confidence": 0.8813,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.1187
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 216,
+        "mean_confidence": 0.9936,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0064
+      }
+    ]
+  },
+  "extra_trees": {
+    "display_name": "Extra Trees Classifier",
+    "uncalibrated": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 3,
+        "mean_confidence": 0.2667,
+        "empirical_accuracy": 0.6667,
+        "calibration_gap": 0.4
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 16,
+        "mean_confidence": 0.3669,
+        "empirical_accuracy": 0.6875,
+        "calibration_gap": 0.3206
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 28,
+        "mean_confidence": 0.453,
+        "empirical_accuracy": 0.6429,
+        "calibration_gap": 0.1898
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 21,
+        "mean_confidence": 0.5486,
+        "empirical_accuracy": 0.8095,
+        "calibration_gap": 0.261
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 40,
+        "mean_confidence": 0.6484,
+        "empirical_accuracy": 0.9,
+        "calibration_gap": 0.2516
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 23,
+        "mean_confidence": 0.7507,
+        "empirical_accuracy": 0.9565,
+        "calibration_gap": 0.2059
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 30,
+        "mean_confidence": 0.846,
+        "empirical_accuracy": 0.9667,
+        "calibration_gap": 0.1207
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 86,
+        "mean_confidence": 0.9852,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0148
+      }
+    ],
+    "sigmoid": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 1,
+        "mean_confidence": 0.2899,
+        "empirical_accuracy": 0.0,
+        "calibration_gap": 0.2899
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 1,
+        "mean_confidence": 0.3202,
+        "empirical_accuracy": 0.0,
+        "calibration_gap": 0.3202
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 9,
+        "mean_confidence": 0.4544,
+        "empirical_accuracy": 0.6667,
+        "calibration_gap": 0.2123
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 22,
+        "mean_confidence": 0.5621,
+        "empirical_accuracy": 0.6364,
+        "calibration_gap": 0.0743
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 16,
+        "mean_confidence": 0.6541,
+        "empirical_accuracy": 0.75,
+        "calibration_gap": 0.0959
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 28,
+        "mean_confidence": 0.7477,
+        "empirical_accuracy": 0.8214,
+        "calibration_gap": 0.0737
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 56,
+        "mean_confidence": 0.8515,
+        "empirical_accuracy": 0.9107,
+        "calibration_gap": 0.0592
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 114,
+        "mean_confidence": 0.9281,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0719
+      }
+    ],
+    "isotonic": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 1,
+        "mean_confidence": 0.3601,
+        "empirical_accuracy": 0.0,
+        "calibration_gap": 0.3601
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 6,
+        "mean_confidence": 0.4503,
+        "empirical_accuracy": 0.3333,
+        "calibration_gap": 0.117
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 17,
+        "mean_confidence": 0.5614,
+        "empirical_accuracy": 0.7059,
+        "calibration_gap": 0.1445
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 20,
+        "mean_confidence": 0.6504,
+        "empirical_accuracy": 0.6,
+        "calibration_gap": 0.0504
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 19,
+        "mean_confidence": 0.7632,
+        "empirical_accuracy": 0.8421,
+        "calibration_gap": 0.0789
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 26,
+        "mean_confidence": 0.8563,
+        "empirical_accuracy": 0.8077,
+        "calibration_gap": 0.0486
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 158,
+        "mean_confidence": 0.9766,
+        "empirical_accuracy": 0.9873,
+        "calibration_gap": 0.0107
+      }
+    ]
+  },
+  "hist_gradient_boosting": {
+    "display_name": "HistGradientBoosting Classifier",
+    "uncalibrated": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 1,
+        "mean_confidence": 0.5274,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.4726
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 1,
+        "mean_confidence": 0.68,
+        "empirical_accuracy": 0.0,
+        "calibration_gap": 0.68
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 245,
+        "mean_confidence": 0.9978,
+        "empirical_accuracy": 0.9796,
+        "calibration_gap": 0.0182
+      }
+    ],
+    "sigmoid": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 3,
+        "mean_confidence": 0.4672,
+        "empirical_accuracy": 0.0,
+        "calibration_gap": 0.4672
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 7,
+        "mean_confidence": 0.5483,
+        "empirical_accuracy": 0.5714,
+        "calibration_gap": 0.0231
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 4,
+        "mean_confidence": 0.656,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.344
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 9,
+        "mean_confidence": 0.749,
+        "empirical_accuracy": 0.7778,
+        "calibration_gap": 0.0288
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 37,
+        "mean_confidence": 0.8635,
+        "empirical_accuracy": 0.973,
+        "calibration_gap": 0.1094
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 187,
+        "mean_confidence": 0.9438,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.0562
+      }
+    ],
+    "isotonic": [
+      {
+        "bin_label": "0.0\u20130.1",
+        "bin_lower": 0.0,
+        "bin_upper": 0.1,
+        "midpoint": 0.05,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.1\u20130.2",
+        "bin_lower": 0.1,
+        "bin_upper": 0.2,
+        "midpoint": 0.15,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.2\u20130.3",
+        "bin_lower": 0.2,
+        "bin_upper": 0.3,
+        "midpoint": 0.25,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.3\u20130.4",
+        "bin_lower": 0.3,
+        "bin_upper": 0.4,
+        "midpoint": 0.35,
+        "count": 0,
+        "mean_confidence": null,
+        "empirical_accuracy": null,
+        "calibration_gap": null
+      },
+      {
+        "bin_label": "0.4\u20130.5",
+        "bin_lower": 0.4,
+        "bin_upper": 0.5,
+        "midpoint": 0.45,
+        "count": 1,
+        "mean_confidence": 0.4844,
+        "empirical_accuracy": 0.0,
+        "calibration_gap": 0.4844
+      },
+      {
+        "bin_label": "0.5\u20130.6",
+        "bin_lower": 0.5,
+        "bin_upper": 0.6,
+        "midpoint": 0.55,
+        "count": 7,
+        "mean_confidence": 0.5579,
+        "empirical_accuracy": 0.7143,
+        "calibration_gap": 0.1564
+      },
+      {
+        "bin_label": "0.6\u20130.7",
+        "bin_lower": 0.6,
+        "bin_upper": 0.7,
+        "midpoint": 0.65,
+        "count": 4,
+        "mean_confidence": 0.6448,
+        "empirical_accuracy": 0.5,
+        "calibration_gap": 0.1448
+      },
+      {
+        "bin_label": "0.7\u20130.8",
+        "bin_lower": 0.7,
+        "bin_upper": 0.8,
+        "midpoint": 0.75,
+        "count": 6,
+        "mean_confidence": 0.7394,
+        "empirical_accuracy": 0.8333,
+        "calibration_gap": 0.0939
+      },
+      {
+        "bin_label": "0.8\u20130.9",
+        "bin_lower": 0.8,
+        "bin_upper": 0.9,
+        "midpoint": 0.85,
+        "count": 13,
+        "mean_confidence": 0.8569,
+        "empirical_accuracy": 1.0,
+        "calibration_gap": 0.1431
+      },
+      {
+        "bin_label": "0.9\u20131.0",
+        "bin_lower": 0.9,
+        "bin_upper": 1.0,
+        "midpoint": 0.95,
+        "count": 216,
+        "mean_confidence": 0.9906,
+        "empirical_accuracy": 0.9907,
+        "calibration_gap": 0.0002
+      }
+    ]
+  }
+}

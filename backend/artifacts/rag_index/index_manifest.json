@@ -1,0 +1,10 @@
+{
+  "embeddingModel": "BAAI/bge-small-en-v1.5",
+  "embeddingDim": 384,
+  "similarityMetric": "cosine_similarity (L2-normalized inner product)",
+  "totalChunks": 160,
+  "totalSources": 6,
+  "faissTotal": 160,
+  "integrityOk": true,
+  "updatedAt": "2026-11-29T13:14:09.162570+00:00"
+}

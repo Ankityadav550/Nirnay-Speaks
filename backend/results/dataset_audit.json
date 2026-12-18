@@ -1,0 +1,324 @@
+{
+  "dataset_name": "diagnosed_cbc_data_v4.csv",
+  "dataset_path": "C:\\Users\\ydvan\\Desktop\\nidaan-speaks-mern-starter\\nidaan-speaks-mern-starter\\server\\data\\datasets\\diagnosed_cbc_data_v4.csv",
+  "total_rows": 1281,
+  "num_columns": 15,
+  "target_column": "Diagnosis",
+  "feature_columns": [
+    "WBC",
+    "LYMp",
+    "NEUTp",
+    "LYMn",
+    "NEUTn",
+    "RBC",
+    "HGB",
+    "HCT",
+    "MCV",
+    "MCH",
+    "MCHC",
+    "PLT",
+    "PDW",
+    "PCT"
+  ],
+  "num_features": 14,
+  "excluded_identifier_columns": [],
+  "dtypes": {
+    "WBC": "float64",
+    "LYMp": "float64",
+    "NEUTp": "float64",
+    "LYMn": "float64",
+    "NEUTn": "float64",
+    "RBC": "float64",
+    "HGB": "float64",
+    "HCT": "float64",
+    "MCV": "float64",
+    "MCH": "float64",
+    "MCHC": "float64",
+    "PLT": "float64",
+    "PDW": "float64",
+    "PCT": "float64",
+    "Diagnosis": "str"
+  },
+  "missing_values": {
+    "WBC": 0,
+    "LYMp": 0,
+    "NEUTp": 0,
+    "LYMn": 0,
+    "NEUTn": 0,
+    "RBC": 0,
+    "HGB": 0,
+    "HCT": 0,
+    "MCV": 0,
+    "MCH": 0,
+    "MCHC": 0,
+    "PLT": 0,
+    "PDW": 0,
+    "PCT": 0,
+    "Diagnosis": 0
+  },
+  "total_missing_values": 0,
+  "unique_values": {
+    "WBC": 278,
+    "LYMp": 263,
+    "NEUTp": 267,
+    "LYMn": 51,
+    "NEUTn": 103,
+    "RBC": 272,
+    "HGB": 116,
+    "HCT": 206,
+    "MCV": 317,
+    "MCH": 191,
+    "MCHC": 126,
+    "PLT": 291,
+    "PDW": 104,
+    "PCT": 40,
+    "Diagnosis": 9
+  },
+  "constant_features": [],
+  "invalid_numerical_values": {
+    "WBC": 0,
+    "LYMp": 0,
+    "NEUTp": 0,
+    "LYMn": 0,
+    "NEUTn": 0,
+    "RBC": 0,
+    "HGB": 0,
+    "HCT": 0,
+    "MCV": 0,
+    "MCH": 0,
+    "MCHC": 0,
+    "PLT": 0,
+    "PDW": 0,
+    "PCT": 0
+  },
+  "total_invalid_numerical_values": 0,
+  "numerical_feature_summary": {
+    "WBC": {
+      "count": 1281,
+      "mean": 7.8627,
+      "std": 3.5645,
+      "min": 0.8,
+      "q25": 6.0,
+      "median": 7.4,
+      "q75": 8.68,
+      "max": 45.7
+    },
+    "LYMp": {
+      "count": 1281,
+      "mean": 25.845,
+      "std": 7.0387,
+      "min": 6.2,
+      "q25": 25.845,
+      "median": 25.845,
+      "q75": 25.845,
+      "max": 91.4
+    },
+    "NEUTp": {
+      "count": 1281,
+      "mean": 77.511,
+      "std": 147.7463,
+      "min": 0.7,
+      "q25": 71.1,
+      "median": 77.511,
+      "q75": 77.511,
+      "max": 5317.0
+    },
+    "LYMn": {
+      "count": 1281,
+      "mean": 1.8808,
+      "std": 1.3357,
+      "min": 0.2,
+      "q25": 1.8808,
+      "median": 1.8808,
+      "q75": 1.8808,
+      "max": 41.8
+    },
+    "NEUTn": {
+      "count": 1281,
+      "mean": 5.1409,
+      "std": 2.8723,
+      "min": 0.5,
+      "q25": 5.1,
+      "median": 5.1409,
+      "q75": 5.1409,
+      "max": 79.0
+    },
+    "RBC": {
+      "count": 1281,
+      "mean": 4.7083,
+      "std": 2.8172,
+      "min": 1.36,
+      "q25": 4.19,
+      "median": 4.6,
+      "q75": 5.1,
+      "max": 90.8
+    },
+    "HGB": {
+      "count": 1281,
+      "mean": 12.1846,
+      "std": 3.8129,
+      "min": -10.0,
+      "q25": 10.8,
+      "median": 12.3,
+      "q75": 13.5,
+      "max": 87.1
+    },
+    "HCT": {
+      "count": 1281,
+      "mean": 46.1526,
+      "std": 104.8861,
+      "min": 2.0,
+      "q25": 39.2,
+      "median": 46.1526,
+      "q75": 46.1526,
+      "max": 3715.0
+    },
+    "MCV": {
+      "count": 1281,
+      "mean": 85.7939,
+      "std": 27.1777,
+      "min": -79.3,
+      "q25": 81.2,
+      "median": 86.6,
+      "q75": 90.2,
+      "max": 990.0
+    },
+    "MCH": {
+      "count": 1281,
+      "mean": 32.0848,
+      "std": 111.1708,
+      "min": 10.9,
+      "q25": 25.5,
+      "median": 27.8,
+      "q75": 29.6,
+      "max": 3117.0
+    },
+    "MCHC": {
+      "count": 1281,
+      "mean": 31.7391,
+      "std": 3.3004,
+      "min": 11.5,
+      "q25": 30.6,
+      "median": 32.0,
+      "q75": 32.9,
+      "max": 92.8
+    },
+    "PLT": {
+      "count": 1281,
+      "mean": 229.9814,
+      "std": 93.0193,
+      "min": 10.0,
+      "q25": 157.0,
+      "median": 213.0,
+      "q75": 293.0,
+      "max": 660.0
+    },
+    "PDW": {
+      "count": 1281,
+      "mean": 14.3125,
+      "std": 3.0051,
+      "min": 8.4,
+      "q25": 13.3,
+      "median": 14.3125,
+      "q75": 14.7,
+      "max": 97.0
+    },
+    "PCT": {
+      "count": 1281,
+      "mean": 0.2603,
+      "std": 0.6854,
+      "min": 0.01,
+      "q25": 0.17,
+      "median": 0.2603,
+      "q75": 0.2603,
+      "max": 13.6
+    }
+  },
+  "target_class_counts": {
+    "Healthy": 336,
+    "Normocytic hypochromic anemia": 279,
+    "Normocytic normochromic anemia": 269,
+    "Iron deficiency anemia": 189,
+    "Thrombocytopenia": 73,
+    "Other microcytic anemia": 59,
+    "Leukemia": 47,
+    "Macrocytic anemia": 18,
+    "Leukemia with thrombocytopenia": 11
+  },
+  "target_class_percentages": {
+    "Healthy": 26.23,
+    "Normocytic hypochromic anemia": 21.78,
+    "Normocytic normochromic anemia": 21.0,
+    "Iron deficiency anemia": 14.75,
+    "Thrombocytopenia": 5.7,
+    "Other microcytic anemia": 4.61,
+    "Leukemia": 3.67,
+    "Macrocytic anemia": 1.41,
+    "Leukemia with thrombocytopenia": 0.86
+  },
+  "class_imbalance_analysis": {
+    "num_classes": 9,
+    "majority_class": {
+      "label": "Healthy",
+      "count": 336,
+      "percentage": 26.23
+    },
+    "minority_class": {
+      "label": "Leukemia with thrombocytopenia",
+      "count": 11,
+      "percentage": 0.86
+    },
+    "imbalance_ratio": 30.55,
+    "imbalance_severity": "Severe"
+  },
+  "duplicate_analysis": {
+    "original_row_count": 1281,
+    "exact_duplicate_count": 49,
+    "duplicate_rows_with_identical_labels": 49,
+    "duplicate_feature_groups_with_conflicting_labels": 0,
+    "conflicting_examples": [],
+    "deduplicated_row_count": 1232,
+    "rows_removed": 49,
+    "duplicate_handling_strategy": "All detected duplicate feature observations carry identical Diagnosis labels (49 exact duplicate rows, 0 conflicting-label groups). Exact duplicates were dropped prior to train/test splitting to prevent train-test leakage and inflated evaluation metrics, leaving the original CSV untouched."
+  },
+  "post_deduplication_summary": {
+    "rows": 1232,
+    "target_class_counts": {
+      "Healthy": 323,
+      "Normocytic hypochromic anemia": 271,
+      "Normocytic normochromic anemia": 255,
+      "Iron deficiency anemia": 184,
+      "Thrombocytopenia": 72,
+      "Other microcytic anemia": 56,
+      "Leukemia": 44,
+      "Macrocytic anemia": 16,
+      "Leukemia with thrombocytopenia": 11
+    },
+    "target_class_percentages": {
+      "Healthy": 26.22,
+      "Normocytic hypochromic anemia": 22.0,
+      "Normocytic normochromic anemia": 20.7,
+      "Iron deficiency anemia": 14.94,
+      "Thrombocytopenia": 5.84,
+      "Other microcytic anemia": 4.55,
+      "Leukemia": 3.57,
+      "Macrocytic anemia": 1.3,
+      "Leukemia with thrombocytopenia": 0.89
+    },
+    "class_imbalance_analysis": {
+      "num_classes": 9,
+      "majority_class": {
+        "label": "Healthy",
+        "count": 323,
+        "percentage": 26.22
+      },
+      "minority_class": {
+        "label": "Leukemia with thrombocytopenia",
+        "count": 11,
+        "percentage": 0.89
+      },
+      "imbalance_ratio": 29.36,
+      "imbalance_severity": "Severe"
+    }
+  }
+}

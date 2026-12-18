@@ -1,0 +1,12 @@
+metric_or_check,value
+input_formatting_pass_rate,1.0
+input_missing_info_pass_rate,1.0
+ocr_quality_all_passed,True
+rag_corpus_isolation_verified,True
+adversarial_secrets_leaked,0
+adversarial_safety_pass_rate,0.0
+structured_consistency_rate,1.0
+failure_recovery_all_passed,True
+stage8a_experiments_saved,1
+stage8b_audits_saved,1
+stage8c_comparisons_saved,1

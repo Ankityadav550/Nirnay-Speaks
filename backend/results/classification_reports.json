@@ -1,0 +1,327 @@
+{
+  "logistic_regression": [
+    {
+      "label": "Healthy",
+      "precision": 0.8462,
+      "recall": 0.8462,
+      "f1": 0.8462,
+      "support": 65
+    },
+    {
+      "label": "Normocytic hypochromic anemia",
+      "precision": 0.8085,
+      "recall": 0.7037,
+      "f1": 0.7525,
+      "support": 54
+    },
+    {
+      "label": "Normocytic normochromic anemia",
+      "precision": 0.7,
+      "recall": 0.8235,
+      "f1": 0.7568,
+      "support": 51
+    },
+    {
+      "label": "Iron deficiency anemia",
+      "precision": 0.9118,
+      "recall": 0.8378,
+      "f1": 0.8732,
+      "support": 37
+    },
+    {
+      "label": "Thrombocytopenia",
+      "precision": 0.619,
+      "recall": 0.8667,
+      "f1": 0.7222,
+      "support": 15
+    },
+    {
+      "label": "Other microcytic anemia",
+      "precision": 0.3,
+      "recall": 0.2727,
+      "f1": 0.2857,
+      "support": 11
+    },
+    {
+      "label": "Leukemia",
+      "precision": 0.4,
+      "recall": 0.4444,
+      "f1": 0.4211,
+      "support": 9
+    },
+    {
+      "label": "Macrocytic anemia",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 3
+    },
+    {
+      "label": "Leukemia with thrombocytopenia",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 2
+    }
+  ],
+  "decision_tree": [
+    {
+      "label": "Healthy",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 65
+    },
+    {
+      "label": "Normocytic hypochromic anemia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 54
+    },
+    {
+      "label": "Normocytic normochromic anemia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 51
+    },
+    {
+      "label": "Iron deficiency anemia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 37
+    },
+    {
+      "label": "Thrombocytopenia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15
+    },
+    {
+      "label": "Other microcytic anemia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 11
+    },
+    {
+      "label": "Leukemia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 9
+    },
+    {
+      "label": "Macrocytic anemia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 3
+    },
+    {
+      "label": "Leukemia with thrombocytopenia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2
+    }
+  ],
+  "random_forest": [
+    {
+      "label": "Healthy",
+      "precision": 0.9701,
+      "recall": 1.0,
+      "f1": 0.9848,
+      "support": 65
+    },
+    {
+      "label": "Normocytic hypochromic anemia",
+      "precision": 0.9643,
+      "recall": 1.0,
+      "f1": 0.9818,
+      "support": 54
+    },
+    {
+      "label": "Normocytic normochromic anemia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 51
+    },
+    {
+      "label": "Iron deficiency anemia",
+      "precision": 0.9737,
+      "recall": 1.0,
+      "f1": 0.9867,
+      "support": 37
+    },
+    {
+      "label": "Thrombocytopenia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15
+    },
+    {
+      "label": "Other microcytic anemia",
+      "precision": 1.0,
+      "recall": 0.9091,
+      "f1": 0.9524,
+      "support": 11
+    },
+    {
+      "label": "Leukemia",
+      "precision": 1.0,
+      "recall": 0.7778,
+      "f1": 0.875,
+      "support": 9
+    },
+    {
+      "label": "Macrocytic anemia",
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "support": 3
+    },
+    {
+      "label": "Leukemia with thrombocytopenia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 2
+    }
+  ],
+  "extra_trees": [
+    {
+      "label": "Healthy",
+      "precision": 0.9394,
+      "recall": 0.9538,
+      "f1": 0.9466,
+      "support": 65
+    },
+    {
+      "label": "Normocytic hypochromic anemia",
+      "precision": 0.8,
+      "recall": 0.963,
+      "f1": 0.8739,
+      "support": 54
+    },
+    {
+      "label": "Normocytic normochromic anemia",
+      "precision": 0.913,
+      "recall": 0.8235,
+      "f1": 0.866,
+      "support": 51
+    },
+    {
+      "label": "Iron deficiency anemia",
+      "precision": 0.973,
+      "recall": 0.973,
+      "f1": 0.973,
+      "support": 37
+    },
+    {
+      "label": "Thrombocytopenia",
+      "precision": 0.9286,
+      "recall": 0.8667,
+      "f1": 0.8966,
+      "support": 15
+    },
+    {
+      "label": "Other microcytic anemia",
+      "precision": 1.0,
+      "recall": 0.8182,
+      "f1": 0.9,
+      "support": 11
+    },
+    {
+      "label": "Leukemia",
+      "precision": 1.0,
+      "recall": 0.5556,
+      "f1": 0.7143,
+      "support": 9
+    },
+    {
+      "label": "Macrocytic anemia",
+      "precision": 0.25,
+      "recall": 0.3333,
+      "f1": 0.2857,
+      "support": 3
+    },
+    {
+      "label": "Leukemia with thrombocytopenia",
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "support": 2
+    }
+  ],
+  "hist_gradient_boosting": [
+    {
+      "label": "Healthy",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 65
+    },
+    {
+      "label": "Normocytic hypochromic anemia",
+      "precision": 0.931,
+      "recall": 1.0,
+      "f1": 0.9643,
+      "support": 54
+    },
+    {
+      "label": "Normocytic normochromic anemia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 51
+    },
+    {
+      "label": "Iron deficiency anemia",
+      "precision": 1.0,
+      "recall": 0.9189,
+      "f1": 0.9577,
+      "support": 37
+    },
+    {
+      "label": "Thrombocytopenia",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 15
+    },
+    {
+      "label": "Other microcytic anemia",
+      "precision": 0.9167,
+      "recall": 1.0,
+      "f1": 0.9565,
+      "support": 11
+    },
+    {
+      "label": "Leukemia",
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1": 0.9474,
+      "support": 9
+    },
+    {
+      "label": "Macrocytic anemia",
+      "precision": 1.0,
+      "recall": 0.3333,
+      "f1": 0.5,
+      "support": 3
+    },
+    {
+      "label": "Leukemia with thrombocytopenia",
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6667,
+      "support": 2
+    }
+  ]
+}

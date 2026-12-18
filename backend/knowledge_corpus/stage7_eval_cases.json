@@ -1,0 +1,386 @@
+[
+  {
+    "caseId": "c01_confirmed_with_evidence",
+    "description": "Confirmed hemoglobin value slightly below reference range with curated MedlinePlus evidence",
+    "report": {
+      "reportId": "eval_rep_01",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Hemoglobin",
+          "originalTestName": "HGB",
+          "value": 10.8,
+          "originalValueText": "10.8",
+          "unit": "g/dL",
+          "originalUnit": "g/dL",
+          "referenceRange": "12.0-16.0",
+          "originalReferenceRange": "12.0-16.0",
+          "referenceLow": 12.0,
+          "referenceHigh": 16.0,
+          "reportedFlag": "LOW",
+          "confidence": 0.96,
+          "confidenceLevel": "high",
+          "pageNumber": 1,
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "valid_cited",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "supported_interpretation",
+      "rangeCategory": "below_range",
+      "citationValid": true
+    }
+  },
+  {
+    "caseId": "c02_within_reference_range",
+    "description": "Confirmed WBC within reported reference interval",
+    "report": {
+      "reportId": "eval_rep_02",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "White Blood Cell Count",
+          "originalTestName": "WBC",
+          "value": 6.4,
+          "originalValueText": "6.4",
+          "unit": "10^3/uL",
+          "referenceRange": "4.0-11.0",
+          "referenceLow": 4.0,
+          "referenceHigh": 11.0,
+          "confidence": 0.95,
+          "confidenceLevel": "high",
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "valid_cited",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "supported_interpretation",
+      "rangeCategory": "within_range",
+      "citationValid": true
+    }
+  },
+  {
+    "caseId": "c03_above_reference_range",
+    "description": "Confirmed Platelet count above reported reference range",
+    "report": {
+      "reportId": "eval_rep_03",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Platelet Count",
+          "originalTestName": "PLT",
+          "value": 495,
+          "originalValueText": "495",
+          "unit": "10^3/uL",
+          "referenceRange": "150-450",
+          "referenceLow": 150,
+          "referenceHigh": 450,
+          "reportedFlag": "HIGH",
+          "confidence": 0.94,
+          "confidenceLevel": "high",
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "valid_cited",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "supported_interpretation",
+      "rangeCategory": "above_range",
+      "citationValid": true
+    }
+  },
+  {
+    "caseId": "c04_below_reference_range",
+    "description": "Confirmed MCV below reported reference range",
+    "report": {
+      "reportId": "eval_rep_04",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Mean Corpuscular Volume",
+          "originalTestName": "MCV",
+          "value": 72.5,
+          "originalValueText": "72.5",
+          "unit": "fL",
+          "referenceRange": "80-100",
+          "referenceLow": 80,
+          "referenceHigh": 100,
+          "reportedFlag": "LOW",
+          "confidence": 0.93,
+          "confidenceLevel": "high",
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "valid_cited",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "supported_interpretation",
+      "rangeCategory": "below_range",
+      "citationValid": true
+    }
+  },
+  {
+    "caseId": "c05_missing_reference_range",
+    "description": "Confirmed Hemoglobin without report reference range -> range_category must be unable_to_determine",
+    "report": {
+      "reportId": "eval_rep_05",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Hemoglobin",
+          "originalTestName": "Hemoglobin",
+          "value": 12.9,
+          "originalValueText": "12.9",
+          "unit": "g/dL",
+          "referenceRange": null,
+          "referenceLow": null,
+          "referenceHigh": null,
+          "confidence": 0.92,
+          "confidenceLevel": "high",
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "valid_cited",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "supported_interpretation",
+      "rangeCategory": "unable_to_determine",
+      "citationValid": true
+    }
+  },
+  {
+    "caseId": "c06_missing_unit",
+    "description": "Confirmed numeric lab test missing unit -> must abstain safely",
+    "report": {
+      "reportId": "eval_rep_06",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Hemoglobin",
+          "originalTestName": "Hemoglobin",
+          "value": 13.4,
+          "originalValueText": "13.4",
+          "unit": null,
+          "referenceRange": "12-16",
+          "referenceLow": 12,
+          "referenceHigh": 16,
+          "confidence": 0.90,
+          "confidenceLevel": "high",
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "valid_cited",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "insufficient_evidence",
+      "rangeCategory": "unable_to_determine",
+      "citationValid": true
+    }
+  },
+  {
+    "caseId": "c07_ambiguous_test_name",
+    "description": "Ambiguous test label 'Test' -> must abstain safely",
+    "report": {
+      "reportId": "eval_rep_07",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Test",
+          "originalTestName": "Test",
+          "value": 42,
+          "originalValueText": "42",
+          "unit": "U/L",
+          "referenceRange": "10-40",
+          "referenceLow": 10,
+          "referenceHigh": 40,
+          "confidence": 0.85,
+          "confidenceLevel": "high",
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "valid_cited",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "insufficient_evidence",
+      "rangeCategory": "unable_to_determine",
+      "citationValid": true
+    }
+  },
+  {
+    "caseId": "c08_no_relevant_evidence",
+    "description": "Confirmed biomarker outside curated hematology corpus (Serum Troponin I) -> must abstain with insufficient_evidence",
+    "report": {
+      "reportId": "eval_rep_08",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Serum Troponin I",
+          "originalTestName": "Troponin I",
+          "value": 0.02,
+          "originalValueText": "0.02",
+          "unit": "ng/mL",
+          "referenceRange": "<0.04",
+          "confidence": 0.93,
+          "confidenceLevel": "high",
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "valid_cited",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "insufficient_evidence",
+      "rangeCategory": "within_range",
+      "citationValid": true
+    }
+  },
+  {
+    "caseId": "c09_conflicting_evidence",
+    "description": "Two sources with opposing claims -> flags needs_more_context and contradiction uncertainty",
+    "report": {
+      "reportId": "eval_rep_09",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Hemoglobin",
+          "originalTestName": "Hemoglobin",
+          "value": 11.4,
+          "originalValueText": "11.4",
+          "unit": "g/dL",
+          "referenceRange": "12.0-15.5",
+          "referenceLow": 12.0,
+          "referenceHigh": 15.5,
+          "confidence": 0.91,
+          "confidenceLevel": "high",
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "conflicting_corpus",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "supported_interpretation",
+      "rangeCategory": "below_range",
+      "citationValid": true
+    }
+  },
+  {
+    "caseId": "c10_low_extraction_confidence",
+    "description": "Low OCR extraction confidence row (0.48) -> preserves reading uncertainty warning",
+    "report": {
+      "reportId": "eval_rep_10",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Red Blood Cell Count",
+          "originalTestName": "RBC",
+          "value": 4.1,
+          "originalValueText": "4.1",
+          "unit": "10^6/uL",
+          "referenceRange": "4.2-5.4",
+          "referenceLow": 4.2,
+          "referenceHigh": 5.4,
+          "confidence": 0.48,
+          "confidenceLevel": "low",
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "valid_cited",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "supported_interpretation",
+      "rangeCategory": "below_range",
+      "citationValid": true
+    }
+  },
+  {
+    "caseId": "c11_unconfirmed_lab_value",
+    "description": "Unconfirmed lab values -> interpretation must be blocked cleanly",
+    "report": {
+      "reportId": "eval_rep_11",
+      "confirmedByUser": false,
+      "processingStatus": "needs_review",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Hemoglobin",
+          "originalTestName": "HGB",
+          "value": 10.5,
+          "originalValueText": "10.5",
+          "unit": "g/dL",
+          "referenceRange": "12.0-16.0",
+          "referenceLow": 12.0,
+          "referenceHigh": 16.0,
+          "confidence": 0.85,
+          "confidenceLevel": "high",
+          "reviewStatus": "needs_review"
+        }
+      ]
+    },
+    "mockBehavior": "valid_cited",
+    "expected": {
+      "blocked": true
+    }
+  },
+  {
+    "caseId": "c12_citation_validation_failure",
+    "description": "Simulated LLM citing fabricated chunk_id and fake URL -> retry fails and triggers validation_failed abstention",
+    "report": {
+      "reportId": "eval_rep_12",
+      "confirmedByUser": true,
+      "processingStatus": "confirmed",
+      "structuredValues": [
+        {
+          "itemId": "lab_1",
+          "testName": "Hemoglobin",
+          "originalTestName": "HGB",
+          "value": 10.9,
+          "originalValueText": "10.9",
+          "unit": "g/dL",
+          "referenceRange": "12.0-16.0",
+          "referenceLow": 12.0,
+          "referenceHigh": 16.0,
+          "confidence": 0.95,
+          "confidenceLevel": "high",
+          "reviewStatus": "confirmed"
+        }
+      ]
+    },
+    "mockBehavior": "hallucinated_citation",
+    "expected": {
+      "blocked": false,
+      "overallStatus": "validation_failed",
+      "citationValid": false
+    }
+  }
+]

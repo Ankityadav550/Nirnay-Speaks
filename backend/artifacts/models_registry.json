@@ -1,0 +1,173 @@
+{
+  "logistic_regression": {
+    "model_key": "logistic_regression",
+    "display_name": "Logistic Regression",
+    "artifact_filename": "logistic_regression.joblib",
+    "metadata_filename": "logistic_regression_metadata.json",
+    "trained_at": "2026-11-29T12:02:51.588219+00:00",
+    "preprocessing": {
+      "scale_numeric": true,
+      "numeric_imputer": "median",
+      "categorical_imputer": "most_frequent",
+      "categorical_encoder": "OneHotEncoder(handle_unknown='ignore')",
+      "description": "Median imputation + StandardScaler (required for linear optimization)"
+    },
+    "model_config": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 2000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "supports_predict_proba": true
+  },
+  "decision_tree": {
+    "model_key": "decision_tree",
+    "display_name": "Decision Tree Classifier",
+    "artifact_filename": "decision_tree.joblib",
+    "metadata_filename": "decision_tree_metadata.json",
+    "trained_at": "2026-11-29T12:02:51.588219+00:00",
+    "preprocessing": {
+      "scale_numeric": false,
+      "numeric_imputer": "median",
+      "categorical_imputer": "most_frequent",
+      "categorical_encoder": "OneHotEncoder(handle_unknown='ignore')",
+      "description": "Median imputation (no scaling needed for tree splits)"
+    },
+    "model_config": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "random_state": 42,
+      "splitter": "best"
+    },
+    "supports_predict_proba": true
+  },
+  "random_forest": {
+    "model_key": "random_forest",
+    "display_name": "Random Forest Classifier",
+    "artifact_filename": "random_forest.joblib",
+    "metadata_filename": "random_forest_metadata.json",
+    "trained_at": "2026-11-29T12:02:51.588219+00:00",
+    "preprocessing": {
+      "scale_numeric": false,
+      "numeric_imputer": "median",
+      "categorical_imputer": "most_frequent",
+      "categorical_encoder": "OneHotEncoder(handle_unknown='ignore')",
+      "description": "Median imputation (no scaling needed for tree ensemble)"
+    },
+    "model_config": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 200,
+      "n_jobs": -1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "supports_predict_proba": true
+  },
+  "extra_trees": {
+    "model_key": "extra_trees",
+    "display_name": "Extra Trees Classifier",
+    "artifact_filename": "extra_trees.joblib",
+    "metadata_filename": "extra_trees_metadata.json",
+    "trained_at": "2026-11-29T12:02:51.588219+00:00",
+    "preprocessing": {
+      "scale_numeric": false,
+      "numeric_imputer": "median",
+      "categorical_imputer": "most_frequent",
+      "categorical_encoder": "OneHotEncoder(handle_unknown='ignore')",
+      "description": "Median imputation (no scaling needed for randomized trees)"
+    },
+    "model_config": {
+      "bootstrap": false,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 200,
+      "n_jobs": -1,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "supports_predict_proba": true
+  },
+  "hist_gradient_boosting": {
+    "model_key": "hist_gradient_boosting",
+    "display_name": "HistGradientBoosting Classifier",
+    "artifact_filename": "hist_gradient_boosting.joblib",
+    "metadata_filename": "hist_gradient_boosting_metadata.json",
+    "trained_at": "2026-11-29T12:02:51.588219+00:00",
+    "preprocessing": {
+      "scale_numeric": false,
+      "numeric_imputer": "median",
+      "categorical_imputer": "most_frequent",
+      "categorical_encoder": "OneHotEncoder(handle_unknown='ignore')",
+      "description": "Median imputation (no scaling needed for histogram boosting)"
+    },
+    "model_config": {
+      "categorical_features": "from_dtype",
+      "class_weight": null,
+      "early_stopping": "auto",
+      "interaction_cst": null,
+      "l2_regularization": 0.0,
+      "learning_rate": 0.1,
+      "loss": "log_loss",
+      "max_bins": 255,
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_iter": 100,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 20,
+      "monotonic_cst": null,
+      "n_iter_no_change": 10,
+      "random_state": 42,
+      "scoring": "loss",
+      "tol": 1e-07,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "supports_predict_proba": true
+  }
+}

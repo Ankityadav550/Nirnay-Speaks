@@ -1,0 +1,105 @@
+[
+  {
+    "slug": "medlineplus_cbc",
+    "filename": "medlineplus_cbc.html",
+    "title": "Complete Blood Count (CBC)",
+    "organizationOrAuthor": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://medlineplus.gov/lab-tests/complete-blood-count-cbc/",
+    "publicationType": "reference_manual",
+    "topics": [
+      "CBC",
+      "Hemoglobin",
+      "WBC",
+      "Platelets"
+    ],
+    "licenseInfo": "Public Domain (U.S. Government Work, NLM MedlinePlus)",
+    "reliabilityTier": "authoritative_public_health",
+    "retrievalDate": "2026-11-29T13:00:08.454982+00:00",
+    "contentHash": "78f7075d5b19e4b2bc1cc51c720ae37dcb08439bfd75ca0e9891458573753a71"
+  },
+  {
+    "slug": "medlineplus_hemoglobin",
+    "filename": "medlineplus_hemoglobin.html",
+    "title": "Hemoglobin Test",
+    "organizationOrAuthor": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://medlineplus.gov/lab-tests/hemoglobin-test/",
+    "publicationType": "reference_manual",
+    "topics": [
+      "Hemoglobin",
+      "Anemia",
+      "Polycythemia"
+    ],
+    "licenseInfo": "Public Domain (U.S. Government Work, NLM MedlinePlus)",
+    "reliabilityTier": "authoritative_public_health",
+    "retrievalDate": "2026-11-29T13:00:08.876263+00:00",
+    "contentHash": "130e40a09e6e8d92845e65cfccd5b3f4822feccb69c179dda6f290983398532f"
+  },
+  {
+    "slug": "medlineplus_wbc",
+    "filename": "medlineplus_wbc.html",
+    "title": "White Blood Count (WBC)",
+    "organizationOrAuthor": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://medlineplus.gov/lab-tests/white-blood-count-wbc/",
+    "publicationType": "reference_manual",
+    "topics": [
+      "WBC",
+      "Leukocytosis",
+      "Leukopenia"
+    ],
+    "licenseInfo": "Public Domain (U.S. Government Work, NLM MedlinePlus)",
+    "reliabilityTier": "authoritative_public_health",
+    "retrievalDate": "2026-11-29T13:00:09.401416+00:00",
+    "contentHash": "3f713ba0aedd8887bc48a238e1d2506a2f34c0b3b59b54741fd0c28ecd49c5dc"
+  },
+  {
+    "slug": "medlineplus_platelets",
+    "filename": "medlineplus_platelets.html",
+    "title": "Platelet Tests",
+    "organizationOrAuthor": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://medlineplus.gov/lab-tests/platelet-tests/",
+    "publicationType": "reference_manual",
+    "topics": [
+      "Platelets",
+      "Thrombocytopenia",
+      "Thrombocytosis"
+    ],
+    "licenseInfo": "Public Domain (U.S. Government Work, NLM MedlinePlus)",
+    "reliabilityTier": "authoritative_public_health",
+    "retrievalDate": "2026-11-29T13:00:09.974144+00:00",
+    "contentHash": "0cd258499ce11d73dc13a3ae439c8d817700b5e9230ef4e3fc38b05091c42db9"
+  },
+  {
+    "slug": "medlineplus_rbc",
+    "filename": "medlineplus_rbc.html",
+    "title": "Red Blood Cell (RBC) Count",
+    "organizationOrAuthor": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://medlineplus.gov/lab-tests/red-blood-cell-rbc-count/",
+    "publicationType": "reference_manual",
+    "topics": [
+      "RBC",
+      "Hematocrit",
+      "Anemia"
+    ],
+    "licenseInfo": "Public Domain (U.S. Government Work, NLM MedlinePlus)",
+    "reliabilityTier": "authoritative_public_health",
+    "retrievalDate": "2026-11-29T13:00:10.467723+00:00",
+    "contentHash": "ea6cdf785b9cc4018ca294d3c3092fb116b99cb0a820bd04fc8ada0c8117af87"
+  },
+  {
+    "slug": "medlineplus_mcv",
+    "filename": "medlineplus_mcv.html",
+    "title": "MCV (Mean Corpuscular Volume)",
+    "organizationOrAuthor": "MedlinePlus (U.S. National Library of Medicine)",
+    "url": "https://medlineplus.gov/lab-tests/mcv-mean-corpuscular-volume/",
+    "publicationType": "reference_manual",
+    "topics": [
+      "MCV",
+      "Microcytic",
+      "Macrocytic"
+    ],
+    "licenseInfo": "Public Domain (U.S. Government Work, NLM MedlinePlus)",
+    "reliabilityTier": "authoritative_public_health",
+    "retrievalDate": "2026-11-29T13:00:10.905808+00:00",
+    "contentHash": "2bcc07e26d241e481e1e601a4dd52f49ca1b957e291375fa9299202408d29565"
+  }
+]

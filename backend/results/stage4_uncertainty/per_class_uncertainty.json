@@ -1,0 +1,520 @@
+{
+  "logistic_regression": [
+    {
+      "class_label": "Healthy",
+      "test_support": 65,
+      "recall": 0.8462,
+      "mean_confidence": 0.7307,
+      "mean_normalized_entropy": 0.3527,
+      "mean_margin": 0.5817
+    },
+    {
+      "class_label": "Iron deficiency anemia",
+      "test_support": 37,
+      "recall": 0.8378,
+      "mean_confidence": 0.7267,
+      "mean_normalized_entropy": 0.3204,
+      "mean_margin": 0.5501
+    },
+    {
+      "class_label": "Leukemia",
+      "test_support": 9,
+      "recall": 0.4444,
+      "mean_confidence": 0.5844,
+      "mean_normalized_entropy": 0.4697,
+      "mean_margin": 0.3456
+    },
+    {
+      "class_label": "Leukemia with thrombocytopenia",
+      "test_support": 2,
+      "recall": 0.0,
+      "mean_confidence": 0.3304,
+      "mean_normalized_entropy": 0.759,
+      "mean_margin": 0.1079
+    },
+    {
+      "class_label": "Macrocytic anemia",
+      "test_support": 3,
+      "recall": 0.0,
+      "mean_confidence": 0.8089,
+      "mean_normalized_entropy": 0.2298,
+      "mean_margin": 0.7067
+    },
+    {
+      "class_label": "Normocytic hypochromic anemia",
+      "test_support": 54,
+      "recall": 0.7037,
+      "mean_confidence": 0.5999,
+      "mean_normalized_entropy": 0.4989,
+      "mean_margin": 0.3933
+    },
+    {
+      "class_label": "Normocytic normochromic anemia",
+      "test_support": 51,
+      "recall": 0.8235,
+      "mean_confidence": 0.58,
+      "mean_normalized_entropy": 0.485,
+      "mean_margin": 0.33
+    },
+    {
+      "class_label": "Other microcytic anemia",
+      "test_support": 11,
+      "recall": 0.2727,
+      "mean_confidence": 0.5728,
+      "mean_normalized_entropy": 0.464,
+      "mean_margin": 0.3139
+    },
+    {
+      "class_label": "Thrombocytopenia",
+      "test_support": 15,
+      "recall": 0.8667,
+      "mean_confidence": 0.6155,
+      "mean_normalized_entropy": 0.4682,
+      "mean_margin": 0.4078
+    }
+  ],
+  "logistic_regression_balanced": [
+    {
+      "class_label": "Healthy",
+      "test_support": 65,
+      "recall": 0.7077,
+      "mean_confidence": 0.6589,
+      "mean_normalized_entropy": 0.4553,
+      "mean_margin": 0.496
+    },
+    {
+      "class_label": "Iron deficiency anemia",
+      "test_support": 37,
+      "recall": 0.7027,
+      "mean_confidence": 0.7279,
+      "mean_normalized_entropy": 0.3413,
+      "mean_margin": 0.5701
+    },
+    {
+      "class_label": "Leukemia",
+      "test_support": 9,
+      "recall": 0.6667,
+      "mean_confidence": 0.6787,
+      "mean_normalized_entropy": 0.4019,
+      "mean_margin": 0.5282
+    },
+    {
+      "class_label": "Leukemia with thrombocytopenia",
+      "test_support": 2,
+      "recall": 0.5,
+      "mean_confidence": 0.5581,
+      "mean_normalized_entropy": 0.5762,
+      "mean_margin": 0.3405
+    },
+    {
+      "class_label": "Macrocytic anemia",
+      "test_support": 3,
+      "recall": 0.3333,
+      "mean_confidence": 0.8091,
+      "mean_normalized_entropy": 0.3019,
+      "mean_margin": 0.6903
+    },
+    {
+      "class_label": "Normocytic hypochromic anemia",
+      "test_support": 54,
+      "recall": 0.5185,
+      "mean_confidence": 0.5138,
+      "mean_normalized_entropy": 0.5838,
+      "mean_margin": 0.2944
+    },
+    {
+      "class_label": "Normocytic normochromic anemia",
+      "test_support": 51,
+      "recall": 0.6863,
+      "mean_confidence": 0.5184,
+      "mean_normalized_entropy": 0.5774,
+      "mean_margin": 0.284
+    },
+    {
+      "class_label": "Other microcytic anemia",
+      "test_support": 11,
+      "recall": 0.7273,
+      "mean_confidence": 0.6116,
+      "mean_normalized_entropy": 0.4391,
+      "mean_margin": 0.4085
+    },
+    {
+      "class_label": "Thrombocytopenia",
+      "test_support": 15,
+      "recall": 0.9333,
+      "mean_confidence": 0.7263,
+      "mean_normalized_entropy": 0.3883,
+      "mean_margin": 0.5868
+    }
+  ],
+  "decision_tree": [
+    {
+      "class_label": "Healthy",
+      "test_support": 65,
+      "recall": 1.0,
+      "mean_confidence": 1.0,
+      "mean_normalized_entropy": 0.0,
+      "mean_margin": 1.0
+    },
+    {
+      "class_label": "Iron deficiency anemia",
+      "test_support": 37,
+      "recall": 1.0,
+      "mean_confidence": 1.0,
+      "mean_normalized_entropy": 0.0,
+      "mean_margin": 1.0
+    },
+    {
+      "class_label": "Leukemia",
+      "test_support": 9,
+      "recall": 1.0,
+      "mean_confidence": 1.0,
+      "mean_normalized_entropy": 0.0,
+      "mean_margin": 1.0
+    },
+    {
+      "class_label": "Leukemia with thrombocytopenia",
+      "test_support": 2,
+      "recall": 1.0,
+      "mean_confidence": 1.0,
+      "mean_normalized_entropy": 0.0,
+      "mean_margin": 1.0
+    },
+    {
+      "class_label": "Macrocytic anemia",
+      "test_support": 3,
+      "recall": 1.0,
+      "mean_confidence": 1.0,
+      "mean_normalized_entropy": 0.0,
+      "mean_margin": 1.0
+    },
+    {
+      "class_label": "Normocytic hypochromic anemia",
+      "test_support": 54,
+      "recall": 1.0,
+      "mean_confidence": 1.0,
+      "mean_normalized_entropy": 0.0,
+      "mean_margin": 1.0
+    },
+    {
+      "class_label": "Normocytic normochromic anemia",
+      "test_support": 51,
+      "recall": 1.0,
+      "mean_confidence": 1.0,
+      "mean_normalized_entropy": 0.0,
+      "mean_margin": 1.0
+    },
+    {
+      "class_label": "Other microcytic anemia",
+      "test_support": 11,
+      "recall": 1.0,
+      "mean_confidence": 1.0,
+      "mean_normalized_entropy": 0.0,
+      "mean_margin": 1.0
+    },
+    {
+      "class_label": "Thrombocytopenia",
+      "test_support": 15,
+      "recall": 1.0,
+      "mean_confidence": 1.0,
+      "mean_normalized_entropy": 0.0,
+      "mean_margin": 1.0
+    }
+  ],
+  "random_forest": [
+    {
+      "class_label": "Healthy",
+      "test_support": 65,
+      "recall": 1.0,
+      "mean_confidence": 0.9208,
+      "mean_normalized_entropy": 0.1238,
+      "mean_margin": 0.8778
+    },
+    {
+      "class_label": "Iron deficiency anemia",
+      "test_support": 37,
+      "recall": 1.0,
+      "mean_confidence": 0.9032,
+      "mean_normalized_entropy": 0.1561,
+      "mean_margin": 0.8416
+    },
+    {
+      "class_label": "Leukemia",
+      "test_support": 9,
+      "recall": 0.7778,
+      "mean_confidence": 0.5883,
+      "mean_normalized_entropy": 0.4751,
+      "mean_margin": 0.3228
+    },
+    {
+      "class_label": "Leukemia with thrombocytopenia",
+      "test_support": 2,
+      "recall": 1.0,
+      "mean_confidence": 0.4925,
+      "mean_normalized_entropy": 0.5552,
+      "mean_margin": 0.2075
+    },
+    {
+      "class_label": "Macrocytic anemia",
+      "test_support": 3,
+      "recall": 0.3333,
+      "mean_confidence": 0.5917,
+      "mean_normalized_entropy": 0.4378,
+      "mean_margin": 0.2633
+    },
+    {
+      "class_label": "Normocytic hypochromic anemia",
+      "test_support": 54,
+      "recall": 1.0,
+      "mean_confidence": 0.9185,
+      "mean_normalized_entropy": 0.1471,
+      "mean_margin": 0.869
+    },
+    {
+      "class_label": "Normocytic normochromic anemia",
+      "test_support": 51,
+      "recall": 1.0,
+      "mean_confidence": 0.8628,
+      "mean_normalized_entropy": 0.1961,
+      "mean_margin": 0.784
+    },
+    {
+      "class_label": "Other microcytic anemia",
+      "test_support": 11,
+      "recall": 0.9091,
+      "mean_confidence": 0.7145,
+      "mean_normalized_entropy": 0.3486,
+      "mean_margin": 0.5514
+    },
+    {
+      "class_label": "Thrombocytopenia",
+      "test_support": 15,
+      "recall": 1.0,
+      "mean_confidence": 0.764,
+      "mean_normalized_entropy": 0.3478,
+      "mean_margin": 0.6257
+    }
+  ],
+  "random_forest_balanced": [
+    {
+      "class_label": "Healthy",
+      "test_support": 65,
+      "recall": 0.9846,
+      "mean_confidence": 0.9056,
+      "mean_normalized_entropy": 0.1428,
+      "mean_margin": 0.8542
+    },
+    {
+      "class_label": "Iron deficiency anemia",
+      "test_support": 37,
+      "recall": 1.0,
+      "mean_confidence": 0.8518,
+      "mean_normalized_entropy": 0.2235,
+      "mean_margin": 0.7661
+    },
+    {
+      "class_label": "Leukemia",
+      "test_support": 9,
+      "recall": 1.0,
+      "mean_confidence": 0.73,
+      "mean_normalized_entropy": 0.3849,
+      "mean_margin": 0.5883
+    },
+    {
+      "class_label": "Leukemia with thrombocytopenia",
+      "test_support": 2,
+      "recall": 1.0,
+      "mean_confidence": 0.6575,
+      "mean_normalized_entropy": 0.4068,
+      "mean_margin": 0.4275
+    },
+    {
+      "class_label": "Macrocytic anemia",
+      "test_support": 3,
+      "recall": 0.6667,
+      "mean_confidence": 0.615,
+      "mean_normalized_entropy": 0.4301,
+      "mean_margin": 0.325
+    },
+    {
+      "class_label": "Normocytic hypochromic anemia",
+      "test_support": 54,
+      "recall": 1.0,
+      "mean_confidence": 0.8434,
+      "mean_normalized_entropy": 0.2492,
+      "mean_margin": 0.7501
+    },
+    {
+      "class_label": "Normocytic normochromic anemia",
+      "test_support": 51,
+      "recall": 0.9804,
+      "mean_confidence": 0.8088,
+      "mean_normalized_entropy": 0.252,
+      "mean_margin": 0.7006
+    },
+    {
+      "class_label": "Other microcytic anemia",
+      "test_support": 11,
+      "recall": 0.9091,
+      "mean_confidence": 0.7377,
+      "mean_normalized_entropy": 0.3133,
+      "mean_margin": 0.5786
+    },
+    {
+      "class_label": "Thrombocytopenia",
+      "test_support": 15,
+      "recall": 1.0,
+      "mean_confidence": 0.843,
+      "mean_normalized_entropy": 0.257,
+      "mean_margin": 0.755
+    }
+  ],
+  "extra_trees": [
+    {
+      "class_label": "Healthy",
+      "test_support": 65,
+      "recall": 0.9538,
+      "mean_confidence": 0.8542,
+      "mean_normalized_entropy": 0.1962,
+      "mean_margin": 0.7814
+    },
+    {
+      "class_label": "Iron deficiency anemia",
+      "test_support": 37,
+      "recall": 0.973,
+      "mean_confidence": 0.7299,
+      "mean_normalized_entropy": 0.3549,
+      "mean_margin": 0.5574
+    },
+    {
+      "class_label": "Leukemia",
+      "test_support": 9,
+      "recall": 0.5556,
+      "mean_confidence": 0.5772,
+      "mean_normalized_entropy": 0.5485,
+      "mean_margin": 0.3767
+    },
+    {
+      "class_label": "Leukemia with thrombocytopenia",
+      "test_support": 2,
+      "recall": 0.5,
+      "mean_confidence": 0.44,
+      "mean_normalized_entropy": 0.6126,
+      "mean_margin": 0.1725
+    },
+    {
+      "class_label": "Macrocytic anemia",
+      "test_support": 3,
+      "recall": 0.3333,
+      "mean_confidence": 0.4917,
+      "mean_normalized_entropy": 0.5895,
+      "mean_margin": 0.2117
+    },
+    {
+      "class_label": "Normocytic hypochromic anemia",
+      "test_support": 54,
+      "recall": 0.963,
+      "mean_confidence": 0.704,
+      "mean_normalized_entropy": 0.3819,
+      "mean_margin": 0.5322
+    },
+    {
+      "class_label": "Normocytic normochromic anemia",
+      "test_support": 51,
+      "recall": 0.8235,
+      "mean_confidence": 0.765,
+      "mean_normalized_entropy": 0.2968,
+      "mean_margin": 0.6563
+    },
+    {
+      "class_label": "Other microcytic anemia",
+      "test_support": 11,
+      "recall": 0.8182,
+      "mean_confidence": 0.7159,
+      "mean_normalized_entropy": 0.3527,
+      "mean_margin": 0.5886
+    },
+    {
+      "class_label": "Thrombocytopenia",
+      "test_support": 15,
+      "recall": 0.8667,
+      "mean_confidence": 0.6133,
+      "mean_normalized_entropy": 0.4828,
+      "mean_margin": 0.409
+    }
+  ],
+  "hist_gradient_boosting": [
+    {
+      "class_label": "Healthy",
+      "test_support": 65,
+      "recall": 1.0,
+      "mean_confidence": 0.9985,
+      "mean_normalized_entropy": 0.0026,
+      "mean_margin": 0.997
+    },
+    {
+      "class_label": "Iron deficiency anemia",
+      "test_support": 37,
+      "recall": 0.9189,
+      "mean_confidence": 0.9907,
+      "mean_normalized_entropy": 0.0107,
+      "mean_margin": 0.9819
+    },
+    {
+      "class_label": "Leukemia",
+      "test_support": 9,
+      "recall": 1.0,
+      "mean_confidence": 0.9995,
+      "mean_normalized_entropy": 0.0015,
+      "mean_margin": 0.9991
+    },
+    {
+      "class_label": "Leukemia with thrombocytopenia",
+      "test_support": 2,
+      "recall": 0.5,
+      "mean_confidence": 0.9977,
+      "mean_normalized_entropy": 0.0083,
+      "mean_margin": 0.9964
+    },
+    {
+      "class_label": "Macrocytic anemia",
+      "test_support": 3,
+      "recall": 0.3333,
+      "mean_confidence": 0.9586,
+      "mean_normalized_entropy": 0.0747,
+      "mean_margin": 0.9191
+    },
+    {
+      "class_label": "Normocytic hypochromic anemia",
+      "test_support": 54,
+      "recall": 1.0,
+      "mean_confidence": 0.9987,
+      "mean_normalized_entropy": 0.0023,
+      "mean_margin": 0.9975
+    },
+    {
+      "class_label": "Normocytic normochromic anemia",
+      "test_support": 51,
+      "recall": 1.0,
+      "mean_confidence": 0.9998,
+      "mean_normalized_entropy": 0.0008,
+      "mean_margin": 0.9997
+    },
+    {
+      "class_label": "Other microcytic anemia",
+      "test_support": 11,
+      "recall": 1.0,
+      "mean_confidence": 0.9478,
+      "mean_normalized_entropy": 0.0469,
+      "mean_margin": 0.8959
+    },
+    {
+      "class_label": "Thrombocytopenia",
+      "test_support": 15,
+      "recall": 1.0,
+      "mean_confidence": 0.9934,
+      "mean_normalized_entropy": 0.0109,
+      "mean_margin": 0.9872
+    }
+  ]
+}

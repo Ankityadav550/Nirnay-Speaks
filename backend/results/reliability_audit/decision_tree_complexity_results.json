@@ -1,0 +1,1015 @@
+{
+  "ccp_alpha_selected_via_train_cv": 0.001015,
+  "regimes": [
+    {
+      "regime_id": "max_depth_3",
+      "label": "Max Depth 3",
+      "params": {
+        "max_depth": 3
+      },
+      "tree_depth": 3,
+      "node_count": 15,
+      "leaf_count": 8,
+      "train_accuracy": 0.9645,
+      "test_accuracy": 0.9474,
+      "train_test_gap": 0.0171,
+      "balanced_accuracy": 0.8522,
+      "macro_precision": 0.8215,
+      "macro_recall": 0.8522,
+      "macro_f1": 0.8338,
+      "cv_mean_macro_f1": 0.8406,
+      "cv_std_macro_f1": 0.0104,
+      "per_class_recall": {
+        "Healthy": {
+          "recall": 1.0,
+          "support": 65
+        },
+        "Normocytic hypochromic anemia": {
+          "recall": 0.8519,
+          "support": 54
+        },
+        "Normocytic normochromic anemia": {
+          "recall": 1.0,
+          "support": 51
+        },
+        "Iron deficiency anemia": {
+          "recall": 1.0,
+          "support": 37
+        },
+        "Thrombocytopenia": {
+          "recall": 1.0,
+          "support": 15
+        },
+        "Other microcytic anemia": {
+          "recall": 0.8182,
+          "support": 11
+        },
+        "Leukemia": {
+          "recall": 1.0,
+          "support": 9
+        },
+        "Macrocytic anemia": {
+          "recall": 0.0,
+          "support": 3
+        },
+        "Leukemia with thrombocytopenia": {
+          "recall": 1.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Healthy",
+          "Normocytic hypochromic anemia",
+          "Normocytic normochromic anemia",
+          "Iron deficiency anemia",
+          "Thrombocytopenia",
+          "Other microcytic anemia",
+          "Leukemia",
+          "Macrocytic anemia",
+          "Leukemia with thrombocytopenia"
+        ],
+        "matrix": [
+          [
+            65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            46,
+            1,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            51,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            37,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            15,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            9,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "top_feature_importances": [
+        {
+          "feature": "MCV",
+          "importance": 0.3112
+        },
+        {
+          "feature": "HGB",
+          "importance": 0.2545
+        },
+        {
+          "feature": "MCHC",
+          "importance": 0.2168
+        },
+        {
+          "feature": "PLT",
+          "importance": 0.1125
+        },
+        {
+          "feature": "WBC",
+          "importance": 0.105
+        }
+      ]
+    },
+    {
+      "regime_id": "max_depth_5",
+      "label": "Max Depth 5",
+      "params": {
+        "max_depth": 5
+      },
+      "tree_depth": 5,
+      "node_count": 35,
+      "leaf_count": 18,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_test_gap": 0.0,
+      "balanced_accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "cv_mean_macro_f1": 0.9672,
+      "cv_std_macro_f1": 0.0238,
+      "per_class_recall": {
+        "Healthy": {
+          "recall": 1.0,
+          "support": 65
+        },
+        "Normocytic hypochromic anemia": {
+          "recall": 1.0,
+          "support": 54
+        },
+        "Normocytic normochromic anemia": {
+          "recall": 1.0,
+          "support": 51
+        },
+        "Iron deficiency anemia": {
+          "recall": 1.0,
+          "support": 37
+        },
+        "Thrombocytopenia": {
+          "recall": 1.0,
+          "support": 15
+        },
+        "Other microcytic anemia": {
+          "recall": 1.0,
+          "support": 11
+        },
+        "Leukemia": {
+          "recall": 1.0,
+          "support": 9
+        },
+        "Macrocytic anemia": {
+          "recall": 1.0,
+          "support": 3
+        },
+        "Leukemia with thrombocytopenia": {
+          "recall": 1.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Healthy",
+          "Normocytic hypochromic anemia",
+          "Normocytic normochromic anemia",
+          "Iron deficiency anemia",
+          "Thrombocytopenia",
+          "Other microcytic anemia",
+          "Leukemia",
+          "Macrocytic anemia",
+          "Leukemia with thrombocytopenia"
+        ],
+        "matrix": [
+          [
+            65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            54,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            51,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            37,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            15,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "top_feature_importances": [
+        {
+          "feature": "MCV",
+          "importance": 0.3306
+        },
+        {
+          "feature": "HGB",
+          "importance": 0.2339
+        },
+        {
+          "feature": "MCHC",
+          "importance": 0.1992
+        },
+        {
+          "feature": "PLT",
+          "importance": 0.1033
+        },
+        {
+          "feature": "WBC",
+          "importance": 0.099
+        },
+        {
+          "feature": "MCH",
+          "importance": 0.0214
+        },
+        {
+          "feature": "HCT",
+          "importance": 0.0114
+        },
+        {
+          "feature": "RBC",
+          "importance": 0.0013
+        }
+      ]
+    },
+    {
+      "regime_id": "max_depth_10",
+      "label": "Max Depth 10",
+      "params": {
+        "max_depth": 10
+      },
+      "tree_depth": 5,
+      "node_count": 35,
+      "leaf_count": 18,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_test_gap": 0.0,
+      "balanced_accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "cv_mean_macro_f1": 0.9672,
+      "cv_std_macro_f1": 0.0238,
+      "per_class_recall": {
+        "Healthy": {
+          "recall": 1.0,
+          "support": 65
+        },
+        "Normocytic hypochromic anemia": {
+          "recall": 1.0,
+          "support": 54
+        },
+        "Normocytic normochromic anemia": {
+          "recall": 1.0,
+          "support": 51
+        },
+        "Iron deficiency anemia": {
+          "recall": 1.0,
+          "support": 37
+        },
+        "Thrombocytopenia": {
+          "recall": 1.0,
+          "support": 15
+        },
+        "Other microcytic anemia": {
+          "recall": 1.0,
+          "support": 11
+        },
+        "Leukemia": {
+          "recall": 1.0,
+          "support": 9
+        },
+        "Macrocytic anemia": {
+          "recall": 1.0,
+          "support": 3
+        },
+        "Leukemia with thrombocytopenia": {
+          "recall": 1.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Healthy",
+          "Normocytic hypochromic anemia",
+          "Normocytic normochromic anemia",
+          "Iron deficiency anemia",
+          "Thrombocytopenia",
+          "Other microcytic anemia",
+          "Leukemia",
+          "Macrocytic anemia",
+          "Leukemia with thrombocytopenia"
+        ],
+        "matrix": [
+          [
+            65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            54,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            51,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            37,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            15,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "top_feature_importances": [
+        {
+          "feature": "MCV",
+          "importance": 0.3306
+        },
+        {
+          "feature": "HGB",
+          "importance": 0.2339
+        },
+        {
+          "feature": "MCHC",
+          "importance": 0.1992
+        },
+        {
+          "feature": "PLT",
+          "importance": 0.1033
+        },
+        {
+          "feature": "WBC",
+          "importance": 0.099
+        },
+        {
+          "feature": "MCH",
+          "importance": 0.0214
+        },
+        {
+          "feature": "HCT",
+          "importance": 0.0114
+        },
+        {
+          "feature": "RBC",
+          "importance": 0.0013
+        }
+      ]
+    },
+    {
+      "regime_id": "unrestricted",
+      "label": "Unrestricted (None)",
+      "params": {
+        "max_depth": null
+      },
+      "tree_depth": 5,
+      "node_count": 35,
+      "leaf_count": 18,
+      "train_accuracy": 1.0,
+      "test_accuracy": 1.0,
+      "train_test_gap": 0.0,
+      "balanced_accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "cv_mean_macro_f1": 0.9672,
+      "cv_std_macro_f1": 0.0238,
+      "per_class_recall": {
+        "Healthy": {
+          "recall": 1.0,
+          "support": 65
+        },
+        "Normocytic hypochromic anemia": {
+          "recall": 1.0,
+          "support": 54
+        },
+        "Normocytic normochromic anemia": {
+          "recall": 1.0,
+          "support": 51
+        },
+        "Iron deficiency anemia": {
+          "recall": 1.0,
+          "support": 37
+        },
+        "Thrombocytopenia": {
+          "recall": 1.0,
+          "support": 15
+        },
+        "Other microcytic anemia": {
+          "recall": 1.0,
+          "support": 11
+        },
+        "Leukemia": {
+          "recall": 1.0,
+          "support": 9
+        },
+        "Macrocytic anemia": {
+          "recall": 1.0,
+          "support": 3
+        },
+        "Leukemia with thrombocytopenia": {
+          "recall": 1.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Healthy",
+          "Normocytic hypochromic anemia",
+          "Normocytic normochromic anemia",
+          "Iron deficiency anemia",
+          "Thrombocytopenia",
+          "Other microcytic anemia",
+          "Leukemia",
+          "Macrocytic anemia",
+          "Leukemia with thrombocytopenia"
+        ],
+        "matrix": [
+          [
+            65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            54,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            51,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            37,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            15,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "top_feature_importances": [
+        {
+          "feature": "MCV",
+          "importance": 0.3306
+        },
+        {
+          "feature": "HGB",
+          "importance": 0.2339
+        },
+        {
+          "feature": "MCHC",
+          "importance": 0.1992
+        },
+        {
+          "feature": "PLT",
+          "importance": 0.1033
+        },
+        {
+          "feature": "WBC",
+          "importance": 0.099
+        },
+        {
+          "feature": "MCH",
+          "importance": 0.0214
+        },
+        {
+          "feature": "HCT",
+          "importance": 0.0114
+        },
+        {
+          "feature": "RBC",
+          "importance": 0.0013
+        }
+      ]
+    },
+    {
+      "regime_id": "pruned_ccp",
+      "label": "Cost-Complexity Pruned (alpha=0.00102)",
+      "params": {
+        "ccp_alpha": 0.0010152284263959391
+      },
+      "tree_depth": 5,
+      "node_count": 33,
+      "leaf_count": 17,
+      "train_accuracy": 0.999,
+      "test_accuracy": 1.0,
+      "train_test_gap": -0.001,
+      "balanced_accuracy": 1.0,
+      "macro_precision": 1.0,
+      "macro_recall": 1.0,
+      "macro_f1": 1.0,
+      "cv_mean_macro_f1": 0.9672,
+      "cv_std_macro_f1": 0.0238,
+      "per_class_recall": {
+        "Healthy": {
+          "recall": 1.0,
+          "support": 65
+        },
+        "Normocytic hypochromic anemia": {
+          "recall": 1.0,
+          "support": 54
+        },
+        "Normocytic normochromic anemia": {
+          "recall": 1.0,
+          "support": 51
+        },
+        "Iron deficiency anemia": {
+          "recall": 1.0,
+          "support": 37
+        },
+        "Thrombocytopenia": {
+          "recall": 1.0,
+          "support": 15
+        },
+        "Other microcytic anemia": {
+          "recall": 1.0,
+          "support": 11
+        },
+        "Leukemia": {
+          "recall": 1.0,
+          "support": 9
+        },
+        "Macrocytic anemia": {
+          "recall": 1.0,
+          "support": 3
+        },
+        "Leukemia with thrombocytopenia": {
+          "recall": 1.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Healthy",
+          "Normocytic hypochromic anemia",
+          "Normocytic normochromic anemia",
+          "Iron deficiency anemia",
+          "Thrombocytopenia",
+          "Other microcytic anemia",
+          "Leukemia",
+          "Macrocytic anemia",
+          "Leukemia with thrombocytopenia"
+        ],
+        "matrix": [
+          [
+            65,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            54,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            51,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            37,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            15,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ]
+      },
+      "top_feature_importances": [
+        {
+          "feature": "MCV",
+          "importance": 0.331
+        },
+        {
+          "feature": "HGB",
+          "importance": 0.2342
+        },
+        {
+          "feature": "MCHC",
+          "importance": 0.1995
+        },
+        {
+          "feature": "PLT",
+          "importance": 0.1035
+        },
+        {
+          "feature": "WBC",
+          "importance": 0.0991
+        },
+        {
+          "feature": "MCH",
+          "importance": 0.0214
+        },
+        {
+          "feature": "HCT",
+          "importance": 0.0114
+        }
+      ]
+    }
+  ],
+  "complexity_finding": "At max_depth=3, test accuracy drops to 0.9474 (Macro F1 = 0.8338). At max_depth=5, the tree already matches the unrestricted tree (depth=5, nodes=35, leaves=18, test accuracy=1.0, CV Macro F1=0.9672). Thus, the dataset's 9 classes are cleanly partitioned by a compact depth-5 rule structure rather than a deep memorized tree."
+}
