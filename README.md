@@ -157,6 +157,7 @@ Backend variables are loaded from [backend/.env.example](./backend/.env.example)
 | `LLM_MAX_TOKENS` | Backend | Max completion tokens (clamped `256`–`4096`) | `1800` |
 | `LLM_TIMEOUT_SECONDS` | Backend | Provider request timeout in seconds (clamped `5`–`180`) | `60` |
 | `RAG_EMBEDDING_MODEL` | Backend | Local CPU embedding model for FAISS index | `BAAI/bge-small-en-v1.5` |
+| `RAG_RETRIEVAL_MODE` | Backend | Optional retrieval mode override (`vector`, `keyword`, or `hybrid`) | Requested mode locally; `keyword` (TF-IDF) automatically on Render (`RENDER=true`) to avoid 512 MB OOM |
 | `STAGE7_MIN_EVIDENCE_SCORE` | Backend | Minimum cosine similarity gate for Stage 7 evidence | `0.45` |
 | `UPLOADS_DIR` / `KNOWLEDGE_FILES_DIR` / `DATASETS_DIR` | Backend | Isolated storage paths for reports, references, and CSV datasets | `uploads` / `knowledge_files` / `data/datasets` (`/app/...` in Docker) |
 | `VITE_BACKEND_URL` | Frontend | Backend origin URL (Vercel production API base; Vite `/api` dev proxy target locally) | `http://127.0.0.1:8000` (`http://backend:8000` in Docker) |
