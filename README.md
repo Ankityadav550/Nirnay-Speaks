@@ -5,40 +5,46 @@
 [![React + Vite](https://img.shields.io/badge/React%2018%20%2B%20Vite-Frontend-61DAFB?logo=react&logoColor=111827)](https://react.dev/)
 [![MongoDB 7](https://img.shields.io/badge/MongoDB-7-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
 [![Docker Compose](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](./docker-compose.yml)
+[![Live Demo](https://img.shields.io/badge/Live%20App-Vercel-000000?logo=vercel&logoColor=white)](https://nirnay-speaks.vercel.app/)
+[![API Docs](https://img.shields.io/badge/API%20Docs-Render-46E3B7?logo=render&logoColor=111827)](https://nirnay-speaks.onrender.com/docs)
 [![Frontend Tests](https://img.shields.io/badge/Frontend%20Tests-16%2F16%20passing-22c55e)](#project-structure--testing)
 [![Backend Suite](https://img.shields.io/badge/Backend%20Suite-69%20pytest%20tests-3b82f6)](#project-structure--testing)
 
 Uncertainty-aware medical lab report interpretation and clinical safety RAG prototype built with **React + Vite**, **FastAPI**, **PyMuPDF + RapidOCR**, **FAISS**, and **MongoDB**.  
 Designed around mandatory human-in-the-loop verification, curated evidence isolation, deterministic safety gates, and reproducible Stages 8A–8D benchmarking.
 
+### Live Deployment
+
+| Service | URL | Notes |
+| :--- | :--- | :--- |
+| **Live Web App (Vercel)** | https://nirnay-speaks.vercel.app/ | React 18 + Vite frontend with SPA rewrites (`frontend/vercel.json`) |
+| **Live API & Swagger Docs (Render)** | https://nirnay-speaks.onrender.com/docs | Dockerized FastAPI backend backed by MongoDB Atlas |
+| **Live Health Check** | https://nirnay-speaks.onrender.com/api/health | Service readiness & status probe |
+
+> [!NOTE]
+> The backend runs on Render's free tier and may take ~45–60 seconds to cold-start after 15 minutes of inactivity.
+
 > [!IMPORTANT]
 > **Research & Non-Clinical Disclaimer:** Nirnay Speak is an academic AI research prototype and **not a medical device**. It does not diagnose disease, prescribe treatment, or replace qualified clinical care. Do not upload real patient records.
 
 ---
 
-## Visual Preview & Demo
+## Screenshots & Visual Preview
 
-`docs/screenshots/` currently contains the media guide only ([docs/screenshots/README.md](./docs/screenshots/README.md)). Add the files below to populate the live preview grid:
+### Workspace Home (`dashboard.png`)
+Authenticated personal lab report workspace and quick-upload entry point with light/dark/system theme switching and saved report access.
 
-| Planned Asset | What It Shows |
-| :--- | :--- |
-| `demo.gif` | 60–90s end-to-end walkthrough (upload → extract → confirm → grounded interpretation → theme toggle) |
-| `home-dashboard.png` | Landing dashboard (light/dark mode) |
-| `report-review.png` | Stage 5 OCR extraction & mandatory human review table |
-| `interpretation.png` | Stage 7 evidence-grounded interpretation with citations & abstention indicators |
-| `research-lab.png` | Stage 8A–8D benchmark, claim-audit & robustness validation dashboard |
+![Nirnay Speak Workspace Home](docs/screenshots/dashboard.png)
 
-<!--
-Uncomment once screenshots/GIF are added to docs/screenshots/:
+### Human-in-the-Loop Extraction Review (`ocr.png`)
+PyMuPDF / RapidOCR value extraction with preserved source transcripts, metadata filtering, ambiguity warnings, and mandatory user confirmation before clinical interpretation.
 
-| Demo Walkthrough | Home Dashboard |
-| :---: | :---: |
-| ![Nirnay Speak demo walkthrough](docs/screenshots/demo.gif) | ![Home dashboard](docs/screenshots/home-dashboard.png) |
+![Nirnay Speak Human-in-the-Loop Extraction Review](docs/screenshots/ocr.png)
 
-| Stage 5 OCR Review Table | Stage 7 Grounded Interpretation | Stage 8A–8D Research Lab |
-| :---: | :---: | :---: |
-| ![Stage 5 OCR review table](docs/screenshots/report-review.png) | ![Stage 7 grounded interpretation](docs/screenshots/interpretation.png) | ![Stage 8A-8D research lab](docs/screenshots/research-lab.png) |
--->
+### Report-Aware Interpretation & Chat (`reportChatbot.png`)
+Safety-gated clinical explanation and interactive Q&A grounded in confirmed lab values and MedlinePlus citations, with explicit non-diagnostic guidance.
+
+![Nirnay Speak Report-Aware Interpretation and Chat](docs/screenshots/reportChatbot.png)
 
 ---
 
@@ -70,9 +76,16 @@ flowchart LR
 
 ---
 
-## Quick Start
+## Deployment & Quick Start
 
-### Option A: Docker Compose (Recommended — 1 Command)
+### Production Cloud Stack (Vercel + Render + MongoDB Atlas)
+
+The live deployment runs as three managed services:
+- **Frontend (`frontend/` on Vercel):** Root directory set to `frontend`, SPA rewrite via [frontend/vercel.json](./frontend/vercel.json), and `VITE_BACKEND_URL` pointing to `https://nirnay-speaks.onrender.com` (normalized automatically to `<origin>/api` in production builds).
+- **Backend (`backend/` on Render Docker):** Built from [backend/Dockerfile](./backend/Dockerfile) with dynamic port binding (`${PORT:-8000}`), configured with `MONGODB_URI`, `JWT_SECRET_KEY`, `GROQ_API_KEY`, and `CORS_ORIGINS`.
+- **Database (MongoDB Atlas):** Persistent cloud storage for `users`, `reports`, `interpretations`, `sources`, `sourcechunks`, and `claimevaluations`.
+
+### Local Option A: Docker Compose (Recommended — 1 Command)
 
 Starts `mongo` (`mongo:7` with persistent `mongo_data` volume), `backend` (`:8000`), and `frontend` (`:5173`):
 
@@ -95,7 +108,7 @@ docker compose up --build -d
 > [!TIP]
 > To stop containers **without deleting registered users or saved reports**, run `docker compose down` (**do not** pass `-v`, which removes the `mongo_data` named volume).
 
-### Option B: One-Click Windows Launcher (`.\start.ps1`)
+### Local Option B: One-Click Windows Launcher (`.\start.ps1`)
 
 Ensure MongoDB is running locally and `backend/.env` contains `GROQ_API_KEY` and `JWT_SECRET_KEY`, then run:
 
@@ -105,7 +118,7 @@ Ensure MongoDB is running locally and `backend/.env` contains `GROQ_API_KEY` and
 
 `start.ps1` checks port `8000` (automatically falling back to `8001` → `8002` on Windows port conflicts), launches FastAPI with `--reload`, and starts Vite wired to the selected backend port via `VITE_BACKEND_URL`.
 
-### Option C: Manual Local Development (2 Terminals)
+### Local Option C: Manual Local Development (2 Terminals)
 
 **Terminal 1 — Backend (`backend/`):**
 ```bash
@@ -136,8 +149,8 @@ Backend variables are loaded from [backend/.env.example](./backend/.env.example)
 | `JWT_SECRET_KEY` | Backend | Signing secret for JWT Bearer tokens (set a strong 64-char hex secret) | Process-ephemeral random if unset |
 | `JWT_ALGORITHM` | Backend | JWT signing algorithm | `HS256` |
 | `JWT_ACCESS_TOKEN_EXPIRE_MINUTES` | Backend | Access token lifetime (minutes) | `60` |
-| `MONGODB_URI` | Backend | MongoDB connection string | `mongodb://127.0.0.1:27017/nidaan_speaks` (`mongodb://mongo:27017/nidaan_speaks` in Docker) |
-| `CLIENT_ORIGIN` | Backend | Comma-separated allowed CORS origins | `http://localhost:5173,http://127.0.0.1:5173,http://127.0.0.1:5174` (`http://localhost:5173,http://127.0.0.1:5173` in Docker) |
+| `MONGODB_URI` | Backend | MongoDB connection string (Atlas URI on Render or local MongoDB) | `mongodb://127.0.0.1:27017/nidaan_speaks` (`mongodb://mongo:27017/nidaan_speaks` in Docker) |
+| `CORS_ORIGINS` / `CLIENT_ORIGIN` | Backend | Comma-separated allowed CORS origins (`CORS_ORIGINS` takes precedence if set; trailing slashes stripped) | `http://localhost:5173,http://127.0.0.1:5173,http://127.0.0.1:5174` (`http://localhost:5173,http://127.0.0.1:5173` in Docker) |
 | `LLM_PROVIDER` | Backend | Stage 7 LLM provider (`groq`, `openai`, `gemini`, `anthropic`, `openrouter`, `ollama`) | Auto-inferred from configured API key (`groq` in `.env.example`) |
 | `LLM_MODEL` | Backend | Stage 7 model identifier | `openai/gpt-oss-120b` (in `.env.example`) |
 | `LLM_TEMPERATURE` | Backend | Generation temperature (clamped `0.0`–`1.0`) | `0.2` |
@@ -146,7 +159,7 @@ Backend variables are loaded from [backend/.env.example](./backend/.env.example)
 | `RAG_EMBEDDING_MODEL` | Backend | Local CPU embedding model for FAISS index | `BAAI/bge-small-en-v1.5` |
 | `STAGE7_MIN_EVIDENCE_SCORE` | Backend | Minimum cosine similarity gate for Stage 7 evidence | `0.45` |
 | `UPLOADS_DIR` / `KNOWLEDGE_FILES_DIR` / `DATASETS_DIR` | Backend | Isolated storage paths for reports, references, and CSV datasets | `uploads` / `knowledge_files` / `data/datasets` (`/app/...` in Docker) |
-| `VITE_BACKEND_URL` | Frontend | Target URL for Vite `/api` dev proxy | `http://127.0.0.1:8000` (`http://backend:8000` in Docker) |
+| `VITE_BACKEND_URL` | Frontend | Backend origin URL (Vercel production API base; Vite `/api` dev proxy target locally) | `http://127.0.0.1:8000` (`http://backend:8000` in Docker) |
 
 ### Promoting a `researcher` or `admin` Account
 Register via the UI (defaults to role `user`), then promote in MongoDB (Docker Compose):
@@ -173,7 +186,11 @@ Nirnay-Speaks/
 │   ├── tests/                                    # 14 pytest modules (69 test functions)
 │   ├── .env.example                              # Backend environment template
 │   └── README.md                                 # Backend service overview
-├── docs/screenshots/                             # Screenshot & demo GIF folder (with README guide)
+├── docs/screenshots/                             # Real app screenshots (dashboard, ocr, reportChatbot)
+│   ├── dashboard.png
+│   ├── ocr.png
+│   ├── reportChatbot.png
+│   └── README.md
 ├── docker-compose.yml                            # mongo:7 (mongo_data) + backend + frontend
 ├── start.ps1                                     # One-click Windows PowerShell launcher
 ├── STAGE_8A_BENCHMARK_DESIGN.md
