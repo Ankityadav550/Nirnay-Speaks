@@ -54,6 +54,22 @@ def compute_sha256_text(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
+def effective_retrieval_mode(requested_mode: str) -> str:
+    """
+    Resolve retrieval mode safely for the runtime environment.
+    - Honors explicit RAG_RETRIEVAL_MODE env var ("vector", "keyword", or "hybrid").
+    - On Render (RENDER=true) when unset, defaults vector/hybrid requests to "keyword"
+      (TF-IDF) to prevent 512 MB free-tier OOM kills from loading PyTorch/BGE models.
+    - Everywhere else (local dev, Docker Compose, tests), preserves requested_mode.
+    """
+    override = os.getenv("RAG_RETRIEVAL_MODE", "").strip().lower()
+    if override in {"vector", "keyword", "hybrid"}:
+        return override
+    if os.getenv("RENDER", "").strip().lower() == "true" and requested_mode in {"vector", "hybrid"}:
+        return "keyword"
+    return requested_mode
+
+
 def _clean_line(line: str) -> str:
     cleaned = re.sub(r"\s+", " ", line).strip()
     for pat in BOILERPLATE_PATTERNS:
@@ -858,6 +874,7 @@ class LocalRagVectorStore:
         mode_norm = str(mode or "vector").strip().lower()
         if mode_norm not in {"vector", "keyword", "hybrid"}:
             raise ValueError("Retrieval mode must be one of: vector, keyword, hybrid.")
+        mode_norm = effective_retrieval_mode(mode_norm)
 
         with self._lock:
             if not self._chunks_by_id or self._index is None or self._index.ntotal == 0:

@@ -49,6 +49,7 @@ RAG_INDEX_DIR = Path(os.getenv("RAG_INDEX_DIR", str(ARTIFACTS_DIR / "rag_index")
 KNOWLEDGE_CORPUS_DIR = ML_SERVICE_DIR / "knowledge_corpus"
 RAG_RESULTS_DIR = RESULTS_DIR / "stage6_rag"
 DEFAULT_EMBEDDING_MODEL = os.getenv("RAG_EMBEDDING_MODEL", "BAAI/bge-small-en-v1.5")
+RAG_RETRIEVAL_MODE = os.getenv("RAG_RETRIEVAL_MODE", "").strip().lower()
 DEFAULT_CHUNK_SIZE = int(os.getenv("RAG_CHUNK_SIZE", "550"))
 DEFAULT_CHUNK_OVERLAP = int(os.getenv("RAG_CHUNK_OVERLAP", "90"))
 MAX_RAG_TOP_K = 20
